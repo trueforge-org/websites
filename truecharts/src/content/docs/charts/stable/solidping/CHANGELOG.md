@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.4.0 • [Train: stable]
+
+- feat(solidping): update image ghcr.io/fclairamb/solidping 0.57.1 → 0.58.0 (#56084) • [`565e552`](https://github.com/trueforge-org/truecharts/commit/565e5525e8300b01f3b9226da2f4cf8834a3975e) • [@TrueCharts Bot] (2026-11-29)
+
 ## 2.3.1 • [Train: stable]
 
 - fix(solidping): update image ghcr.io/fclairamb/solidping 0.57.0 → 0.57.1 (#56069) • [`c7bb010`](https://github.com/trueforge-org/truecharts/commit/c7bb0100e180df9120843dbe5213c581dcd74367) • [@TrueCharts Bot] (2026-11-28)
