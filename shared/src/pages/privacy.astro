@@ -1,0 +1,53 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+
+const host = Astro.site?.host ?? Astro.url.host;
+---
+
+<StarlightPage frontmatter={{ title: "Privacy Policy", description: `How ${host} handles personal data.`, tableOfContents: false }}>
+  <p><em>Last updated: 2026-11-30</em></p>
+
+  <p>
+    This policy explains what personal data is processed when you visit <strong>{host}</strong>, which is operated by
+    The TrueForge Project. We do not offer user accounts and we do not collect personal data ourselves beyond what is described below.
+  </p>
+
+  <h2>Advertising (Google AdSense)</h2>
+  <p>
+    We show ads served by Google AdSense. Google and its partners may use cookies and similar technologies to serve and measure ads,
+    and, where you have consented, to personalise them. In the European Economic Area, the United Kingdom and Switzerland,
+    ads are only personalised after you give consent through our consent message. You can change your choice at any time with the
+    <strong>Privacy settings</strong> link in the page footer.
+  </p>
+  <p>
+    Learn more about how Google uses data from sites that use its services at
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.
+    You can manage personalised advertising at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.
+  </p>
+
+  <h2>Analytics (Google Analytics)</h2>
+  <p>
+    We use Google Analytics to understand how the site is used (pages visited, approximate location, device and browser type).
+    In regions where consent is required, analytics storage stays disabled until you consent.
+  </p>
+
+  <h2>Consent Mode</h2>
+  <p>
+    We use Google Consent Mode v2. Until you consent (where required), Google tags do not store advertising or analytics identifiers on your device.
+  </p>
+
+  <h2>Hosting and logs</h2>
+  <p>
+    The site is hosted on Cloudflare, which may process technical data such as your IP address for delivery and security purposes.
+  </p>
+
+  <h2>Your rights</h2>
+  <p>
+    Depending on where you live, you may have rights to access, correct, delete or restrict the processing of your personal data, and to withdraw consent.
+    Because we do not hold personal data about individual visitors, most requests are best directed to Google through your Google account settings.
+    For anything else, contact us through <a href="https://discord.gg/tVsPTHWTtr" rel="noopener">Discord</a> or
+    <a href="https://github.com/trueforge-org" rel="noopener">GitHub</a>.
+  </p>
+
+  <p>See also our <a href="/cookies">Cookie Policy</a>.</p>
+</StarlightPage>
