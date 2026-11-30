@@ -2,7 +2,7 @@
 title: openwebrxplus
 ---
 
-![Version: 5.0.0](https://img.shields.io/badge/Version-5.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.2.131](https://img.shields.io/badge/AppVersion-1.2.131-informational?style=flat-square)
+![Version: 5.0.1](https://img.shields.io/badge/Version-5.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.2.132](https://img.shields.io/badge/AppVersion-1.2.132-informational?style=flat-square)
 
 Improved version of the OpenWebRX online SDR
 
