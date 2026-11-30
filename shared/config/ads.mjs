@@ -16,13 +16,13 @@ export const AD_SLOTS = {
   /** Vertical/responsive display unit shown in the right-hand sidebar (desktop only). */
   sidebar: "9556006834",
   /** "In-article" unit, injected before the 2nd H2 (or ~40% into the page) on long pages. */
-  inArticle: "",
+  inArticle: "9163969642",
   /** "In-feed" (or responsive display) unit, shown between entries on blog list pages. */
-  inFeed: "",
+  inFeed: "6405557327",
 };
 
 /** data-ad-layout-key of the in-feed unit (from the AdSense code). Empty = use a responsive display unit. */
-export const IN_FEED_LAYOUT_KEY = "";
+export const IN_FEED_LAYOUT_KEY = "-fb+5w+4e-db+86";
 
 /** Show one feed ad after every N blog entries on list pages. */
 export const FEED_EVERY = 4;
@@ -33,7 +33,7 @@ export const FEED_EVERY = 4;
  */
 export const MIN_WORDS_AD = 100;
 /** The mid-content unit only appears on pages with at least this many words. */
-export const MIN_WORDS_IN_ARTICLE = 700;
+export const MIN_WORDS_IN_ARTICLE = 400;
 
 /**
  * Hostnames on which ads and analytics are allowed to load.
@@ -67,7 +67,7 @@ export const CONSENT_REGIONS = [
 export const IS_PRODUCTION_HOST_JS = `${JSON.stringify(PRODUCTION_HOSTS)}.indexOf(location.hostname) !== -1`;
 
 /** Paths (exact or prefix) where no manual ad units are rendered. */
-export const NO_AD_PATHS = ["/privacy", "/cookies", "/404"];
+export const NO_AD_PATHS = ["/privacy", "/cookies", "/404", "/general/legal"];
 
 /**
  * Any path containing one of these segments gets no manual ads: ~1000 bot-generated, repetitive
