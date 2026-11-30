@@ -14,7 +14,7 @@ export const AD_SLOTS = {
   /** Responsive display unit shown below the page content. */
   belowContent: "2453869877",
   /** Vertical/responsive display unit shown in the right-hand sidebar (desktop only). */
-  sidebar: "",
+  sidebar: "9556006834",
 };
 
 /**
