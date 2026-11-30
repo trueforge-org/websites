@@ -17,6 +17,8 @@ export const AD_SLOTS = {
    * bottom bars are not allowed on mobile and must be <=300px wide on desktop.
    */
   belowContent: "",
+  /** Responsive display unit at the bottom of each site's homepage ("/"). */
+  homeBottom: "2453869877",
   /** Vertical/responsive display unit shown in the right-hand sidebar (desktop only). */
   sidebar: "9556006834",
   /** "In-article" unit, injected before the 2nd H2 (or ~40% into the page) on long pages. */
@@ -28,16 +30,24 @@ export const AD_SLOTS = {
 /** data-ad-layout-key of the in-feed unit (from the AdSense code). Empty = use a responsive display unit. */
 export const IN_FEED_LAYOUT_KEY = "-fb+5w+4e-db+86";
 
-/** Show one feed ad after every N blog entries on list pages. */
+/** Show one feed ad after every N blog entries on list pages (and N version entries on changelogs). */
 export const FEED_EVERY = 4;
+
+/** Maximum in-feed ads on a single changelog page (they can be very long). */
+export const CHANGELOG_FEED_MAX = 3;
 
 /**
  * Thin-content protection: pages with fewer words than this get no manual ads
  * (AdSense "low value content" policy). Pages with unknown content (lists, custom pages) count as 0.
  */
 export const MIN_WORDS_AD = 100;
+/**
+ * Minimum words for the sidebar ad. 0 = also on list pages (blog index, container list), whose
+ * markdown body is nearly empty because a component renders the list.
+ */
+export const MIN_WORDS_SIDEBAR = 0;
 /** The mid-content unit only appears on pages with at least this many words. */
-export const MIN_WORDS_IN_ARTICLE = 500;
+export const MIN_WORDS_IN_ARTICLE = 400;
 
 /**
  * Hostnames on which ads and analytics are allowed to load.
@@ -74,8 +84,8 @@ export const IS_PRODUCTION_HOST_JS = `${JSON.stringify(PRODUCTION_HOSTS)}.indexO
 export const NO_AD_PATHS = ["/privacy", "/cookies", "/404", "/general/legal"];
 
 /**
- * Any path containing one of these segments gets no manual ads: ~1000 bot-generated, repetitive
- * changelog pages would otherwise risk the "low value content" policy. Also exclude them from
- * Auto ads in AdSense (Page exclusions: *\/changelog*).
+ * Any path containing one of these segments gets no sidebar ad. Instead of the in-article unit,
+ * AdContent.astro places in-feed units between the version entries (see CHANGELOG_FEED_MAX).
+ * Auto ads follow the AdSense page exclusions instead.
  */
 export const NO_AD_SEGMENTS = ["changelog"];

@@ -100,6 +100,7 @@ export const sharedComponents = {
   MarkdownContent: "../shared/src/components/CustomMarkdownContent.astro",
   Footer: "../shared/src/components/PoweredByFooter.astro",
   PageSidebar: "../shared/src/components/CustomPageSidebar.astro",
+  TwoColumnContent: "../shared/src/components/CustomTwoColumnContent.astro",
 };
 
 /**

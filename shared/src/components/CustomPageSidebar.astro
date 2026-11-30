@@ -4,12 +4,12 @@
 // so it stays visible even when the table of contents is long.
 import Default from "@astrojs/starlight/components/PageSidebar.astro";
 import AdSlot from "./AdSlot.astro";
-import { AD_SLOTS } from "../../config/ads.mjs";
+import { AD_SLOTS, MIN_WORDS_SIDEBAR } from "../../config/ads.mjs";
 ---
 
 <Default {...Astro.props} />
 <div class="sl-hidden lg:sl-block right-sidebar-ad">
-  <AdSlot slot={AD_SLOTS.sidebar} minHeight={600} format="vertical" />
+  <AdSlot slot={AD_SLOTS.sidebar} minHeight={600} minWords={MIN_WORDS_SIDEBAR} format="vertical" />
 </div>
 
 <style>
@@ -20,6 +20,14 @@ import { AD_SLOTS } from "../../config/ads.mjs";
     padding: 0.5rem var(--sl-sidebar-pad-x) 1rem;
     width: calc(var(--sl-sidebar-width) - 2 * var(--sl-sidebar-pad-x));
     background: var(--sl-color-bg-sidebar, var(--sl-color-black));
+  }
+
+  /* The column wrapper already provides the background and padding */
+  .right-sidebar-ad :global(.ad-slot) {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border-radius: 0;
   }
 
   /* Short viewports: do not let the ad take over the whole column */

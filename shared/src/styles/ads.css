@@ -3,8 +3,12 @@
   display: none;
   min-height: var(--ad-min, 280px);
   margin: 2rem 0;
+  padding: 0.5rem 1rem 1rem;
   text-align: center;
   overflow: hidden;
+  /* Same background as the right sidebar, so ads are clearly separate from the content */
+  background: var(--sl-color-bg-sidebar, var(--sl-color-black));
+  border-radius: 0.5rem;
 }
 
 .ads-enabled .ad-slot {

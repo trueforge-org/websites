@@ -6,12 +6,18 @@ export const countWords = (text: string) => text.split(/\s+/).filter(Boolean).le
 /**
  * @param astro - the `Astro` global of the calling component
  * @param minWords - minimum words in the page's markdown body (unknown content counts as 0)
+ * @param options.ignoreSegments - skip the NO_AD_SEGMENTS check (e.g. changelog pages)
+ * @param options.allowSplash - do not exclude splash (landing) pages
  */
-export function isAdEligible(astro: { url: URL; locals: any }, minWords: number): boolean {
+export function isAdEligible(
+  astro: { url: URL; locals: any },
+  minWords: number,
+  options: { ignoreSegments?: boolean; allowSplash?: boolean } = {},
+): boolean {
   const path: string = astro.url.pathname.replace(/\/$/, "") || "/";
   if (NO_AD_PATHS.some((p) => path === p || path.startsWith(`${p}/`))) return false;
-  if (path.split("/").some((segment: string) => NO_AD_SEGMENTS.includes(segment))) return false;
+  if (!options.ignoreSegments && path.split("/").some((segment: string) => NO_AD_SEGMENTS.includes(segment))) return false;
   const route = astro.locals.starlightRoute;
-  if (route?.entry?.data?.template === "splash") return false;
+  if (!options.allowSplash && route?.entry?.data?.template === "splash") return false;
   return countWords(route?.entry?.body ?? "") >= minWords;
 }

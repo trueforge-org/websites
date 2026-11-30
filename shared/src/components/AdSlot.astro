@@ -14,12 +14,28 @@ interface Props {
   layout?: string;
   minHeight?: number;
   minWords?: number;
+  /** Also render on splash (landing) pages. */
+  allowSplash?: boolean;
+  /** Only render on the site homepage ("/"). */
+  homeOnly?: boolean;
   class?: string;
 }
 
-const { slot, format = "auto", layout, minHeight = 280, minWords = MIN_WORDS_AD, class: className } = Astro.props;
+const {
+  slot,
+  format = "auto",
+  layout,
+  minHeight = 280,
+  minWords = MIN_WORDS_AD,
+  allowSplash = false,
+  homeOnly = false,
+  class: className,
+} = Astro.props;
 
-const show = Boolean(slot) && isAdEligible(Astro, minWords);
+const show =
+  Boolean(slot) &&
+  (!homeOnly || Astro.url.pathname === "/") &&
+  isAdEligible(Astro, minWords, { allowSplash });
 ---
 
 {

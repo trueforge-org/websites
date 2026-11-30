@@ -1,33 +1,67 @@
 ---
-// Wraps the rendered page content and injects the in-article ad unit before the 2nd H2
-// (or ~40% into the page when there are fewer headings). Done at render time instead of in a
-// markdown plugin, because Astro caches rendered markdown and would not pick up config changes.
+// Wraps the rendered page content and injects ad units at render time (not in a markdown plugin,
+// because Astro caches rendered markdown and would not pick up config changes):
+// - normal pages: one in-article unit before the 2nd H2 (or ~40% into the page)
+// - changelog pages: in-feed units between version entries (before every FEED_EVERY-th H2)
 import "../styles/ads.css";
-import { ADSENSE_ID, AD_SLOTS, MIN_WORDS_AD, MIN_WORDS_IN_ARTICLE } from "../../config/ads.mjs";
+import {
+  ADSENSE_ID,
+  AD_SLOTS,
+  IN_FEED_LAYOUT_KEY,
+  FEED_EVERY,
+  CHANGELOG_FEED_MAX,
+  NO_AD_SEGMENTS,
+  MIN_WORDS_AD,
+  MIN_WORDS_IN_ARTICLE,
+} from "../../config/ads.mjs";
 import { countWords, isAdEligible } from "../utils/ad-eligibility";
 
 let html = await Astro.slots.render("default");
 
-if (AD_SLOTS.inArticle && isAdEligible(Astro, MIN_WORDS_AD)) {
-  const text = html.replace(/<[^>]*>/g, " ");
-  if (countWords(text) >= MIN_WORDS_IN_ARTICLE) {
-    const ad =
-      `<aside class="ad-slot ad-in-article not-content" style="--ad-min:280px" aria-label="Advertisement">` +
-      `<span class="ad-label">Advertisement</span>` +
-      `<ins class="adsbygoogle" style="display:block;text-align:center" data-ad-client="${ADSENSE_ID}" ` +
-      `data-ad-slot="${AD_SLOTS.inArticle}" data-ad-format="fluid" data-ad-layout="in-article"></ins></aside>`;
+const marker = '<div class="sl-heading-wrapper level-h2"';
+const isChangelog = Astro.url.pathname.split("/").some((segment: string) => NO_AD_SEGMENTS.includes(segment));
 
-    const marker = '<div class="sl-heading-wrapper level-h2"';
-    const first = html.indexOf(marker);
-    const second = first < 0 ? -1 : html.indexOf(marker, first + marker.length);
-    let at = second;
-    if (at < 0) {
-      // fewer than two H2s: first paragraph boundary after 40% of the content
-      const from = Math.floor(html.length * 0.4);
-      const close = html.indexOf("</p>", from);
-      at = close < 0 ? -1 : close + "</p>".length;
+if (isAdEligible(Astro, MIN_WORDS_AD, { ignoreSegments: true })) {
+  if (isChangelog) {
+    if (AD_SLOTS.inFeed) {
+      const feedAd =
+        `<aside class="ad-slot ad-feed not-content" aria-label="Advertisement">` +
+        `<span class="ad-label">Advertisement</span>` +
+        `<ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_ID}" ` +
+        `data-ad-slot="${AD_SLOTS.inFeed}" ` +
+        (IN_FEED_LAYOUT_KEY
+          ? `data-ad-format="fluid" data-ad-layout-key="${IN_FEED_LAYOUT_KEY}"`
+          : `data-ad-format="auto" data-full-width-responsive="true"`) +
+        `></ins></aside>`;
+
+      // Positions of all version entries (H2 sections)
+      const starts: number[] = [];
+      for (let i = html.indexOf(marker); i >= 0; i = html.indexOf(marker, i + marker.length)) starts.push(i);
+
+      // Before every FEED_EVERY-th entry (4th, 8th, ...), at most CHANGELOG_FEED_MAX; insert back to front
+      const at = starts.filter((_, n) => (n + 1) % FEED_EVERY === 0).slice(0, CHANGELOG_FEED_MAX);
+      for (const position of at.reverse()) html = html.slice(0, position) + feedAd + html.slice(position);
     }
-    if (at > 0) html = html.slice(0, at) + ad + html.slice(at);
+  } else if (AD_SLOTS.inArticle) {
+    const text = html.replace(/<[^>]*>/g, " ");
+    if (countWords(text) >= MIN_WORDS_IN_ARTICLE) {
+      const ad =
+        `<aside class="ad-slot ad-in-article not-content" style="--ad-min:280px" aria-label="Advertisement">` +
+        `<span class="ad-label">Advertisement</span>` +
+        `<ins class="adsbygoogle" style="display:block;text-align:center" data-ad-client="${ADSENSE_ID}" ` +
+        `data-ad-slot="${AD_SLOTS.inArticle}" data-ad-format="fluid" data-ad-layout="in-article"></ins></aside>`;
+
+      const first = html.indexOf(marker);
+      const second = first < 0 ? -1 : html.indexOf(marker, first + marker.length);
+      let at = second;
+      if (at < 0) {
+        // fewer than two H2s: first paragraph boundary after 40% of the content
+        const from = Math.floor(html.length * 0.4);
+        const close = html.indexOf("</p>", from);
+        at = close < 0 ? -1 : close + "</p>".length;
+      }
+      if (at > 0) html = html.slice(0, at) + ad + html.slice(at);
+    }
   }
 }
 ---

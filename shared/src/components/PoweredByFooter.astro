@@ -1,7 +1,12 @@
 ---
 import Footer from "@astrojs/starlight/components/Footer.astro";
+import AdSlot from "./AdSlot.astro";
+import { AD_SLOTS } from "../../config/ads.mjs";
 ---
 
+<div class="home-ad">
+  <AdSlot slot={AD_SLOTS.homeBottom} homeOnly allowSplash minWords={0} />
+</div>
 <Footer {...Astro.props}><slot /></Footer>
 <div class="powered-by-footer">
   <a href="https://trueforge.org" rel="noopener" class="powered-by-link">
