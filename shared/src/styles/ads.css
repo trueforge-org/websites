@@ -1,0 +1,26 @@
+/* Shared ad-unit styles (global: also used by build-time injected markup) */
+.ad-slot {
+  display: none;
+  min-height: var(--ad-min, 280px);
+  margin: 2rem 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.ads-enabled .ad-slot {
+  display: block;
+}
+
+.ad-slot .ad-label {
+  display: block;
+  font-size: var(--sl-text-xs);
+  color: var(--sl-color-gray-3);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.ad-slot.ad-feed {
+  --ad-min: 250px;
+  margin: 1.5rem 0;
+}

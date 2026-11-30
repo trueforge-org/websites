@@ -1,29 +1,30 @@
 ---
 // Manual AdSense ad unit with reserved space (prevents layout shift).
-// Renders nothing unless a slot ID is configured and the page is not excluded.
-// Visible (and filled) only on production hosts: the <head> script adds
-// `ads-enabled` to <html> there, so previews and local dev stay ad-free.
-import { ADSENSE_ID, NO_AD_PATHS } from "../../config/ads.mjs";
+// Renders nothing unless a slot ID is configured, the page is not excluded and has enough content.
+// Visible (and filled) only on production hosts: the <head> script adds `ads-enabled` to <html> there,
+// so previews and local dev stay ad-free. The script below also fills mid-content (build-time) and
+// blog-list (in-feed) units, and only requests an ad when the unit is close to the viewport.
+import "../styles/ads.css";
+import { ADSENSE_ID, MIN_WORDS_AD } from "../../config/ads.mjs";
+import { isAdEligible } from "../utils/ad-eligibility";
 
 interface Props {
   slot: string;
   format?: string;
   layout?: string;
   minHeight?: number;
+  minWords?: number;
   class?: string;
 }
 
-const { slot, format = "auto", layout, minHeight = 280, class: className } = Astro.props;
+const { slot, format = "auto", layout, minHeight = 280, minWords = MIN_WORDS_AD, class: className } = Astro.props;
 
-const path = Astro.url.pathname.replace(/\/$/, "") || "/";
-const excluded = NO_AD_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
-const isSplash = Astro.locals.starlightRoute?.entry?.data?.template === "splash";
-const show = Boolean(slot) && !excluded && !isSplash;
+const show = Boolean(slot) && isAdEligible(Astro, minWords);
 ---
 
 {
   show && (
-    <aside class:list={["ad-slot", className]} style={`min-height:${minHeight}px`} aria-label="Advertisement">
+    <aside class:list={["ad-slot", className]} style={`--ad-min:${minHeight}px`} aria-label="Advertisement">
       <span class="ad-label">Advertisement</span>
       <ins
         class="adsbygoogle"
@@ -39,37 +40,60 @@ const show = Boolean(slot) && !excluded && !isSplash;
 }
 
 <script>
-  import { PRODUCTION_HOSTS } from "../../config/ads.mjs";
+  import { PRODUCTION_HOSTS, ADSENSE_ID, AD_SLOTS, IN_FEED_LAYOUT_KEY, FEED_EVERY } from "../../config/ads.mjs";
 
   if (PRODUCTION_HOSTS.includes(location.hostname)) {
     const w = window as unknown as { adsbygoogle?: unknown[] };
     w.adsbygoogle = w.adsbygoogle || [];
-    document.querySelectorAll<HTMLElement>("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(() => {
+
+    // In-feed units between blog entries (list pages only).
+    const posts = document.querySelector(".posts");
+    if (AD_SLOTS.inFeed && posts) {
+      const entries = Array.from(posts.querySelectorAll(":scope > article.preview"));
+      entries.forEach((entry, i) => {
+        if ((i + 1) % FEED_EVERY !== 0 || i + 1 === entries.length) return;
+        const aside = document.createElement("aside");
+        aside.className = "ad-slot ad-feed";
+        aside.setAttribute("aria-label", "Advertisement");
+        aside.innerHTML = '<span class="ad-label">Advertisement</span>';
+        const ins = document.createElement("ins");
+        ins.className = "adsbygoogle";
+        ins.style.display = "block";
+        ins.setAttribute("data-ad-client", ADSENSE_ID);
+        ins.setAttribute("data-ad-slot", AD_SLOTS.inFeed);
+        if (IN_FEED_LAYOUT_KEY) {
+          ins.setAttribute("data-ad-format", "fluid");
+          ins.setAttribute("data-ad-layout-key", IN_FEED_LAYOUT_KEY);
+        } else {
+          ins.setAttribute("data-ad-format", "auto");
+          ins.setAttribute("data-full-width-responsive", "true");
+        }
+        aside.appendChild(ins);
+        entry.after(aside);
+      });
+    }
+
+    // Request ads only when a unit is near the viewport (better viewability, less wasted
+    // requests). Units inside hidden containers (e.g. the sidebar on mobile) never intersect.
+    const fill = () => {
       try {
         w.adsbygoogle!.push({});
       } catch {
         /* ad blocker or script failure: ignore */
       }
-    });
+    };
+    const observer = new IntersectionObserver(
+      (items) => {
+        for (const item of items) {
+          if (!item.isIntersecting) continue;
+          observer.unobserve(item.target);
+          fill();
+        }
+      },
+      { rootMargin: "400px 0px" },
+    );
+    document
+      .querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])")
+      .forEach((ins) => observer.observe(ins));
   }
 </script>
-
-<style>
-  .ad-slot {
-    display: none;
-    margin: 2rem 0;
-    text-align: center;
-    overflow: hidden;
-  }
-  :global(.ads-enabled) .ad-slot {
-    display: block;
-  }
-  .ad-label {
-    display: block;
-    font-size: var(--sl-text-xs);
-    color: var(--sl-color-gray-3);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    margin-bottom: 0.25rem;
-  }
-</style>

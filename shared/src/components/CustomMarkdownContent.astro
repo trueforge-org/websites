@@ -2,9 +2,10 @@
 import StarlightMarkdownContent from '@astrojs/starlight/components/MarkdownContent.astro'
 import ImageZoom from 'starlight-image-zoom/components/ImageZoom.astro'
 import AdSlot from './AdSlot.astro'
+import AdContent from './AdContent.astro'
 import { AD_SLOTS } from '../../config/ads.mjs'
 ---
 
 <ImageZoom />
-<StarlightMarkdownContent {...Astro.props}><slot /></StarlightMarkdownContent>
+<StarlightMarkdownContent {...Astro.props}><AdContent><slot /></AdContent></StarlightMarkdownContent>
 <AdSlot slot={AD_SLOTS.belowContent} />

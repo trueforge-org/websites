@@ -1,5 +1,7 @@
 ---
 // Default Starlight right sidebar (table of contents) plus a desktop-only ad unit.
+// The right column is a fixed, internally scrolling panel; the ad sticks to its bottom edge
+// so it stays visible even when the table of contents is long.
 import Default from "@astrojs/starlight/components/PageSidebar.astro";
 import AdSlot from "./AdSlot.astro";
 import { AD_SLOTS } from "../../config/ads.mjs";
@@ -12,7 +14,18 @@ import { AD_SLOTS } from "../../config/ads.mjs";
 
 <style>
   .right-sidebar-ad {
-    padding: 0 var(--sl-sidebar-pad-x) 1rem;
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    padding: 0.5rem var(--sl-sidebar-pad-x) 1rem;
     width: calc(var(--sl-sidebar-width) - 2 * var(--sl-sidebar-pad-x));
+    background: var(--sl-color-bg-sidebar, var(--sl-color-black));
+  }
+
+  /* Short viewports: do not let the ad take over the whole column */
+  @media (max-height: 800px) {
+    .right-sidebar-ad :global(.ad-slot) {
+      --ad-min: 250px !important;
+    }
   }
 </style>

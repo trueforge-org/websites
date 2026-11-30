@@ -15,7 +15,25 @@ export const AD_SLOTS = {
   belowContent: "2453869877",
   /** Vertical/responsive display unit shown in the right-hand sidebar (desktop only). */
   sidebar: "9556006834",
+  /** "In-article" unit, injected before the 2nd H2 (or ~40% into the page) on long pages. */
+  inArticle: "",
+  /** "In-feed" (or responsive display) unit, shown between entries on blog list pages. */
+  inFeed: "",
 };
+
+/** data-ad-layout-key of the in-feed unit (from the AdSense code). Empty = use a responsive display unit. */
+export const IN_FEED_LAYOUT_KEY = "";
+
+/** Show one feed ad after every N blog entries on list pages. */
+export const FEED_EVERY = 4;
+
+/**
+ * Thin-content protection: pages with fewer words than this get no manual ads
+ * (AdSense "low value content" policy). Pages with unknown content (lists, custom pages) count as 0.
+ */
+export const MIN_WORDS_AD = 100;
+/** The mid-content unit only appears on pages with at least this many words. */
+export const MIN_WORDS_IN_ARTICLE = 700;
 
 /**
  * Hostnames on which ads and analytics are allowed to load.
@@ -50,3 +68,10 @@ export const IS_PRODUCTION_HOST_JS = `${JSON.stringify(PRODUCTION_HOSTS)}.indexO
 
 /** Paths (exact or prefix) where no manual ad units are rendered. */
 export const NO_AD_PATHS = ["/privacy", "/cookies", "/404"];
+
+/**
+ * Any path containing one of these segments gets no manual ads: ~1000 bot-generated, repetitive
+ * changelog pages would otherwise risk the "low value content" policy. Also exclude them from
+ * Auto ads in AdSense (Page exclusions: *\/changelog*).
+ */
+export const NO_AD_SEGMENTS = ["changelog"];

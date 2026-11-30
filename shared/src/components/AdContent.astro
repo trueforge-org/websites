@@ -1,0 +1,35 @@
+---
+// Wraps the rendered page content and injects the in-article ad unit before the 2nd H2
+// (or ~40% into the page when there are fewer headings). Done at render time instead of in a
+// markdown plugin, because Astro caches rendered markdown and would not pick up config changes.
+import "../styles/ads.css";
+import { ADSENSE_ID, AD_SLOTS, MIN_WORDS_AD, MIN_WORDS_IN_ARTICLE } from "../../config/ads.mjs";
+import { countWords, isAdEligible } from "../utils/ad-eligibility";
+
+let html = await Astro.slots.render("default");
+
+if (AD_SLOTS.inArticle && isAdEligible(Astro, MIN_WORDS_AD)) {
+  const text = html.replace(/<[^>]*>/g, " ");
+  if (countWords(text) >= MIN_WORDS_IN_ARTICLE) {
+    const ad =
+      `<aside class="ad-slot ad-in-article not-content" style="--ad-min:280px" aria-label="Advertisement">` +
+      `<span class="ad-label">Advertisement</span>` +
+      `<ins class="adsbygoogle" style="display:block;text-align:center" data-ad-client="${ADSENSE_ID}" ` +
+      `data-ad-slot="${AD_SLOTS.inArticle}" data-ad-format="fluid" data-ad-layout="in-article"></ins></aside>`;
+
+    const marker = '<div class="sl-heading-wrapper level-h2"';
+    const first = html.indexOf(marker);
+    const second = first < 0 ? -1 : html.indexOf(marker, first + marker.length);
+    let at = second;
+    if (at < 0) {
+      // fewer than two H2s: first paragraph boundary after 40% of the content
+      const from = Math.floor(html.length * 0.4);
+      const close = html.indexOf("</p>", from);
+      at = close < 0 ? -1 : close + "</p>".length;
+    }
+    if (at > 0) html = html.slice(0, at) + ad + html.slice(at);
+  }
+}
+---
+
+<Fragment set:html={html} />
