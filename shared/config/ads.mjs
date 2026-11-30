@@ -12,7 +12,7 @@ export const GA_ID = "G-Q9NT692BZZ";
  */
 export const AD_SLOTS = {
   /** Responsive display unit shown below the page content. */
-  belowContent: "",
+  belowContent: "2453869877",
   /** Vertical/responsive display unit shown in the right-hand sidebar (desktop only). */
   sidebar: "",
 };
