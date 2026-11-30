@@ -11,8 +11,12 @@ export const GA_ID = "G-Q9NT692BZZ";
  * Leave a slot empty ("") until the ad unit has been created; empty slots render nothing.
  */
 export const AD_SLOTS = {
-  /** Responsive display unit shown below the page content. */
-  belowContent: "2453869877",
+  /**
+   * Responsive display unit shown below the page content.
+   * Disabled (was "2453869877") in favour of Google's Anchor ads (Auto ads format): custom sticky
+   * bottom bars are not allowed on mobile and must be <=300px wide on desktop.
+   */
+  belowContent: "",
   /** Vertical/responsive display unit shown in the right-hand sidebar (desktop only). */
   sidebar: "9556006834",
   /** "In-article" unit, injected before the 2nd H2 (or ~40% into the page) on long pages. */
