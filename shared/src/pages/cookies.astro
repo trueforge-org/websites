@@ -1,0 +1,42 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+
+const host = Astro.site?.host ?? Astro.url.host;
+---
+
+<StarlightPage frontmatter={{ title: "Cookie Policy", description: `Cookies used on ${host}.`, tableOfContents: false }}>
+  <p><em>Last updated: 2026-11-30</em></p>
+
+  <p>
+    This page lists the types of cookies and similar technologies used on <strong>{host}</strong>.
+    Where the law requires it, non-essential cookies are only set after you consent.
+  </p>
+
+  <table>
+    <thead>
+      <tr><th>Purpose</th><th>Provider</th><th>Examples</th><th>Consent required</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Advertising</td><td>Google AdSense</td><td>IDE, __gads, __gpi</td><td>Yes (EEA / UK / CH)</td>
+      </tr>
+      <tr>
+        <td>Analytics</td><td>Google Analytics</td><td>_ga, _ga_*</td><td>Yes (EEA / UK / CH)</td>
+      </tr>
+      <tr>
+        <td>Consent record</td><td>Google (Privacy &amp; messaging)</td><td>FCCDCF, FCNEC</td><td>No</td>
+      </tr>
+      <tr>
+        <td>Site preferences</td><td>This site</td><td>Theme and sidebar state (local storage)</td><td>No</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Managing cookies</h2>
+  <p>
+    Use the <strong>Privacy settings</strong> link in the page footer to review or change your consent.
+    You can also delete or block cookies in your browser settings; some features may then work differently.
+  </p>
+
+  <p>See also our <a href="/privacy">Privacy Policy</a>.</p>
+</StarlightPage>

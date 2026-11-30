@@ -12,9 +12,48 @@ import Footer from "@astrojs/starlight/components/Footer.astro";
       &copy; All rights reserved, The TrueForge Project
     </a>
   </div>
+  <nav class="legal-links" aria-label="Legal">
+    <a href="/privacy" class="copyright-link">Privacy Policy</a>
+    <a href="/cookies" class="copyright-link">Cookie Policy</a>
+    <button type="button" id="privacy-settings" class="privacy-settings">Privacy settings</button>
+  </nav>
 </div>
 
+<script>
+  document.getElementById("privacy-settings")?.addEventListener("click", () => {
+    (window as unknown as { googlefc?: { showRevocationMessage?: () => void } }).googlefc?.showRevocationMessage?.();
+  });
+</script>
+
 <style>
+  .legal-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.4rem;
+    font-size: var(--sl-text-xs);
+  }
+
+  /* Only offered where the consent message can actually be shown */
+  .privacy-settings {
+    display: none;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
+    font-style: italic;
+    color: var(--sl-color-gray-3);
+  }
+
+  :global(.ads-enabled) .privacy-settings {
+    display: inline;
+  }
+
+  .privacy-settings:hover {
+    text-decoration: underline;
+  }
+
   .powered-by-footer {
     text-align: center;
     padding: 1rem 0;

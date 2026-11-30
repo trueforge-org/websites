@@ -1,0 +1,75 @@
+---
+// Manual AdSense ad unit with reserved space (prevents layout shift).
+// Renders nothing unless a slot ID is configured and the page is not excluded.
+// Visible (and filled) only on production hosts: the <head> script adds
+// `ads-enabled` to <html> there, so previews and local dev stay ad-free.
+import { ADSENSE_ID, NO_AD_PATHS } from "../../config/ads.mjs";
+
+interface Props {
+  slot: string;
+  format?: string;
+  layout?: string;
+  minHeight?: number;
+  class?: string;
+}
+
+const { slot, format = "auto", layout, minHeight = 280, class: className } = Astro.props;
+
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const excluded = NO_AD_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
+const isSplash = Astro.locals.starlightRoute?.entry?.data?.template === "splash";
+const show = Boolean(slot) && !excluded && !isSplash;
+---
+
+{
+  show && (
+    <aside class:list={["ad-slot", className]} style={`min-height:${minHeight}px`} aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <ins
+        class="adsbygoogle"
+        style="display:block"
+        data-ad-client={ADSENSE_ID}
+        data-ad-slot={slot}
+        data-ad-format={format}
+        data-ad-layout={layout}
+        data-full-width-responsive="true"
+      />
+    </aside>
+  )
+}
+
+<script>
+  import { PRODUCTION_HOSTS } from "../../config/ads.mjs";
+
+  if (PRODUCTION_HOSTS.includes(location.hostname)) {
+    const w = window as unknown as { adsbygoogle?: unknown[] };
+    w.adsbygoogle = w.adsbygoogle || [];
+    document.querySelectorAll<HTMLElement>("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(() => {
+      try {
+        w.adsbygoogle!.push({});
+      } catch {
+        /* ad blocker or script failure: ignore */
+      }
+    });
+  }
+</script>
+
+<style>
+  .ad-slot {
+    display: none;
+    margin: 2rem 0;
+    text-align: center;
+    overflow: hidden;
+  }
+  :global(.ads-enabled) .ad-slot {
+    display: block;
+  }
+  .ad-label {
+    display: block;
+    font-size: var(--sl-text-xs);
+    color: var(--sl-color-gray-3);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+  }
+</style>

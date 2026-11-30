@@ -5,6 +5,8 @@ import sitemap from "@astrojs/sitemap";
 import robotsTxt from "astro-robots-txt";
 import playformCompress from "@playform/compress";
 import sharedPublicAssets from "./shared-public-assets.mjs";
+import sharedPages from "./shared-pages.mjs";
+import { ADSENSE_ID, GA_ID, CONSENT_REGIONS, IS_PRODUCTION_HOST_JS } from "./ads.mjs";
 
 /**
  * Shared base Astro config options reused across all sites.
@@ -49,6 +51,7 @@ export function sharedConfig(callerUrl) {
 export function sharedIntegrations({ sharedPublicDir = "../shared/public" } = {}) {
   return [
     sharedPublicAssets({ sharedPublicDir }),
+    sharedPages(),
     sitemap(),
     robotsTxt(),
     playformCompress({
@@ -96,34 +99,58 @@ export const sharedComponents = {
   Hero: "../shared/src/components/CustomHero.astro",
   MarkdownContent: "../shared/src/components/CustomMarkdownContent.astro",
   Footer: "../shared/src/components/PoweredByFooter.astro",
+  PageSidebar: "../shared/src/components/CustomPageSidebar.astro",
 };
 
 /**
- * Shared head scripts (Google Ads + Analytics).
+ * Shared head tags (Google AdSense + Analytics, Consent Mode v2).
+ * Ads and analytics only load on the production domains listed in ./ads.mjs,
+ * so local dev and PR previews never request Google scripts.
  * @param {Object} options
  * @param {string} options.adsenseId - Google AdSense publisher ID
  * @param {string} options.gaId - Google Analytics measurement ID
  */
-export function sharedHead({ adsenseId = "ca-pub-9270569596814796", gaId = "G-Q9NT692BZZ" } = {}) {
+export function sharedHead({ adsenseId = ADSENSE_ID, gaId = GA_ID } = {}) {
+  const preconnect = [
+    "https://pagead2.googlesyndication.com",
+    "https://googleads.g.doubleclick.net",
+    "https://tpc.googlesyndication.com",
+    "https://fundingchoicesmessages.google.com",
+    "https://www.googletagmanager.com",
+  ].map((href) => ({
+    tag: "link",
+    attrs: { rel: "preconnect", href, crossorigin: "anonymous" },
+  }));
+
+  // Consent defaults MUST run before any Google script is added.
+  const inlineScript = `
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+  region: ${JSON.stringify(CONSENT_REGIONS)},
+  wait_for_update: 500
+});
+gtag('set', 'ads_data_redaction', true);
+gtag('set', 'url_passthrough', true);
+if (${IS_PRODUCTION_HOST_JS}) {
+  document.documentElement.classList.add('ads-enabled');
+  var load = function (src, cross) {
+    var s = document.createElement('script');
+    s.async = true; s.src = src;
+    if (cross) s.crossOrigin = 'anonymous';
+    document.head.appendChild(s);
+  };
+  load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseId}', true);
+  load('https://www.googletagmanager.com/gtag/js?id=${gaId}');
+  gtag('js', new Date());
+  gtag('config', '${gaId}');
+}`.trim();
+
   return [
-    {
-      tag: "script",
-      attrs: {
-        src: `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseId}`,
-        crossorigin: "anonymous",
-        defer: true,
-      },
-    },
-    {
-      tag: "script",
-      attrs: {
-        src: `https://www.googletagmanager.com/gtag/js?id=${gaId}`,
-        defer: true,
-      },
-    },
-    {
-      tag: "script",
-      content: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${gaId}');`,
-    },
+    ...preconnect,
+    // Lets AdSense verify site ownership without a static <script> tag.
+    { tag: "meta", attrs: { name: "google-adsense-account", content: adsenseId } },
+    { tag: "script", content: inlineScript },
   ];
 }
