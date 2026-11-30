@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.4.0 • [Train: stable]
+
+- feat(poznote): update image ghcr.io/timothepoznanski/poznote 6.161.0 → 6.162.0 (#56145) • [`f846251`](https://github.com/trueforge-org/truecharts/commit/f846251d68579371c2c5fa12765497a47935d2b7) • [@TrueCharts Bot] (2026-11-30)
+
 ## 3.3.0 • [Train: stable]
 
 - feat(poznote): update image ghcr.io/timothepoznanski/poznote 6.160.1 → 6.161.0 (#56049) • [`6a59503`](https://github.com/trueforge-org/truecharts/commit/6a59503d0d53ab89906657a7e5a48219fac27c9b) • [@TrueCharts Bot] (2026-11-27)
