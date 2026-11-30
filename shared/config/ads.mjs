@@ -37,7 +37,7 @@ export const FEED_EVERY = 4;
  */
 export const MIN_WORDS_AD = 100;
 /** The mid-content unit only appears on pages with at least this many words. */
-export const MIN_WORDS_IN_ARTICLE = 600;
+export const MIN_WORDS_IN_ARTICLE = 500;
 
 /**
  * Hostnames on which ads and analytics are allowed to load.
