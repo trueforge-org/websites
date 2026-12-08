@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.2.1 • [Train: stable]
+
+- chore(charts): reference common schema by file path • [`153638f`](https://github.com/trueforge-org/truecharts/commit/153638f351553ecbb53e16af9686b18d29ba8e70) • [@Kjeld Schouten] (2026-12-08)
+
 ## 4.2.0 • [Train: stable]
 
 - feat(bookorbit): update image ghcr.io/bookorbit/bookorbit 3.10.0 → 3.11.0 (#56152) • [`5ac9a35`](https://github.com/trueforge-org/truecharts/commit/5ac9a35e264c7b166a4abea2515cee720c1c2d63) • [@TrueCharts Bot] (2026-11-30)

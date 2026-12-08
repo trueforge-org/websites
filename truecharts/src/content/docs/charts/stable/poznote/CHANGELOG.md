@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.4.1 • [Train: stable]
+
+- chore(charts): reference common schema by file path • [`153638f`](https://github.com/trueforge-org/truecharts/commit/153638f351553ecbb53e16af9686b18d29ba8e70) • [@Kjeld Schouten] (2026-12-08)
+
 ## 3.4.0 • [Train: stable]
 
 - feat(poznote): update image ghcr.io/timothepoznanski/poznote 6.161.0 → 6.162.0 (#56145) • [`f846251`](https://github.com/trueforge-org/truecharts/commit/f846251d68579371c2c5fa12765497a47935d2b7) • [@TrueCharts Bot] (2026-11-30)

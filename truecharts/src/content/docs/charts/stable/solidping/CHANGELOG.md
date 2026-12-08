@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.6.1 • [Train: stable]
+
+- chore(charts): reference common schema by file path • [`153638f`](https://github.com/trueforge-org/truecharts/commit/153638f351553ecbb53e16af9686b18d29ba8e70) • [@Kjeld Schouten] (2026-12-08)
+
 ## 2.6.0 • [Train: stable]
 
 - feat(solidping): update image ghcr.io/fclairamb/solidping 0.59.0 → 0.60.0 (#56126) • [`3320bf3`](https://github.com/trueforge-org/truecharts/commit/3320bf3832a39c773504044a196e37d631c0af92) • [@TrueCharts Bot] (2026-11-30)

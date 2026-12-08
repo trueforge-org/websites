@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.1.1 • [Train: stable]
+
+- chore(charts): reference common schema by file path • [`153638f`](https://github.com/trueforge-org/truecharts/commit/153638f351553ecbb53e16af9686b18d29ba8e70) • [@Kjeld Schouten] (2026-12-08)
+
 ## 3.1.0 • [Train: stable]
 
 - feat(shelfmark): update image ghcr.io/calibrain/shelfmark v1.7.2 → v1.8.0 (#56165) • [`b8c79bd`](https://github.com/trueforge-org/truecharts/commit/b8c79bd74bec0911af0dcf1137ad04aafdaa75de) • [@TrueCharts Bot] (2026-12-01)
