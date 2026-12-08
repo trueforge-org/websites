@@ -2,7 +2,7 @@
 title: grav
 ---
 
-![Version: 18.0.4](https://img.shields.io/badge/Version-18.0.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.2.36](https://img.shields.io/badge/AppVersion-2.2.36-informational?style=flat-square)
+![Version: 18.0.5](https://img.shields.io/badge/Version-18.0.5-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.2.40](https://img.shields.io/badge/AppVersion-2.2.40-informational?style=flat-square)
 
 A Fast, Simple, and Flexible, file-based Web-platform.
 
