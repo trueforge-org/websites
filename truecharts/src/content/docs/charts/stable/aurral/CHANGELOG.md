@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.2.0 • [Train: stable]
+
+- feat(aurral): update image ghcr.io/lklynet/aurral 3.2.0 → 3.3.0 (#56342) • [`1bf04c0`](https://github.com/trueforge-org/truecharts/commit/1bf04c0ac314769858d8423cf869d32db37c6a6e) • [@TrueCharts Bot] (2026-12-09)
+
 ## 4.1.1 • [Train: stable]
 
 - Commit daily changes • [`1385c07`](https://github.com/trueforge-org/truecharts/commit/1385c074816eb0788d91d6ef3ed7f88bc371cfd7) • [@TrueCharts-Bot] (2026-12-09)

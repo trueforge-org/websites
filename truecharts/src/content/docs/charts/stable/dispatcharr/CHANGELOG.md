@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.1.0 • [Train: stable]
+
+- feat(dispatcharr): update image docker.io/library/alpine 3.24 → 3.25 (#56355) • [`d3c04ec`](https://github.com/trueforge-org/truecharts/commit/d3c04ec711c61074dd77978657afbc7e613dd020) • [@TrueCharts Bot] (2026-12-09)
+
 ## 4.0.1 • [Train: stable]
 
 - Commit daily changes • [`1385c07`](https://github.com/trueforge-org/truecharts/commit/1385c074816eb0788d91d6ef3ed7f88bc371cfd7) • [@TrueCharts-Bot] (2026-12-09)
