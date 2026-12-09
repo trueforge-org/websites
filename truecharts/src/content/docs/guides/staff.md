@@ -16,6 +16,5 @@ Below is a list of personal clusters maintained by our staff members. These can 
 |----------------|--------------------------------------------------------------|
 | **Alfi0812**   | [Talos-Cluster](https://gitlab.goeppel.dev/alfi0812/talos) |   
 | **CrowControl** | [Cluster](https://github.com/Crow-Control/cluster) |
-| **kqmaverick** | [Cluster](https://github.com/kqmaverick/cluster) |
-| **Xstar97TheNoob** | [Cluster](https://github.com/xstar97/home-ops) |
 | **Boemeltrein** | [Cluster](https://github.com/Boemeltrein/TalosCluster) |
+| **Xstar97TheNoob** | [Cluster](https://github.com/xstar97/home-ops) |
