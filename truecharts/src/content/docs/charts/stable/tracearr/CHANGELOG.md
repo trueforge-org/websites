@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 9.1.1 • [Train: stable]
 
+- Commit daily changes • [`1385c07`](https://github.com/trueforge-org/truecharts/commit/1385c074816eb0788d91d6ef3ed7f88bc371cfd7) • [@TrueCharts-Bot] (2026-12-09)
 - chore(charts): reference common schema by file path • [`153638f`](https://github.com/trueforge-org/truecharts/commit/153638f351553ecbb53e16af9686b18d29ba8e70) • [@Kjeld Schouten] (2026-12-08)
 
 ## 9.1.0 • [Train: stable]
@@ -554,8 +555,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.0.22 • [Train: stable]
 
-- Commit daily changes • [`df31947`](https://github.com/trueforge-org/truecharts/commit/df31947ec85b89741b27d2f8a7dc6d56fbec0931) • [@TrueCharts-Bot] (2026-02-05)
 - fix(helm-deps): update chart redis 17.15.19 → 17.15.20 (#44550) • [`8311a70`](https://github.com/trueforge-org/truecharts/commit/8311a70e9e6972bf83271e1fcd8ef11d27f0d842) • [@TrueCharts Bot] (2026-02-05)
+- Commit daily changes • [`df31947`](https://github.com/trueforge-org/truecharts/commit/df31947ec85b89741b27d2f8a7dc6d56fbec0931) • [@TrueCharts-Bot] (2026-02-05)
 
 ## 1.0.21 • [Train: stable]
 

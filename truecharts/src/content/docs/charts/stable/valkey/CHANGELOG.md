@@ -17,6 +17,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.0.1 • [Train: stable]
 
+- Commit daily changes • [`1385c07`](https://github.com/trueforge-org/truecharts/commit/1385c074816eb0788d91d6ef3ed7f88bc371cfd7) • [@TrueCharts-Bot] (2026-12-09)
 - chore(charts): reference common schema by file path • [`153638f`](https://github.com/trueforge-org/truecharts/commit/153638f351553ecbb53e16af9686b18d29ba8e70) • [@Kjeld Schouten] (2026-12-08)
 
 ## 4.0.0 • [Train: stable]
@@ -318,6 +319,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.0.1 • [Train: incubator]
 
-- Update image tag to &#39;latest&#39; in values.yaml • [`12c20a3`](https://github.com/trueforge-org/truecharts/commit/12c20a348b29275c03b1ce8d6e12a940f85a61a7) • [@Kjeld Schouten] (2026-02-15)
 - Update Chart version from 17.15.22 to 0.0.1 • [`dcdaa22`](https://github.com/trueforge-org/truecharts/commit/dcdaa22408d1065135ccc635396f6308b99f02b7) • [@Kjeld Schouten] (2026-02-15)
 - Commit daily changes • [`fe6ee7e`](https://github.com/trueforge-org/truecharts/commit/fe6ee7ee60f05364a2b37184357765fccf370201) • [@TrueCharts-Bot] (2026-02-15)
+- Update image tag to &#39;latest&#39; in values.yaml • [`12c20a3`](https://github.com/trueforge-org/truecharts/commit/12c20a348b29275c03b1ce8d6e12a940f85a61a7) • [@Kjeld Schouten] (2026-02-15)
