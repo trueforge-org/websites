@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts/stable/sctgdesk)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.0.0 • [Train: stable]
+
+- feat(sctgdesk): add chart (#56328) • [`3fc6279`](https://github.com/trueforge-org/truecharts/commit/3fc627962f4d3ddb3ec1800de0c88afca81512f8) • [@TrueForge Maintainer] (2026-12-09)
