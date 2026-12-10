@@ -2,7 +2,7 @@
 title: wikijs
 ---
 
-![Version: 21.0.1](https://img.shields.io/badge/Version-21.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.5.317](https://img.shields.io/badge/AppVersion-2.5.317-informational?style=flat-square)
+![Version: 22.0.0](https://img.shields.io/badge/Version-22.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.9.0](https://img.shields.io/badge/AppVersion-3.9.0-informational?style=flat-square)
 
 Make documentation a joy to write using Wiki.js's beautiful and intuitive interface!
 
@@ -15,6 +15,7 @@ Make documentation a joy to write using Wiki.js's beautiful and intuitive interf
 
 ## Available Documentation
 
+- [**Upgrading to Wiki.js 3.x (chart 22.0.0)**](./upgrade-to-v3)
 
 
 ---
