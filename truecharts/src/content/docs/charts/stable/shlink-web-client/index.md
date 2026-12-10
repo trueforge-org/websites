@@ -8,7 +8,7 @@ A ReactJS-based progressive web application for Shlink.
 
 ## Chart Sources
 
-- https://ghcr.io/shlinkio/shlink-web-client
+- https://ghcr.io/getshlink/shlink-web-client
 - https://github.com/shlinkio/shlink-web-client
 - https://github.com/trueforge-org/truecharts/tree/master/charts/stable/shlink-web-client
 
