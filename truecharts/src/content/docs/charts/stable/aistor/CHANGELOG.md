@@ -3,13 +3,17 @@ title: Changelog
 pagefind: false
 ---
 
-All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts/incubator/aistor)
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts/stable/aistor)
 
 :::tip
 
 If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
 
 :::
+
+## 3.0.0 • [Train: stable]
+
+- feat(aistor): move to stable (#56422) • [`00c8293`](https://github.com/trueforge-org/truecharts/commit/00c8293c0cad9137ead517a2a9c2a087426a96f9) • [@TrueForge Maintainer] (2026-12-10)
 
 ## 2.0.1 • [Train: incubator]
 

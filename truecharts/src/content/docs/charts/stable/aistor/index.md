@@ -2,14 +2,14 @@
 title: aistor
 ---
 
-![Version: 2.0.1](https://img.shields.io/badge/Version-2.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.09.19](https://img.shields.io/badge/AppVersion-2026.09.19-informational?style=flat-square)
+![Version: 3.0.0](https://img.shields.io/badge/Version-3.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.09.19](https://img.shields.io/badge/AppVersion-2026.09.19-informational?style=flat-square)
 
 MinIO AIStor is an S3-compatible object storage server.
 
 ## Chart Sources
 
 - https://docs.min.io/aistor/
-- https://github.com/trueforge-org/truecharts/tree/master/charts/incubator/aistor
+- https://github.com/trueforge-org/truecharts/tree/master/charts/stable/aistor
 - https://quay.io/minio/aistor/minio
 
 ## Available Documentation
