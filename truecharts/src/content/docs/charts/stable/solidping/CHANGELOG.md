@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.9.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.8.5 → 32.12.1 (#56424) • [`13a0a6e`](https://github.com/trueforge-org/truecharts/commit/13a0a6ea27e666d02b333183ac514ba0a4963225) • [@TrueForge Maintainer] (2026-12-10)
+
 ## 2.8.0 • [Train: stable]
 
 - feat(solidping): update image ghcr.io/fclairamb/solidping 0.66.0 → 0.67.0 (#56419) • [`6db23f3`](https://github.com/trueforge-org/truecharts/commit/6db23f3e914b9cf67219618dc3b467a3ce736b7a) • [@TrueCharts Bot] (2026-12-10)

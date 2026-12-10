@@ -2,7 +2,7 @@
 title: archivebox
 ---
 
-![Version: 8.0.1](https://img.shields.io/badge/Version-8.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.9.77](https://img.shields.io/badge/AppVersion-0.9.77-informational?style=flat-square)
+![Version: 8.1.0](https://img.shields.io/badge/Version-8.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.9.77](https://img.shields.io/badge/AppVersion-0.9.77-informational?style=flat-square)
 
 ArchiveBox is an open-source, self-hosted internet archiving solution.
 

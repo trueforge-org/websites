@@ -2,7 +2,7 @@
 title: plextraktsync
 ---
 
-![Version: 14.0.2](https://img.shields.io/badge/Version-14.0.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.35.24](https://img.shields.io/badge/AppVersion-0.35.24-informational?style=flat-square)
+![Version: 14.1.0](https://img.shields.io/badge/Version-14.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.35.24](https://img.shields.io/badge/AppVersion-0.35.24-informational?style=flat-square)
 
 Two-way-sync between trakt.tv and Plex Media Server.
 

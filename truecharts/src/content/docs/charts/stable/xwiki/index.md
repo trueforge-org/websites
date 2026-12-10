@@ -2,7 +2,7 @@
 title: xwiki
 ---
 
-![Version: 20.1.2](https://img.shields.io/badge/Version-20.1.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 18.10.0](https://img.shields.io/badge/AppVersion-18.10.0-informational?style=flat-square)
+![Version: 20.2.0](https://img.shields.io/badge/Version-20.2.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 18.10.0](https://img.shields.io/badge/AppVersion-18.10.0-informational?style=flat-square)
 
 XWiki is a free wiki software platform written in Java with a design emphasis on extensibility
 

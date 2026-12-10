@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.1.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.8.5 → 32.12.1 (#56424) • [`13a0a6e`](https://github.com/trueforge-org/truecharts/commit/13a0a6ea27e666d02b333183ac514ba0a4963225) • [@TrueForge Maintainer] (2026-12-10)
+
 ## 3.0.0 • [Train: stable]
 
 - feat(aistor): move to stable (#56422) • [`00c8293`](https://github.com/trueforge-org/truecharts/commit/00c8293c0cad9137ead517a2a9c2a087426a96f9) • [@TrueForge Maintainer] (2026-12-10)
