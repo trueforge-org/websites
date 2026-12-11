@@ -2,7 +2,7 @@
 title: homebridge
 ---
 
-![Version: 15.2.0](https://img.shields.io/badge/Version-15.2.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.3](https://img.shields.io/badge/AppVersion-2026.12.3-informational?style=flat-square)
+![Version: 15.2.1](https://img.shields.io/badge/Version-15.2.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.11](https://img.shields.io/badge/AppVersion-2026.12.11-informational?style=flat-square)
 
 A lightweight NodeJS server that emulates the iOS HomeKit API
 

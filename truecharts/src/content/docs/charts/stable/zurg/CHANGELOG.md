@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.1.1 • [Train: stable]
+
+- fix(zurg): update image ghcr.io/debridmediamanager/zurg-public v1.0.1 → v1.0.2 (#56464) • [`44e8029`](https://github.com/trueforge-org/truecharts/commit/44e80293e31e11a87bb2cb6c37d340da27c484d4) • [@TrueCharts Bot] (2026-12-11)
+
 ## 6.1.0 • [Train: stable]
 
 - Commit daily changes • [`b552cf2`](https://github.com/trueforge-org/truecharts/commit/b552cf287fcb9ec8cee8b3ddbd35602fa6d460dd) • [@TrueCharts-Bot] (2026-12-11)
