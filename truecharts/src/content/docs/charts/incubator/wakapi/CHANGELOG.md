@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts/incubator/wakapi)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.1.0 • [Train: incubator]
+
+- feat(wakapi): add chart (#56630) • [`395e96d`](https://github.com/trueforge-org/truecharts/commit/395e96d17375078a7bc04118c31aa16c0b908463) • [@Anes Belfodil] (2026-12-12)
