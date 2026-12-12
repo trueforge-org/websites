@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.3.2 • [Train: incubator]
+
+- fix(litellm): update image ghcr.io/berriai/litellm 1.113.2 → 1.113.3 (#56594) • [`7c8882a`](https://github.com/trueforge-org/truecharts/commit/7c8882ac30d0ded23d79d99c4ce48c66afe596a1) • [@TrueCharts Bot] (2026-12-12)
+
 ## 0.3.1 • [Train: incubator]
 
 - fix(litellm): update image ghcr.io/berriai/litellm v1.113.1 → 1.113.2 (#56450) • [`31c06ef`](https://github.com/trueforge-org/truecharts/commit/31c06efc158194fcb3ba79736855d67a33bfe848) • [@TrueCharts Bot] (2026-12-11)
