@@ -3,13 +3,17 @@ title: Changelog
 pagefind: false
 ---
 
-All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts/incubator/wakapi)
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts/stable/wakapi)
 
 :::tip
 
 If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
 
 :::
+
+## 1.0.0 • [Train: stable]
+
+- feat(wakapi): move to stable (#56632) • [`fb4effb`](https://github.com/trueforge-org/truecharts/commit/fb4effb75a2f94882188e00d8d96f4d2c5883df4) • [@Anes Belfodil] (2026-12-13)
 
 ## 0.1.1 • [Train: incubator]
 
