@@ -8,6 +8,7 @@ Audiobook and eBook collection manager
 
 ## Chart Sources
 
+- https://ghcr.io/onedr0p/exportarr
 - https://github.com/Chaptarr/chaptarr
 - https://github.com/trueforge-org/truecharts/tree/master/charts/stable/chaptarr
 - https://hub.docker.com/r/chaptarr/chaptarr

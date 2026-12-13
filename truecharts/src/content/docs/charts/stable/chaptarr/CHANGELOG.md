@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.0 • [Train: stable]
 
+- Commit daily changes • [`a3e4065`](https://github.com/trueforge-org/truecharts/commit/a3e40655c5949307ca03d3a4a48b169eb722d966) • [@TrueCharts-Bot] (2026-12-13)
 - feat(chaptarr): add exportarr metrics exporter (#56628) • [`d466a74`](https://github.com/trueforge-org/truecharts/commit/d466a7452bfed8a316e0e59363190e0d44ee6fa6) • [@Anes Belfodil] (2026-12-12)
 
 ## 1.1.0 • [Train: stable]
