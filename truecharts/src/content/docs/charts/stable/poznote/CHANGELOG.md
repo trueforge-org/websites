@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.4.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.12.1 → 32.15.0 (#56663) • [`b7d5197`](https://github.com/trueforge-org/truecharts/commit/b7d519794b9646cbdc8507a3562d2faf8e00092b) • [@TrueCharts Bot] (2026-12-13)
+
 ## 4.3.0 • [Train: stable]
 
 - feat(poznote): update image ghcr.io/timothepoznanski/poznote 7.3.0 → 7.4.0 (#56623) • [`4240814`](https://github.com/trueforge-org/truecharts/commit/4240814c56dfd0d81cb0aabccd5649cb6c1c3b0d) • [@TrueCharts Bot] (2026-12-12)

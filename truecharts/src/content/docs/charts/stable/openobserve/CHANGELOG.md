@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.3.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.12.1 → 32.15.0 (#56663) • [`b7d5197`](https://github.com/trueforge-org/truecharts/commit/b7d519794b9646cbdc8507a3562d2faf8e00092b) • [@TrueCharts Bot] (2026-12-13)
+
 ## 5.2.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.8.5 → 32.12.1 (#56424) • [`13a0a6e`](https://github.com/trueforge-org/truecharts/commit/13a0a6ea27e666d02b333183ac514ba0a4963225) • [@TrueForge Maintainer] (2026-12-10)
@@ -269,8 +273,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.21.1 • [Train: stable]
 
-- fix(helm-deps): update chart common 28.32.2 → 28.32.5 (#45514) • [`772ec1b`](https://github.com/trueforge-org/truecharts/commit/772ec1b1b4c77761674586d56cb4615b653c9699) • [@TrueCharts Bot] (2026-02-24)
 - fix(openobserve): update image public.ecr.aws/zinclabs/openobserve v0.60.0 → v0.60.1 (#45515) • [`3c9b8c9`](https://github.com/trueforge-org/truecharts/commit/3c9b8c9944f9322af37c88cd5d2b4959c3649dbc) • [@TrueCharts Bot] (2026-02-24)
+- fix(helm-deps): update chart common 28.32.2 → 28.32.5 (#45514) • [`772ec1b`](https://github.com/trueforge-org/truecharts/commit/772ec1b1b4c77761674586d56cb4615b653c9699) • [@TrueCharts Bot] (2026-02-24)
 
 ## 1.21.0 • [Train: stable]
 
