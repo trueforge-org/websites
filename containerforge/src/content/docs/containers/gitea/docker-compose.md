@@ -64,7 +64,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: gitea
-#       POSTGRES_PASSWORD: 8853a4216861628800105a6f1685ff47WORD
+#       POSTGRES_PASSWORD: db15cdce7db50c4c52179da84887e006WORD
 #       POSTGRES_USER: gitea
 #       TZ: Etc/UTC
 #     group_add:

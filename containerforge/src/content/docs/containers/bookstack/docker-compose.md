@@ -37,7 +37,7 @@ services:
       APP_URL: ""
       DB_DATABASE: bookstack
       DB_HOST: ""
-      DB_PASS: a67405348f8e29a78f0b4d196f2fedc2WORD
+      DB_PASS: d500d47ca08407d3523a470e2bede798WORD
       DB_PORT: "3306"
       DB_USER: bookstack
       QUEUE_CONNECTION: database
@@ -74,8 +74,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: bookstack
-#       MARIADB_PASSWORD: a67405348f8e29a78f0b4d196f2fedc2WORD
-#       MARIADB_ROOT_PASSWORD: 815e62e8a071484dce831dd84970ef75WORD
+#       MARIADB_PASSWORD: d500d47ca08407d3523a470e2bede798WORD
+#       MARIADB_ROOT_PASSWORD: 6d3d7f56fafec200b23088fb56d8d2e3WORD
 #       MARIADB_USER: bookstack
 #       TZ: Etc/UTC
 #     group_add:

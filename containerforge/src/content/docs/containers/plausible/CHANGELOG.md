@@ -14,5 +14,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.2.2 • [Train: ]
 
 - BREAKING CHANGE(deps): Update Node.js 24.24.0 → 26.15.0 (#6257) • [`526bc2b`](https://github.com/trueforge-org/truecharts/commit/526bc2bef544d8b7e8d0ad9d5c5ae514ff984569) • [@TrueCharts Bot] (2026-12-14)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(deps): update node.js 24.23.0 → 24.24.0 (#6208) • [`2f3fadc`](https://github.com/trueforge-org/truecharts/commit/2f3fadce4adf93f673025ca32eca004f32060ed9) • [@TrueCharts Bot] (2026-12-12)
