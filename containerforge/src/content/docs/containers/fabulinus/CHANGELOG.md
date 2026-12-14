@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.14 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(fabulinus): add fabulinus image (#5742) • [`c4af9fa`](https://github.com/trueforge-org/truecharts/commit/c4af9fa31263675bb7e3d4b19242916a217eaebb) • [@Kjeld Schouten] (2026-12-11)

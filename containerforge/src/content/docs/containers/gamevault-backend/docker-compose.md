@@ -72,7 +72,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: gamevault-backend
-      POSTGRES_PASSWORD: 980190addcb66c0dab005e8442bf56f7WORD
+      POSTGRES_PASSWORD: 607364f48c3354876df905caddd45b72WORD
       POSTGRES_USER: gamevault-backend
       TZ: Etc/UTC
     group_add:
