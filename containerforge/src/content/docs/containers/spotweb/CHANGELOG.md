@@ -1,0 +1,25 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//spotweb)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.6.0 • [Train: ]
+
+- feat(deps): update spotweb/spotweb 1.5.9 → 1.6.0 (#6269) • [`e2eeab5`](https://github.com/trueforge-org/truecharts/commit/e2eeab5875f42c187b58162dafd1960613f700c0) • [@TrueCharts Bot] (2026-12-12)
+
+## 1.5.9 • [Train: ]
+
+- fix(deps): update spotweb/spotweb 1.5.8 → 1.5.9 (#6266) • [`2ef023b`](https://github.com/trueforge-org/truecharts/commit/2ef023b5de39cc51a09bba22a26fdf0772292e03) • [@TrueCharts Bot] (2026-12-12)
+
+## 1.5.8 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

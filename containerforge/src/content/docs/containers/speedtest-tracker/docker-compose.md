@@ -38,13 +38,13 @@ services:
       DB_CONNECTION: sqlite
       DB_DATABASE: ""
       DB_HOST: ""
-      DB_PASSWORD: 230630ea514336425aed82d8d9d92432WORD
+      DB_PASSWORD: e83c33d94ce12254e32a27b02793acf6WORD
       DB_PORT: ""
       DB_USERNAME: ""
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/speedtest-tracker:1.15.1
+    image: ghcr.io/trueforge-org/speedtest-tracker:1.15.3
     restart: unless-stopped
     shm_size: 256M
     volumes:
@@ -63,7 +63,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: speedtest-tracker
-#       POSTGRES_PASSWORD: 230630ea514336425aed82d8d9d92432WORD
+#       POSTGRES_PASSWORD: e83c33d94ce12254e32a27b02793acf6WORD
 #       POSTGRES_USER: speedtest-tracker
 #       TZ: Etc/UTC
 #     group_add:

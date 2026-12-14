@@ -1,0 +1,24 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//homepage)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.10.0 • [Train: ]
+
+- feat(deps): update gethomepage/homepage v2.9.0 → v2.10.0 (#6182) • [`45c068a`](https://github.com/trueforge-org/truecharts/commit/45c068a8a5c24b9974c84d700eeda4435f779df7) • [@TrueCharts Bot] (2026-12-12)
+
+## 2.9.1 • [Train: ]
+
+- fix(deps): update gethomepage/homepage v2.9.0 → v2.9.1 (#6160) • [`2cc453f`](https://github.com/trueforge-org/truecharts/commit/2cc453f00aad2f577f5eadee07b4f25931c143ef) • [@TrueCharts Bot] (2026-12-12)
+
+## 2.9.0 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#6008) • [`0285113`](https://github.com/trueforge-org/truecharts/commit/0285113d8252172dd9c8464abb7d96d06e13a40a) • [@TrueCharts Bot] (2026-12-11)

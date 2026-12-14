@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//memories-of-mars)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 20180105.0.0 • [Train: ]
+
+- fix(apps): use skip-container-tests instead of requires-kubernetes for non-Kubernetes apps • [`9e9fb53`](https://github.com/trueforge-org/truecharts/commit/9e9fb53ce2cfbfc2a629adff8d59c7498b1c4c5c) • [@Kjeld Schouten] (2026-12-14)
+- feat(memories-of-mars): add memories-of-mars image (#5444) • [`6ea6eaf`](https://github.com/trueforge-org/truecharts/commit/6ea6eafe74af4d85572c8b88b3bf0a54ec8d389d) • [@Kjeld Schouten] (2026-12-08)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//redm)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2026.12.14 • [Train: ]
+
+- feat(redm): add redm image (#5681) • [`8599e6b`](https://github.com/trueforge-org/truecharts/commit/8599e6b238a219c70b5d4c6cf95603bef53fc0a4) • [@Kjeld Schouten] (2026-12-11)

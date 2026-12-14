@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//threadfin)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.2.37 • [Train: ]
+
+- feat(threadfin): add threadfin image (#5364) • [`3df93a3`](https://github.com/trueforge-org/truecharts/commit/3df93a37366b73744671d6222755eb6dc8b83ad0) • [@Kjeld Schouten] (2026-12-08)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//fileshelter)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 6.4.0 • [Train: ]
+
+- fix(deps): update emweb/wt 4.15.0 → 4.15.1 (#6034) • [`b7814d2`](https://github.com/trueforge-org/truecharts/commit/b7814d271160512c35f9156936df8252482d47a7) • [@TrueCharts Bot] (2026-12-12)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//ntfy)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.38.4 • [Train: ]
+
+- fix(deps): update binwiederhier/ntfy v2.38.3 → v2.38.4 (#6013) • [`3455056`](https://github.com/trueforge-org/truecharts/commit/345505640617db0289aa3878f6f1b32b1254d818) • [@TrueCharts Bot] (2026-12-11)

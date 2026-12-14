@@ -1,0 +1,55 @@
+---
+title: Docker-Compose
+---
+
+:::warning
+
+These settings are best-effort and will likely require additional work to implement
+
+:::
+
+Every docker-container we build, can be easily loaded using a docker-compose file.
+
+Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
+Any optional dependancies or env-vars are commented out.
+
+Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
+
+Source: [{{ SOURCE }}]({{ SOURCE }})
+
+## docker-compose.yaml
+
+```yaml
+name: ddns-route53
+services:
+  ddns-route53:
+    cap_drop:
+      - ALL
+    container_name: ddns-route53
+    privileged: false
+    deploy:
+      resources:
+        limits:
+          cpus: 4
+          memory: 4G
+    environment:
+      DDNSR53_CREDENTIALS_ACCESSKEYID: ""
+      DDNSR53_CREDENTIALS_SECRETACCESSKEY: ""
+      DDNSR53_ROUTE53_HOSTEDZONEID: ""
+      DDNSR53_ROUTE53_RECORDSSET_0_NAME: ""
+      DDNSR53_ROUTE53_RECORDSSET_0_TTL: "300"
+      DDNSR53_ROUTE53_RECORDSSET_0_TYPE: A
+      LOG_LEVEL: info
+      SCHEDULE: '*/30 * * * *'
+      TZ: Etc/UTC
+    group_add:
+      - "568"
+    image: ghcr.io/trueforge-org/ddns-route53:2.16.1
+    restart: unless-stopped
+    shm_size: 256M
+    volumes:
+      - type: bind
+        source: /mnt/tank/apps/ddns-route53/config
+        target: /config
+        read_only: false
+```

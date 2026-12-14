@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//watcharr)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 4.5.1 • [Train: ]
+
+- feat(deps): update sbondco/watcharr v4.4.0 → v4.5.1 (#6224) • [`861f809`](https://github.com/trueforge-org/truecharts/commit/861f8092cee457b1c665d5f5e828964814530b05) • [@TrueCharts Bot] (2026-12-12)

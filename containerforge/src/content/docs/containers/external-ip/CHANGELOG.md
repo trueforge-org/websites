@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//external-ip)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.0.0 • [Train: ]
+
+- feat(deps): update apprise 2.3.0 → 2.4.0 (#6111) • [`d3894cf`](https://github.com/trueforge-org/truecharts/commit/d3894cf438cf26953a40661c8c04bb2db82b110a) • [@TrueCharts Bot] (2026-12-12)
+- feat(external-ip): add external-ip image (#5297) • [`35c54d6`](https://github.com/trueforge-org/truecharts/commit/35c54d67ee7d3ce09652bc8dab73ac8ee350ec20) • [@Kjeld Schouten] (2026-12-08)

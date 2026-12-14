@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//seedsync)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.8.6 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- feat(seedsync): add seedsync image (#5586) • [`6d2556c`](https://github.com/trueforge-org/truecharts/commit/6d2556cefdf9295936a361d26821fd0f44595c74) • [@Kjeld Schouten] (2026-12-11)

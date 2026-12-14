@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//sftpgo)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.8.0 • [Train: ]
+
+- feat(deps): update drakkan/sftpgo v2.7.6 → v2.8.0 (#6177) • [`4078783`](https://github.com/trueforge-org/truecharts/commit/40787836def4be85cb4c599ea4e7ae70befe18ab) • [@TrueCharts Bot] (2026-12-12)

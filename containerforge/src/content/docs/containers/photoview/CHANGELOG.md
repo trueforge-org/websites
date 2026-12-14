@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//photoview)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.4.0 • [Train: ]
+
+- fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)
+- chore(deps): update photoview/dependencies:trixie docker digest digest to 0ee91ff (#6004) • [`7eee25a`](https://github.com/trueforge-org/truecharts/commit/7eee25ac69b8798d74100abbe8faaa22b0fe043b) • [@TrueCharts Bot] (2026-12-11)

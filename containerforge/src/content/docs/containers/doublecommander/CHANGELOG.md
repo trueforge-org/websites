@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//doublecommander)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.2.12 • [Train: ]
+
+- fix(deps): update doublecmd/doublecmd v1.2.11 → v1.2.12 (#6263) • [`c22fe06`](https://github.com/trueforge-org/truecharts/commit/c22fe0648d16caa8a901e9bec7b7ec57c407a4b5) • [@TrueCharts Bot] (2026-12-12)
+
+## 1.2.11 • [Train: ]
+
+- feat(doublecommander): add doublecommander image (#5846) • [`a8c8216`](https://github.com/trueforge-org/truecharts/commit/a8c821655fcde765e42e3f971f0664b7977986d5) • [@Kjeld Schouten] (2026-12-08)

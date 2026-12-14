@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//speedtest-exporter)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.5.4 • [Train: ]
+
+- fix(deps): update werkzeug 3.1.3 → 3.1.9 (#6103) • [`1fcaf9f`](https://github.com/trueforge-org/truecharts/commit/1fcaf9f66be07f8342ac5deb5dff47a8e245527b) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update flask 3.1.2 → 3.1.3 (#6155) • [`f60910e`](https://github.com/trueforge-org/truecharts/commit/f60910ed226cb13e6c34851e4c45e698a030d00d) • [@TrueCharts Bot] (2026-12-12)

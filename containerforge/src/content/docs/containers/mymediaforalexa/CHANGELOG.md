@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//mymediaforalexa)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.3.156 • [Train: ]
+
+- feat(mymediaforalexa): add mymediaforalexa image (#5552) • [`6c3928d`](https://github.com/trueforge-org/truecharts/commit/6c3928d0b814e62f9fdff2f3e510090dc3f73af6) • [@Kjeld Schouten] (2026-12-11)

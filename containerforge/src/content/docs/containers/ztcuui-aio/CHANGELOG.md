@@ -1,0 +1,21 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//ztcuui-aio)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2025.8.11 • [Train: ]
+
+- BREAKING CHANGE(deps): Update kmahyyg/ztncui-aio v2024.5.3-rc1 → v2025.08.11-rc1 (#6127) • [`2e0f695`](https://github.com/trueforge-org/truecharts/commit/2e0f69509f9c0a95524173d2c68cbeb8019fdada) • [@TrueCharts Bot] (2026-12-14)
+
+## 2024.5.3 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- feat(ztcuui-aio): add ztcuui-aio image (#5938) • [`601c15c`](https://github.com/trueforge-org/truecharts/commit/601c15ce47ead35d486194ff7ea66ac14e3821ec) • [@Kjeld Schouten] (2026-12-11)

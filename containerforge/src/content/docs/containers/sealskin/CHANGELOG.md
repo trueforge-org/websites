@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.5.3 • [Train: ]
+
+- fix(deps): update selkies-project/sealskin 0.5.2 → 0.5.3 (#5971) • [`cb4a3ee`](https://github.com/trueforge-org/truecharts/commit/cb4a3ee24a93323d42f75d82c3346b79bed9bce3) • [@TrueCharts Bot] (2026-12-02)
+
 ## 0.5.2 • [Train: ]
 
 - fix(deps): update selkies-project/sealskin 0.5.1 → 0.5.2 (#4961) • [`ecf7f51`](https://github.com/trueforge-org/truecharts/commit/ecf7f51ab497be3d8730c314c22fcde81e2ec0a5) • [@TrueCharts Bot] (2026-11-25)
@@ -79,7 +83,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - refactor(settings): audit env/ports/volumes across all apps (#2090) • [`6249d10`](https://github.com/trueforge-org/truecharts/commit/6249d10f99fc4515d01a965daf511ca00eb2b3ba) • [@Copilot] (2026-04-24)
 - move settings schema to forgetool • [`90d1387`](https://github.com/trueforge-org/truecharts/commit/90d13871348e2629a401d53a27b6e3dc9590aa44) • [@Kjeld Schouten] (2026-04-24)
-- first work on docker-compose-file generation • [`5392444`](https://github.com/trueforge-org/truecharts/commit/53924449b9d4138344b638061563b5a788f59ea1) • [@Kjeld Schouten] (2026-04-23)
 - improve settings.yaml quality • [`ba4f7a3`](https://github.com/trueforge-org/truecharts/commit/ba4f7a37bc156ef1ac9823442e179284fa5af871) • [@Kjeld Schouten] (2026-04-23)
 - fix(ubuntu): fix yaml and update ubuntu tests (#1902) • [`91b5362`](https://github.com/trueforge-org/truecharts/commit/91b5362fc0dacdd7d544f9457e5826f99a70c16f) • [@Alfred Göppel] (2026-04-19)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.13.12 → 3.13.13 (#1833) • [`04634f7`](https://github.com/trueforge-org/truecharts/commit/04634f7182dd54f832c43cd9506fde5364b5ec1f) • [@TrueCharts Bot] (2026-04-18)

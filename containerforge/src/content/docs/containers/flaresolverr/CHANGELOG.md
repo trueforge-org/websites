@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//flaresolverr)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.5.2 • [Train: ]
+
+- feat(flaresolverr): add flaresolverr image (#5869) • [`d5e628a`](https://github.com/trueforge-org/truecharts/commit/d5e628a8f3b4afc25142dbcea975fe9ae74daa3f) • [@Kjeld Schouten] (2026-12-08)

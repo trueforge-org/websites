@@ -1,0 +1,69 @@
+---
+title: Docker-Compose
+---
+
+:::warning
+
+These settings are best-effort and will likely require additional work to implement
+
+:::
+
+Every docker-container we build, can be easily loaded using a docker-compose file.
+
+Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
+Any optional dependancies or env-vars are commented out.
+
+Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
+
+Source: [{{ SOURCE }}]({{ SOURCE }})
+
+## docker-compose.yaml
+
+```yaml
+name: avm-exporter
+services:
+  avm-exporter:
+    cap_drop:
+      - ALL
+    container_name: avm-exporter
+    privileged: false
+    deploy:
+      resources:
+        limits:
+          cpus: 4
+          memory: 4G
+    environment:
+      FRITZ_ALLOW_UNSAFE_MD5_PASSWORD: "false"
+      FRITZ_CONFIG_FILE: /config/config.yaml
+      FRITZ_CONNECTION_TIMEOUT: "10"
+      FRITZ_DEVICE_PORT: ""
+      FRITZ_HOST_INFO: "false"
+      FRITZ_HOSTNAME: fritz.box
+      FRITZ_LISTEN_ADDRESS: 0.0.0.0
+      FRITZ_LOG_LEVEL: INFO
+      FRITZ_NAME: ""
+      FRITZ_PASSWORD: ""
+      FRITZ_PASSWORD_FILE: ""
+      FRITZ_PORT: "9787"
+      FRITZ_REMOTE_ACCESS: ""
+      FRITZ_USE_TLS: "false"
+      FRITZ_USERNAME: ""
+      FRITZ_WIFI_CLIENT_INFO: "false"
+      TZ: Etc/UTC
+    group_add:
+      - "568"
+    image: ghcr.io/trueforge-org/avm-exporter:4.0.3
+    ports:
+      - mode: ingress
+        # host_ip: 127.0.0.1
+        target: 9787
+        published: "9787"
+        protocol: tcp
+    restart: unless-stopped
+    shm_size: 256M
+    volumes:
+      - type: bind
+        source: /mnt/tank/apps/avm-exporter/config
+        target: /config
+        read_only: false
+```

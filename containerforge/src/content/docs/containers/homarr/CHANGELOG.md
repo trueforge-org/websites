@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//homarr)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.15.0 • [Train: ]
+
+- feat(homarr): add homarr image (#5877) • [`b4daf0f`](https://github.com/trueforge-org/truecharts/commit/b4daf0f1ea10b12bd48cb46f0ea2f2b387ae8f47) • [@Kjeld Schouten] (2026-12-08)

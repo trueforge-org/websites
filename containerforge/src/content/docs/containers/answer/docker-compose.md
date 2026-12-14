@@ -1,0 +1,103 @@
+---
+title: Docker-Compose
+---
+
+:::warning
+
+These settings are best-effort and will likely require additional work to implement
+
+:::
+
+Every docker-container we build, can be easily loaded using a docker-compose file.
+
+Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
+Any optional dependancies or env-vars are commented out.
+
+Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
+
+Source: [{{ SOURCE }}]({{ SOURCE }})
+
+## docker-compose.yaml
+
+```yaml
+name: answer
+services:
+  answer:
+    cap_drop:
+      - ALL
+    container_name: answer
+    privileged: false
+    deploy:
+      resources:
+        limits:
+          cpus: 4
+          memory: 4G
+    environment:
+      ADMIN_EMAIL: ""
+      ADMIN_NAME: ""
+      ADMIN_PASSWORD: ""
+      AUTO_INSTALL: ""
+      CONTACT_EMAIL: ""
+      DB_FILE: ""
+      DB_HOST: ""
+      DB_NAME: ""
+      DB_PASSWORD: ""
+      DB_TYPE: ""
+      DB_USERNAME: ""
+      EXTERNAL_CONTENT_DISPLAY: ""
+      INSTALL_PORT: "8080"
+      LANGUAGE: en_US
+      LOG_LEVEL: ""
+      LOG_PATH: ""
+      SITE_ADDR: 0.0.0.0:8080
+      SITE_NAME: ""
+      SITE_URL: ""
+      SWAGGER_ADDRESS_PORT: ""
+      SWAGGER_HOST: ""
+      TZ: Etc/UTC
+    group_add:
+      - "568"
+    image: ghcr.io/trueforge-org/answer:2.0.3
+    ports:
+      - mode: ingress
+        # host_ip: 127.0.0.1
+        target: 8080
+        published: "8080"
+        protocol: tcp
+    restart: unless-stopped
+    shm_size: 256M
+    volumes:
+      - type: bind
+        source: /mnt/tank/apps/answer/config
+        target: /config
+        read_only: false
+#   postgresql:
+#     cap_drop:
+#       - ALL
+#     container_name: postgresql
+#     deploy:
+#       resources:
+#         limits:
+#           cpus: 4
+#           memory: "4294967296"
+#     environment:
+#       POSTGRES_DB: answer
+#       POSTGRES_PASSWORD: 0484e4a981319856538882b16cc7c26aWORD
+#       POSTGRES_USER: answer
+#       TZ: Etc/UTC
+#     group_add:
+#       - "568"
+#     image: ghcr.io/trueforge-org/postgresql:18.6
+#     ports:
+#       - mode: ingress
+#         host_ip: 127.0.0.1
+#         target: 5432
+#         published: "5432"
+#         protocol: tcp
+#     restart: unless-stopped
+#     shm_size: "268435456"
+#     volumes:
+#       - type: bind
+#         source: /mnt/tank/apps/postgresql/config
+#         target: /config
+```

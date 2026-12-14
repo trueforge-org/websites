@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//nebula-sync)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.11.3 • [Train: ]
+
+- feat(nebula-sync): add nebula-sync image (#5452) • [`2f7bb03`](https://github.com/trueforge-org/truecharts/commit/2f7bb03a3cf1e6b529deea6acb9abfab0910a3fd) • [@Kjeld Schouten] (2026-12-08)

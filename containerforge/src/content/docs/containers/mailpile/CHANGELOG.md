@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//mailpile)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.0.0 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- feat(mailpile): add mailpile image (#5542) • [`d89d747`](https://github.com/trueforge-org/truecharts/commit/d89d747fbfa356fd51ba0c2f6d05ebfc14e79780) • [@Kjeld Schouten] (2026-12-11)

@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//aurral)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.4.0 • [Train: ]
+
+- feat(deps): update lklynet/aurral v3.2.0 → v3.4.0 (#6201) • [`ebfb934`](https://github.com/trueforge-org/truecharts/commit/ebfb934482a8028d618ff361d73d28fb32412292) • [@TrueCharts Bot] (2026-12-12)
+
+## 3.2.0 • [Train: ]
+
+- feat(deps): update cloudflare/cloudflared docker tag 2026.11.2 → 2026.12.0 (#6167) • [`b584e4d`](https://github.com/trueforge-org/truecharts/commit/b584e4d8f6cba7c217945454b043641f074baaf5) • [@TrueCharts Bot] (2026-12-12)

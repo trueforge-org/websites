@@ -1,0 +1,21 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//universal-media-server)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 15.10.0 • [Train: ]
+
+- feat(deps): update universalmediaserver/universalmediaserver 15.9.0 → 15.10.0 (#6231) • [`9e33bf8`](https://github.com/trueforge-org/truecharts/commit/9e33bf8ff3490c6bfeaddf122dd88f7a92d294e6) • [@TrueCharts Bot] (2026-12-12)
+
+## 15.9.0 • [Train: ]
+
+- chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 7c99cf3 (#5974) • [`b969d7e`](https://github.com/trueforge-org/truecharts/commit/b969d7e6a238cd3dc273ceae00702c512300e473) • [@TrueCharts Bot] (2026-12-12)
+- feat(universal-media-server): add universal-media-server image (#5604) • [`1207962`](https://github.com/trueforge-org/truecharts/commit/120796207d9be3540581667558067511f8f0f4c1) • [@Kjeld Schouten] (2026-12-11)

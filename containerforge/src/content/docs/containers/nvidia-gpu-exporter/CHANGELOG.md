@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//nvidia-gpu-exporter)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.2.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update utkuozdemir/nvidia_gpu_exporter v1.19.0 → v2.2.0 (#6140) • [`57ad4b6`](https://github.com/trueforge-org/truecharts/commit/57ad4b6f0ec7385dca1666e5bcbe54fb9d0bb44a) • [@TrueCharts Bot] (2026-12-14)

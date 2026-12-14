@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//weblate)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2026.12.2 • [Train: ]
+
+- fix(deps): update weblate 2026.12 → 2026.12.2 (#6102) • [`2b398c7`](https://github.com/trueforge-org/truecharts/commit/2b398c7aa1939af52201efb49939b2c29f4882f1) • [@TrueCharts Bot] (2026-12-12)

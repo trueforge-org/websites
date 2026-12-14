@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//longvinter)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 20180105.0.0 • [Train: ]
+
+- fix(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd docker tag 20180105 → 20180105.0.0 (#6104) • [`89ac91f`](https://github.com/trueforge-org/truecharts/commit/89ac91fadb1105cfc8583f89cf7a6c024d9f00c6) • [@TrueCharts Bot] (2026-12-12)
+- feat(longvinter): add longvinter image (#5443) • [`69193f1`](https://github.com/trueforge-org/truecharts/commit/69193f1d32a88a472cbba6bf526f2a5012ec7cab) • [@Kjeld Schouten] (2026-12-08)

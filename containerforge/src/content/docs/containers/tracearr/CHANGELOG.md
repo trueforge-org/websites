@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//tracearr)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.3.1 • [Train: ]
+
+- fix(deps): update connorgallopo/tracearr v3.3.0 → v3.3.1 (#6347) • [`7120ca6`](https://github.com/trueforge-org/truecharts/commit/7120ca685e199091ff062084316c76197f2d308e) • [@TrueCharts Bot] (2026-12-14)
+
+## 3.3.0 • [Train: ]
+
+- feat(deps): update pnpm to v12.29.0 (#6218) • [`4098bac`](https://github.com/trueforge-org/truecharts/commit/4098bac411689c0fc393d3e045fb36899ccf3b00) • [@TrueCharts Bot] (2026-12-12)

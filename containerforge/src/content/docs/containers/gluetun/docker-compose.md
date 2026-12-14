@@ -23,6 +23,13 @@ Source: [{{ SOURCE }}]({{ SOURCE }})
 name: gluetun
 services:
   gluetun:
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - MKNOD
+      - NET_ADMIN
+      - SETGID
+      - SETUID
     cap_drop:
       - ALL
     container_name: gluetun

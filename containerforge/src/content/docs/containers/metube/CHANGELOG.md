@@ -1,0 +1,24 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//metube)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2026.12.14 • [Train: ]
+
+- fix(deps): update alexta69/metube 2026.12.11 → 2026.12.14 (#6322) • [`9541f01`](https://github.com/trueforge-org/truecharts/commit/9541f01b4e538d53a7b407f1f0ebf82586b9db45) • [@TrueCharts Bot] (2026-12-14)
+
+## 2026.12.11 • [Train: ]
+
+- feat(deps): update alexta69/metube 2026.11.24 → 2026.12.11 (#6110) • [`492c37a`](https://github.com/trueforge-org/truecharts/commit/492c37a158ee8573511d26b6cd5dc743d0a14edd) • [@TrueCharts Bot] (2026-12-12)
+
+## 2026.11.24 • [Train: ]
+
+- fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)

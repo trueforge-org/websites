@@ -34,7 +34,7 @@ services:
           memory: 4G
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/go-yq:4.54.3
+    image: ghcr.io/trueforge-org/go-yq:4.55.1
     restart: unless-stopped
     shm_size: 256M
     volumes:

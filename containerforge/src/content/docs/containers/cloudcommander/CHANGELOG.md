@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//cloudcommander)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 19.25.4 • [Train: ]
+
+- fix(deps): update cloudcmd 19.25.3 → 19.25.4 (#6286) • [`fd179d0`](https://github.com/trueforge-org/truecharts/commit/fd179d056b4f78fe64ff15519ba978116348c3cb) • [@TrueCharts Bot] (2026-12-12)
+
+## 19.25.3 • [Train: ]
+
+- fix(deps): update cloudcmd 19.25.0 → 19.25.3 (#6018) • [`9c7e729`](https://github.com/trueforge-org/truecharts/commit/9c7e729156ee463c806f157b29ddcfe63d777011) • [@TrueCharts Bot] (2026-12-11)

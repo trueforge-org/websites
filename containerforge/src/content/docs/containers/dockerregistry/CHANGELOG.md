@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//dockerregistry)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.1.4 • [Train: ]
+
+- fix(deps): update distribution/distribution v3.1.2 → v3.1.4 (#6024) • [`0fd7e6a`](https://github.com/trueforge-org/truecharts/commit/0fd7e6a732898c623bda4790985e05ed9b3616d5) • [@TrueCharts Bot] (2026-12-12)
+
+## 3.1.2 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)

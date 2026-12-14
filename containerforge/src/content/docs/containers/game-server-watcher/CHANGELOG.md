@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//game-server-watcher)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.1.27 • [Train: ]
+
+- fix(deps): update a-sync/game-server-watcher v3.1.26 → v3.1.27 (#6010) • [`675510a`](https://github.com/trueforge-org/truecharts/commit/675510a42b83b5dbbe891b8ba08bab208d02391d) • [@TrueCharts Bot] (2026-12-11)
+
+## 3.1.26 • [Train: ]
+
+- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//slskd)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.26.2 • [Train: ]
+
+- feat(slskd): add slskd image (#5474) • [`3b74671`](https://github.com/trueforge-org/truecharts/commit/3b7467197730495451631985b93f42a22ff27039) • [@Kjeld Schouten] (2026-12-08)

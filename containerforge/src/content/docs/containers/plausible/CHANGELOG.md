@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//plausible)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.2.2 • [Train: ]
+
+- BREAKING CHANGE(deps): Update Node.js 24.24.0 → 26.15.0 (#6257) • [`526bc2b`](https://github.com/trueforge-org/truecharts/commit/526bc2bef544d8b7e8d0ad9d5c5ae514ff984569) • [@TrueCharts Bot] (2026-12-14)
+- feat(deps): update node.js 24.23.0 → 24.24.0 (#6208) • [`2f3fadc`](https://github.com/trueforge-org/truecharts/commit/2f3fadce4adf93f673025ca32eca004f32060ed9) • [@TrueCharts Bot] (2026-12-12)

@@ -36,7 +36,7 @@ services:
       DB_DATABASE: prowlarr
       DB_HOST: postgresql
       DB_LOGSDB: prowlarr-log
-      DB_PASSWORD: 31a65095446479c6709e2b70c093b5deWORD
+      DB_PASSWORD: bded61059b6acc2100e0d88e02b88b1eWORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: prowlarr
@@ -44,7 +44,7 @@ services:
       UMASK: "002"
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/prowlarr:3.1.0.5799
+    image: ghcr.io/trueforge-org/prowlarr:3.2.0.5840
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: prowlarr
-#       POSTGRES_PASSWORD: 31a65095446479c6709e2b70c093b5deWORD
+#       POSTGRES_PASSWORD: bded61059b6acc2100e0d88e02b88b1eWORD
 #       POSTGRES_USER: prowlarr
 #       TZ: Etc/UTC
 #     group_add:

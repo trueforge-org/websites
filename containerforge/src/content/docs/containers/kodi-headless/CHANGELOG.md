@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//kodi-headless)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 21.3.0 • [Train: ]
+
+- feat(kodi-headless): add kodi-headless image (#5769) • [`f7956d6`](https://github.com/trueforge-org/truecharts/commit/f7956d69ce89187d7e3b4a825289f27d22723aef) • [@Kjeld Schouten] (2026-12-11)

@@ -33,11 +33,11 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      DATABASE_URL: mysql://kimai:2733677b4fd1f488a587cee4d9f9690fWORD@mariadb:3306/kimai
+      DATABASE_URL: mysql://kimai:c80662bf7fc66659fee20284eefc810bWORD@mariadb:3306/kimai
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/kimai:2.73.0
+    image: ghcr.io/trueforge-org/kimai:2.75.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -68,8 +68,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: kimai
-      MARIADB_PASSWORD: 2733677b4fd1f488a587cee4d9f9690fWORD
-      MARIADB_ROOT_PASSWORD: 8d299d1d03c012083b3ca2e181d148e4WORD
+      MARIADB_PASSWORD: c80662bf7fc66659fee20284eefc810bWORD
+      MARIADB_ROOT_PASSWORD: 60ea982ae84bfadfd3915c87ec63dcfeWORD
       MARIADB_USER: kimai
       TZ: Etc/UTC
     group_add:

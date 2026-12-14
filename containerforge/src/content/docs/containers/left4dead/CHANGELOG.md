@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//left4dead)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 20180105.0.0 • [Train: ]
+
+- chore(steamcmd-dep): pin ghcr.io/trueforge-org/steamcmd docker tag digest to cc4726c (#5983) • [`c53ba01`](https://github.com/trueforge-org/truecharts/commit/c53ba01b22dc168d44eed1dc31c3efd036fab88e) • [@TrueCharts Bot] (2026-12-12)
+- feat(left4dead): add left4dead image (#5441) • [`3f9e911`](https://github.com/trueforge-org/truecharts/commit/3f9e911dee511bfa12bc7b3fa8bac858de716651) • [@Kjeld Schouten] (2026-12-08)

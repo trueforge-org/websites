@@ -1,0 +1,21 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//victoriametrics)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.158.0 • [Train: ]
+
+- feat(deps): update victoriametrics/victoriametrics v1.157.0 → v1.158.0 (#6233) • [`ee68b38`](https://github.com/trueforge-org/truecharts/commit/ee68b38ac7edbc1c27c119b3f52a0c9ef9586317) • [@TrueCharts Bot] (2026-12-12)
+
+## 1.157.0 • [Train: ]
+
+- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)

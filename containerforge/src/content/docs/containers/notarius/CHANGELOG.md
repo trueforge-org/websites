@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//notarius)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.1.0 • [Train: ]
+
+- fix(deps): update org.apache.tomcat:tomcat 9.0.124 → 9.0.125 (#6074) • [`bbb970b`](https://github.com/trueforge-org/truecharts/commit/bbb970bbbd55705734682fe82f470015ee2f2274) • [@TrueCharts Bot] (2026-12-14)
+- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 4814692 (#6005) • [`143e51d`](https://github.com/trueforge-org/truecharts/commit/143e51d3570f222fe464a4b67c08feb178603b92) • [@TrueCharts Bot] (2026-12-11)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//cloudflared)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2026.11.2 • [Train: ]
+
+- feat(cloudflared): add cloudflared image (#5279) • [`f9fecf0`](https://github.com/trueforge-org/truecharts/commit/f9fecf00d4b8e6416b60297630dbb3667722f24b) • [@Kjeld Schouten] (2026-12-08)

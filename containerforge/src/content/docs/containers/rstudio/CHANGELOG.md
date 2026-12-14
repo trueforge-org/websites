@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//rstudio)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2026.11.0 • [Train: ]
+
+- feat(rstudio): add rstudio image (#5907) • [`87785f1`](https://github.com/trueforge-org/truecharts/commit/87785f1302cca54da80646d26068dec27634ff0e) • [@Kjeld Schouten] (2026-12-08)

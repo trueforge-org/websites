@@ -1,0 +1,26 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//grafana-image-renderer)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 5.12.15 • [Train: ]
+
+- fix(deps): update grafana/grafana-image-renderer v5.12.14 → v5.12.15 (#6333) • [`035b91f`](https://github.com/trueforge-org/truecharts/commit/035b91f93feefafb35c3ac14791314a6bc2d567b) • [@TrueCharts Bot] (2026-12-14)
+
+## 5.12.14 • [Train: ]
+
+- fix(deps): update grafana/grafana-image-renderer v5.12.12 → v5.12.14 (#6040) • [`bc3b964`](https://github.com/trueforge-org/truecharts/commit/bc3b964c12216ad21783dfcea137fc0d9e357a54) • [@TrueCharts Bot] (2026-12-12)
+- feat(deps): update playwright 1.65.2 → 1.66.0 (#6215) • [`8c24680`](https://github.com/trueforge-org/truecharts/commit/8c246805b9e96a80ceca1e826796490beb41c150) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update playwright 1.65.1 → 1.65.2 (#6075) • [`ba99f5d`](https://github.com/trueforge-org/truecharts/commit/ba99f5da975e3039da1f02111b04467722f4c490) • [@TrueCharts Bot] (2026-12-12)
+
+## 5.12.12 • [Train: ]
+
+- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//lama-cleaner)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.6.0 • [Train: ]
+
+- feat(lama-cleaner): add lama-cleaner image (#5537) • [`8ae2d57`](https://github.com/trueforge-org/truecharts/commit/8ae2d574e807797945ca5a20e4005b6a94789373) • [@Kjeld Schouten] (2026-12-11)

@@ -1,0 +1,18 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//openwebrxplus)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.2.132 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- feat(deps): update pycryptodomex 3.23.0 → 3.24.2 (#6220) • [`dacd0ce`](https://github.com/trueforge-org/truecharts/commit/dacd0cec65501a0a015bbeb3e6c5e12eb007d37b) • [@TrueCharts Bot] (2026-12-12)
+- feat(openwebrxplus): add openwebrxplus image (#5794) • [`cb1999f`](https://github.com/trueforge-org/truecharts/commit/cb1999f508b2b0fb4048c3812a1ef2a7c92b821b) • [@Kjeld Schouten] (2026-12-11)

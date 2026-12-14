@@ -1,0 +1,21 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//zurg)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.0.2 • [Train: ]
+
+- fix(deps): update debridmediamanager/zurg-public v1.0.0 → v1.0.2 (#6021) • [`a40b1f8`](https://github.com/trueforge-org/truecharts/commit/a40b1f878f060d8bbe074a1f964717ed11edbb04) • [@TrueCharts Bot] (2026-12-14)
+
+## 1.0.0 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- feat(zurg): add zurg image (#5488) • [`f6dec16`](https://github.com/trueforge-org/truecharts/commit/f6dec16b93891af9cbbd9e6d23fcdc5b2aa3814c) • [@Kjeld Schouten] (2026-12-11)

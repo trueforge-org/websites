@@ -36,7 +36,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/renovate:44.264.1
+    image: ghcr.io/trueforge-org/renovate:45.35.1
     restart: unless-stopped
     shm_size: 256M
     volumes:

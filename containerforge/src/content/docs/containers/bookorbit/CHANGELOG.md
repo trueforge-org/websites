@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//bookorbit)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.12.0 • [Train: ]
+
+- feat(deps): update bookorbit/bookorbit v3.11.0 → v3.12.0 (#6116) • [`7b7a1b8`](https://github.com/trueforge-org/truecharts/commit/7b7a1b8aff3e1338db018e7e75cbe154db43130c) • [@TrueCharts Bot] (2026-12-12)
+
+## 3.11.0 • [Train: ]
+
+- feat(bookorbit): add bookorbit image (#5634) • [`74c6a87`](https://github.com/trueforge-org/truecharts/commit/74c6a87ae90767b40684fe70b1bb71231acac679) • [@Kjeld Schouten] (2026-12-08)

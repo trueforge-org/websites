@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//ghostfolio)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.105.0 • [Train: ]
+
+- feat(deps): update ghostfolio/ghostfolio 3.104.0 → 3.105.0 (#6279) • [`eff3d47`](https://github.com/trueforge-org/truecharts/commit/eff3d477118795f913b13201842124f4e0bc92b8) • [@TrueCharts Bot] (2026-12-12)
+
+## 3.104.0 • [Train: ]
+
+- feat(deps): update ghostfolio/ghostfolio 3.101.0 → 3.104.0 (#6184) • [`48ba0ec`](https://github.com/trueforge-org/truecharts/commit/48ba0ecf982674040e3dc3433f3b3ea3744b79cc) • [@TrueCharts Bot] (2026-12-12)

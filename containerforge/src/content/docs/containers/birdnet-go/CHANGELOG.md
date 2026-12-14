@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//birdnet-go)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 20261122.0.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update tphakala/birdnet-go 20261031 → 20261122 (#6139) • [`8c2f716`](https://github.com/trueforge-org/truecharts/commit/8c2f7163feb669261d2a4dc9409cca01679bd052) • [@TrueCharts Bot] (2026-12-14)
+
+## 20261031.0.0 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)

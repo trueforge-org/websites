@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//baikal)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.13.1 • [Train: ]
+
+- fix(deps): update sabre-io/baikal 0.13.0 → 0.13.1 (#6088) • [`3c103ac`](https://github.com/trueforge-org/truecharts/commit/3c103acc67f35d4f710473e2b20556ce53c89223) • [@TrueCharts Bot] (2026-12-12)
+
+## 0.13.0 • [Train: ]
+
+- feat(baikal): add baikal image (#5721) • [`341d198`](https://github.com/trueforge-org/truecharts/commit/341d198be4fa3e369ca660e98dcb5aaa1cdfcdae) • [@Kjeld Schouten] (2026-12-11)

@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//fireflyiii)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 6.7.18 • [Train: ]
+
+- fix(deps): update firefly-iii/firefly-iii v6.7.17 → v6.7.18 (#6325) • [`f548f65`](https://github.com/trueforge-org/truecharts/commit/f548f652b5e4b598767f47a06870ca67baeae97d) • [@TrueCharts Bot] (2026-12-14)
+
+## 6.7.17 • [Train: ]
+
+- fix(deps): update firefly-iii/firefly-iii v6.7.15 → v6.7.17 (#6154) • [`56ab2a7`](https://github.com/trueforge-org/truecharts/commit/56ab2a7f6b11f1f772a45411cce1f72b390cf722) • [@TrueCharts Bot] (2026-12-12)

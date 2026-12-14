@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//backrest)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.15.1 • [Train: ]
+
+- feat(deps): update garethgeorge/backrest v1.14.1 → v1.15.1 (#6180) • [`9efc176`](https://github.com/trueforge-org/truecharts/commit/9efc176f33a925ad62fa65da3dfc10fc3e38569f) • [@TrueCharts Bot] (2026-12-12)
+
+## 1.14.1 • [Train: ]
+
+- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

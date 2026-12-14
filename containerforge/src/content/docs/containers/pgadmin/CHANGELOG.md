@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//pgadmin)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 9.20.0 • [Train: ]
+
+- feat(deps): update pgadmin4 9.19 → 9.20 (#6212) • [`b148628`](https://github.com/trueforge-org/truecharts/commit/b1486280bd78a1b3cb3f6aabfeaf3c82d2a5573c) • [@TrueCharts Bot] (2026-12-12)
+
+## 9.19.0 • [Train: ]
+
+- feat(pgadmin): add pgadmin image (#5565) • [`8fae234`](https://github.com/trueforge-org/truecharts/commit/8fae234a668b454db83248d64c0e8e20be092fb1) • [@Kjeld Schouten] (2026-12-11)

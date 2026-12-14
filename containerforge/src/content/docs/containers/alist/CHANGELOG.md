@@ -1,0 +1,28 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//alist)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.69.0 • [Train: ]
+
+- feat(deps): update alistgo/alist v3.68.0 → v3.69.0 (#6338) • [`06a0237`](https://github.com/trueforge-org/truecharts/commit/06a023705101127beb5e1c62fc1fddd020da405e) • [@TrueCharts Bot] (2026-12-14)
+
+## 3.68.0 • [Train: ]
+
+- feat(deps): update alistgo/alist v3.67.0 → v3.68.0 (#6303) • [`a6dde43`](https://github.com/trueforge-org/truecharts/commit/a6dde43bbe797652589fe74fd50d60a40cf8b995) • [@TrueCharts Bot] (2026-12-13)
+
+## 3.67.0 • [Train: ]
+
+- feat(deps): update alistgo/alist v3.66.0 → v3.67.0 (#6246) • [`9241dda`](https://github.com/trueforge-org/truecharts/commit/9241ddabce79ae5561cda4253ba0dd8eda30f726) • [@TrueCharts Bot] (2026-12-12)
+
+## 3.66.0 • [Train: ]
+
+- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

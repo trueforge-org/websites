@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//audiobookshelf)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.39.0 • [Train: ]
+
+- feat(deps): update advplyr/audiobookshelf v2.38.0 → v2.39.0 (#6289) • [`0f9036b`](https://github.com/trueforge-org/truecharts/commit/0f9036b4bc617024834df9b7b55a47530433e438) • [@TrueCharts Bot] (2026-12-13)

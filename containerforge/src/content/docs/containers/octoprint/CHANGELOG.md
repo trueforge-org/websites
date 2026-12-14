@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//octoprint)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.0.3 • [Train: ]
+
+- fix(deps): update octoprint 2.0.2 → 2.0.3 (#6072) • [`81eb449`](https://github.com/trueforge-org/truecharts/commit/81eb4490fb8d817d81e632fa9a5356c5b0c6baf4) • [@TrueCharts Bot] (2026-12-12)
+
+## 2.0.2 • [Train: ]
+
+- some fixes • [`6c4f81d`](https://github.com/trueforge-org/truecharts/commit/6c4f81dd59e11895b33b64ea4e2f72283d854d69) • [@Kjeld Schouten] (2026-12-11)

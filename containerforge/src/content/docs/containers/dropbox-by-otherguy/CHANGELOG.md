@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//dropbox-by-otherguy)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2026.0.0 • [Train: ]
+
+- fix(apps): use skip-container-tests instead of requires-kubernetes for non-Kubernetes apps • [`9e9fb53`](https://github.com/trueforge-org/truecharts/commit/9e9fb53ce2cfbfc2a629adff8d59c7498b1c4c5c) • [@Kjeld Schouten] (2026-12-14)
+- feat(dropbox-by-otherguy): add dropbox-by-otherguy image (#5740) • [`f200611`](https://github.com/trueforge-org/truecharts/commit/f200611f82140d6cd0b7fe8b4a031b1db3285e0f) • [@Kjeld Schouten] (2026-12-11)

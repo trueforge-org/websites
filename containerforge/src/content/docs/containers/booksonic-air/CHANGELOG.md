@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//booksonic-air)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2201.1.0 • [Train: ]
+
+- chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 7c99cf3 (#5974) • [`b969d7e`](https://github.com/trueforge-org/truecharts/commit/b969d7e6a238cd3dc273ceae00702c512300e473) • [@TrueCharts Bot] (2026-12-12)
+- feat(booksonic-air): add booksonic-air image (#5615) • [`161c766`](https://github.com/trueforge-org/truecharts/commit/161c7667302d3e9113df4789d83097f518cec54e) • [@Kjeld Schouten] (2026-12-08)

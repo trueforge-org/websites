@@ -1,0 +1,24 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//qbitrr)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 5.14.11 • [Train: ]
+
+- fix(deps): update feramance/qbitrr v5.14.10-1 → v5.14.11-1 (#6309) • [`6f6f3c7`](https://github.com/trueforge-org/truecharts/commit/6f6f3c74f5cf55221744420345470601a861d0d6) • [@TrueCharts Bot] (2026-12-13)
+
+## 5.14.10 • [Train: ]
+
+- fix(deps): update feramance/qbitrr v5.14.9-5 → v5.14.10-1 (#6153) • [`421f84c`](https://github.com/trueforge-org/truecharts/commit/421f84ce7dadb339f058693fdcb40af92cf5d67d) • [@TrueCharts Bot] (2026-12-12)
+
+## 5.14.9 • [Train: ]
+
+- feat(qbitrr): add qbitrr image (#5577) • [`d4148f2`](https://github.com/trueforge-org/truecharts/commit/d4148f256fb450cb4b755a81e20e408f54130a1d) • [@Kjeld Schouten] (2026-12-08)

@@ -1,0 +1,21 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//jts3servermod)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 20240801.0.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update ghcr.io/galexrt/jts3servermod Docker tag v20240301-172535-248 → v20240801-124343-370 (#6123) • [`d6685a8`](https://github.com/trueforge-org/truecharts/commit/d6685a80b8578ef251c50325eb3da973ff9f295a) • [@TrueCharts Bot] (2026-12-14)
+
+## 20240301.0.0 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 4814692 (#6005) • [`143e51d`](https://github.com/trueforge-org/truecharts/commit/143e51d3570f222fe464a4b67c08feb178603b92) • [@TrueCharts Bot] (2026-12-11)

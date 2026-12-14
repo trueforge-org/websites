@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//sdtd)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 20180105.0.0 • [Train: ]
+
+- chore(steamcmd-dep): pin ghcr.io/trueforge-org/steamcmd docker tag digest to cc4726c (#5983) • [`c53ba01`](https://github.com/trueforge-org/truecharts/commit/c53ba01b22dc168d44eed1dc31c3efd036fab88e) • [@TrueCharts Bot] (2026-12-12)
+- feat(sdtd): add sdtd image (#5470) • [`af25ac8`](https://github.com/trueforge-org/truecharts/commit/af25ac86f13740dde710b84a2726f14d196f273d) • [@Kjeld Schouten] (2026-12-11)

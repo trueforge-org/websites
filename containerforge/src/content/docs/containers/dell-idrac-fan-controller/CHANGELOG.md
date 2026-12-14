@@ -1,0 +1,24 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//dell-idrac-fan-controller)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.112.0 • [Train: ]
+
+- feat(deps): update tigerblue77/dell_idrac_fan_controller_docker v1.111 → v1.112 (#6273) • [`5a3921e`](https://github.com/trueforge-org/truecharts/commit/5a3921e982dfac02e86705bac717752de197b5c4) • [@TrueCharts Bot] (2026-12-12)
+
+## 1.111.0 • [Train: ]
+
+- feat(deps): update tigerblue77/dell_idrac_fan_controller_docker v1.108 → v1.111 (#6228) • [`4420caf`](https://github.com/trueforge-org/truecharts/commit/4420caf19dbcadf343d86f1527917057d35173bd) • [@TrueCharts Bot] (2026-12-12)
+
+## 1.108.0 • [Train: ]
+
+- feat(dell-idrac-fan-controller): add dell-idrac-fan-controller image (#5423) • [`4baa5b9`](https://github.com/trueforge-org/truecharts/commit/4baa5b98894e34009805162bbecf56cb13b4cd37) • [@Kjeld Schouten] (2026-12-08)

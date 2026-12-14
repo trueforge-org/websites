@@ -35,11 +35,11 @@ services:
     environment:
       FG_CONFIG_FILE: /config/config.yml
       FG_LOG_LEVEL: info
-      FG_WEBUI_PASSWORD: 8b04a91d7cd513ac4fd5c254aee86b90WORD
+      FG_WEBUI_PASSWORD: 0cc64ad5bfc8a8e6c347769f66d330baWORD
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/flexget:3.22.14
+    image: ghcr.io/trueforge-org/flexget:3.22.21
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

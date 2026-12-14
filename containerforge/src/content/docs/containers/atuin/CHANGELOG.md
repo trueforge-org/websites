@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//atuin)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 18.28.0 • [Train: ]
+
+- feat(deps): update atuinsh/atuin v18.27.0 → v18.28.0 (#6163) • [`ff68792`](https://github.com/trueforge-org/truecharts/commit/ff68792cd15296d71bfb3b8526d47f969c451e00) • [@TrueCharts Bot] (2026-12-12)
+
+## 18.27.0 • [Train: ]
+
+- feat(deps): update atuinsh/atuin v18.25.1 → v18.27.0 (#6112) • [`a2996cc`](https://github.com/trueforge-org/truecharts/commit/a2996cc47077bba981fb864e5aaf5746444649bb) • [@TrueCharts Bot] (2026-12-12)

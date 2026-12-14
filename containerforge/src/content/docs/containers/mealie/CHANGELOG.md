@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//mealie)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.33.0 • [Train: ]
+
+- feat(deps): update mealie-recipes/mealie v3.32.0 → v3.33.0 (#6280) • [`59cb668`](https://github.com/trueforge-org/truecharts/commit/59cb6681c56f5c563d5722bc913a8118fd499ebc) • [@TrueCharts Bot] (2026-12-12)
+
+## 3.32.0 • [Train: ]
+
+- feat(deps): update mealie-recipes/mealie v3.31.0 → v3.32.0 (#6202) • [`f4e7037`](https://github.com/trueforge-org/truecharts/commit/f4e703711a0a1d90edf4c13f5b23a6a0940d8432) • [@TrueCharts Bot] (2026-12-12)

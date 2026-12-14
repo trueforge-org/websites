@@ -47,7 +47,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/healthchecks:5.0.3
+    image: ghcr.io/trueforge-org/healthchecks:5.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -73,7 +73,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: healthchecks
-      POSTGRES_PASSWORD: 959be0f35b56d0a5a1e267d28da1ad1cWORD
+      POSTGRES_PASSWORD: 47b9d27ea266d3cd67332869fdfc7c52WORD
       POSTGRES_USER: healthchecks
       TZ: Etc/UTC
     group_add:

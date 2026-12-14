@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//postscriptum)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 20180105.0.0 • [Train: ]
+
+- feat(postscriptum): add postscriptum image (#5464) • [`4674756`](https://github.com/trueforge-org/truecharts/commit/467475621691607bf334b44507bd345625e5d0da) • [@Kjeld Schouten] (2026-12-08)

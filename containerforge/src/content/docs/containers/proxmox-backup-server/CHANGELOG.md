@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//proxmox-backup-server)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 4.2.0 • [Train: ]
+
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- feat(proxmox-backup-server): add proxmox-backup-server image (#5805) • [`c37b7a8`](https://github.com/trueforge-org/truecharts/commit/c37b7a898eda0e9bba2848c7a159db7ba0e4a754) • [@Kjeld Schouten] (2026-12-11)

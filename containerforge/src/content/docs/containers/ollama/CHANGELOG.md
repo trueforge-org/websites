@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//ollama)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.40.22 • [Train: ]
+
+- fix(deps): update ollama/ollama v0.40.19 → v0.40.22 (#6073) • [`bea9765`](https://github.com/trueforge-org/truecharts/commit/bea9765084c6cd22428c6d7326b704134b9fd22a) • [@TrueCharts Bot] (2026-12-12)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//openhab)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 5.2.5 • [Train: ]
+
+- feat(openhab): add openhab image (#5558) • [`0fc4c1c`](https://github.com/trueforge-org/truecharts/commit/0fc4c1ca1209e215002fa5761e9d9a36ea57eb6b) • [@Kjeld Schouten] (2026-12-11)

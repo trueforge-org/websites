@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//metabase)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.65.9 • [Train: ]
+
+- fix(deps): update metabase/metabase v0.65.7 → v0.65.9 (#6067) • [`940064b`](https://github.com/trueforge-org/truecharts/commit/940064b7bcf15c51a41f99b3151693fdfabd41dc) • [@TrueCharts Bot] (2026-12-12)
+
+## 0.65.7 • [Train: ]
+
+- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//googlephotossync)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.2.5 • [Train: ]
+
+- feat(googlephotossync): add googlephotossync image (#5433) • [`4576646`](https://github.com/trueforge-org/truecharts/commit/45766463edea1c91b4f42ba0c7d2b2bc7f009d76) • [@Kjeld Schouten] (2026-12-11)

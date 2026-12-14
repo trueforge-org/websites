@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//cloudreve)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 4.20.0 • [Train: ]
+
+- feat(deps): update cloudreve/cloudreve 4.19.1 → 4.20.0 (#6170) • [`0afa74d`](https://github.com/trueforge-org/truecharts/commit/0afa74d6a836c295ec548d8bad5b4f451f442203) • [@TrueCharts Bot] (2026-12-12)

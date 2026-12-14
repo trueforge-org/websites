@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//kerio-connect)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 10.0.9 • [Train: ]
+
+- feat(kerio-connect): add kerio-connect image (#5768) • [`79e5b1d`](https://github.com/trueforge-org/truecharts/commit/79e5b1d216ddef3c686dcfe99598438704a4c728) • [@Kjeld Schouten] (2026-12-11)

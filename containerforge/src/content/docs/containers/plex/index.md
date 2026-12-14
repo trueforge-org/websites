@@ -2,7 +2,7 @@
 title: plex
 ---
 
-![Version: 1.43.5.11079-b3b13e506](https://img.shields.io/badge/Version-1.43.5.11079-b3b13e506-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 1.43.6.11212-fa660d0cd](https://img.shields.io/badge/Version-1.43.6.11212-fa660d0cd-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **plex**, including upstream sour
 | Field | Value |
 | --- | --- |
 | App | plex |
-| Version | 1.43.5.11079-b3b13e506 |
+| Version | 1.43.6.11212-fa660d0cd |
 | License | MIT |
 
 ## Source
