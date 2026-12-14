@@ -64,7 +64,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: semaphore
-#       POSTGRES_PASSWORD: a859c2acf08d1acc5333737b1cb26b85WORD
+#       POSTGRES_PASSWORD: 0b5a1c1eb1078a5f5073bdc572727becWORD
 #       POSTGRES_USER: semaphore
 #       TZ: Etc/UTC
 #     group_add:

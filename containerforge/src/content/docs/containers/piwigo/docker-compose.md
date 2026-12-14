@@ -70,8 +70,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: piwigo
-#       MARIADB_PASSWORD: 953f521aa54768590864f056b4ac2c77WORD
-#       MARIADB_ROOT_PASSWORD: a478fbf87a7a708051dc719874820d8cWORD
+#       MARIADB_PASSWORD: afa040c3bb4682471e97ee1b72b54cc8WORD
+#       MARIADB_ROOT_PASSWORD: 370b80e27a05f6fdb7f43e18c34c7e1aWORD
 #       MARIADB_USER: piwigo
 #       TZ: Etc/UTC
 #     group_add:
