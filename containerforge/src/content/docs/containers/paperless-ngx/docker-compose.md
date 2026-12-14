@@ -69,7 +69,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: paperless-ngx
-      POSTGRES_PASSWORD: 4e5da2b86eebae3893bba8ad525e170dWORD
+      POSTGRES_PASSWORD: 59de4d448224f378e4c9d1cf14fe6560WORD
       POSTGRES_USER: paperless-ngx
       TZ: Etc/UTC
     group_add:
@@ -102,7 +102,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 81257a329a817ddfcef66f0e456ed7d8WORD
+      VALKEY_PASSWORD: a36ab0ae616ab712a1bcad615ed7d920WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

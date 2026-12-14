@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.13.1 • [Train: ]
 
 - fix(deps): update sabre-io/baikal 0.13.0 → 0.13.1 (#6088) • [`3c103ac`](https://github.com/trueforge-org/truecharts/commit/3c103acc67f35d4f710473e2b20556ce53c89223) • [@TrueCharts Bot] (2026-12-12)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 0.13.0 • [Train: ]
 

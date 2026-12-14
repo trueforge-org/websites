@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.40.0 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- feat(reaparr): add reaparr image (#5808) • [`b512527`](https://github.com/trueforge-org/truecharts/commit/b512527082f377c9ca05853b47b1928a332fb8cf) • [@Kjeld Schouten] (2026-12-11)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#6008) • [`0285113`](https://github.com/trueforge-org/truecharts/commit/0285113d8252172dd9c8464abb7d96d06e13a40a) • [@TrueCharts Bot] (2026-12-11)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)
-- feat(reaparr): add reaparr image (#5808) • [`b512527`](https://github.com/trueforge-org/truecharts/commit/b512527082f377c9ca05853b47b1928a332fb8cf) • [@Kjeld Schouten] (2026-12-11)
