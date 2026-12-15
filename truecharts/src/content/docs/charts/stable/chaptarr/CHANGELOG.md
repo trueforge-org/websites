@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.3.1 • [Train: stable]
+
+- fix(chaptarr): update image chaptarr/chaptarr 0.9.1001 → 0.9.1002 (#56771) • [`76c5c05`](https://github.com/trueforge-org/truecharts/commit/76c5c0550befa8832bca6a3487bc9f0a8d15575d) • [@TrueCharts Bot] (2026-12-15)
+
 ## 1.3.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.12.1 → 32.15.0 (#56663) • [`b7d5197`](https://github.com/trueforge-org/truecharts/commit/b7d519794b9646cbdc8507a3562d2faf8e00092b) • [@TrueCharts Bot] (2026-12-13)
