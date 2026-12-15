@@ -62,7 +62,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: guacamole
-#       POSTGRES_PASSWORD: 27881bd3b95167eaba2e83c11d298124WORD
+#       POSTGRES_PASSWORD: 58bacb1a9fc018c24536ea2952b397a4WORD
 #       POSTGRES_USER: guacamole
 #       TZ: Etc/UTC
 #     group_add:

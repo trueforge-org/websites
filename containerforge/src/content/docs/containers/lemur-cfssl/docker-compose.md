@@ -66,7 +66,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: lemur-cfssl
-      POSTGRES_PASSWORD: 32583d8f3849b630e2947220cc606e87WORD
+      POSTGRES_PASSWORD: 710e39951268a2eb57a5153a118f5c88WORD
       POSTGRES_USER: lemur-cfssl
       TZ: Etc/UTC
     group_add:
@@ -98,7 +98,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 73ec12349de5cf73d8730c22fc3b95c0WORD
+#       VALKEY_PASSWORD: dc3965c0ff7273a3d5e95159e98c9ba6WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4
