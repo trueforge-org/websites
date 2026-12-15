@@ -39,7 +39,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/rsshub:v2026.12.15-8868.g6229aae
+    image: ghcr.io/trueforge-org/rsshub:v2026.12.15-8869.g86c4f59
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -66,7 +66,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 0106ca2e9921284c33779da545a78b91WORD
+#       VALKEY_PASSWORD: 85c1ff8c1d8117601131fa7665b60511WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4
