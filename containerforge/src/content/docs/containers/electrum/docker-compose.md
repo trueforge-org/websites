@@ -40,7 +40,7 @@ services:
       NOVNC_PORT: "6080"
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/electrum:4.8.4
+    image: ghcr.io/trueforge-org/electrum:4.9.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
