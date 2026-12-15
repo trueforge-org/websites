@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.5 • [Train: ]
+
+- fix(deps): update photostructure 2026.12.3 → 2026.12.5 (#6496) • [`b178d18`](https://github.com/trueforge-org/truecharts/commit/b178d18e7c67d3f6952dd35ea9e1714ba8e76c29) • [@TrueCharts Bot] (2026-12-15)
+
 ## 2026.12.3 • [Train: ]
 
 - feat(deps): update photostructure 2026.10.3 → 2026.12.3 (#6213) • [`a34ebcd`](https://github.com/trueforge-org/truecharts/commit/a34ebcdc5536d8ff1411642aeddd56918aebca17) • [@TrueCharts Bot] (2026-12-12)

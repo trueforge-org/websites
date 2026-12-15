@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//damselfly)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 4.5.3 • [Train: ]
+
+- chore(deps): update mcr.microsoft.com/dotnet/sdk:10.0 docker digest digest to 8e275ae (#6495) • [`0338272`](https://github.com/trueforge-org/truecharts/commit/0338272ebcf28318a34c57cc2d04c76fcc6b20e1) • [@TrueCharts Bot] (2026-12-15)

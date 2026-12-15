@@ -36,7 +36,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/poznote:7.4.0
+    image: ghcr.io/trueforge-org/poznote:7.5.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

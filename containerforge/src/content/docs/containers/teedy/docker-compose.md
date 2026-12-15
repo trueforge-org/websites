@@ -61,7 +61,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: teedy
-#       POSTGRES_PASSWORD: 2eaec23c8c46b6d38ff7c98f1537f709WORD
+#       POSTGRES_PASSWORD: 6d58b025f15bce1f7b834c0bed2b836bWORD
 #       POSTGRES_USER: teedy
 #       TZ: Etc/UTC
 #     group_add:

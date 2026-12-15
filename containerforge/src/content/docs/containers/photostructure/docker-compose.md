@@ -39,7 +39,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/photostructure:2026.12.3
+    image: ghcr.io/trueforge-org/photostructure:2026.12.5
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
