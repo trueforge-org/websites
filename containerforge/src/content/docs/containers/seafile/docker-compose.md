@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: seafile
-      MARIADB_PASSWORD: b4d80b4293b626367c128f2018c79c75WORD
-      MARIADB_ROOT_PASSWORD: 0a5179a54ee64a017857992f6cc93fbcWORD
+      MARIADB_PASSWORD: 131dc9bec4fbf4b0c3fd9ad5fc39db04WORD
+      MARIADB_ROOT_PASSWORD: 7c9fdbabdf9a7bb5b9cd8752535bde69WORD
       MARIADB_USER: seafile
       TZ: Etc/UTC
     group_add:
@@ -76,7 +76,7 @@ services:
       REDIS_PORT: "6379"
       SEAFILE_MYSQL_DB_CCNET_DB_NAME: ccnet_db
       SEAFILE_MYSQL_DB_HOST: mariadb
-      SEAFILE_6bb9591a09270279a600bb4504696e63WORD: ""
+      SEAFILE_7398730e70cc8356b5a84e297a1db820WORD: ""
       SEAFILE_MYSQL_DB_PORT: "3306"
       SEAFILE_MYSQL_DB_SEAFILE_DB_NAME: seafile_db
       SEAFILE_MYSQL_DB_SEAHUB_DB_NAME: seahub_db
@@ -114,7 +114,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 5555ea93877661233b038961399d521eWORD
+      VALKEY_PASSWORD: 8d6d180aff5a1872643e0fa9bb9c1fa6WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

@@ -76,8 +76,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: anonaddy
-      MARIADB_PASSWORD: 66e730269a2433b32bcb2d3420f4cddbWORD
-      MARIADB_ROOT_PASSWORD: 0430f8b5741f1b8b8eb5e6e19562eebfWORD
+      MARIADB_PASSWORD: e4d79badaf656d579b70ccc9085a436dWORD
+      MARIADB_ROOT_PASSWORD: 9a93dd1b433af07ce6710c39418d2b2bWORD
       MARIADB_USER: anonaddy
       TZ: Etc/UTC
     group_add:
@@ -109,7 +109,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 3b663c64e4c848379c3ec2348672eab8WORD
+#       VALKEY_PASSWORD: 72dc937c382a5fbb6a779863541841d2WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4
