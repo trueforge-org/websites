@@ -75,7 +75,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: bitmagnet
-      POSTGRES_PASSWORD: 3a9956c503645c4739431f58a64cbf74WORD
+      POSTGRES_PASSWORD: 2d8845b61f553914b8eedc35b92de7f2WORD
       POSTGRES_USER: bitmagnet
       TZ: Etc/UTC
     group_add:
