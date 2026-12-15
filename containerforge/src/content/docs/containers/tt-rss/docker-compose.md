@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: tt-rss
-      POSTGRES_PASSWORD: f0b28e338702f1c2ff17b32151b15d4aWORD
+      POSTGRES_PASSWORD: 9d5d67332b593f43cf815280466f744cWORD
       POSTGRES_USER: tt-rss
       TZ: Etc/UTC
     group_add:

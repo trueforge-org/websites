@@ -36,7 +36,7 @@ services:
       DB_DATABASE: sonarr
       DB_HOST: postgresql
       DB_LOGSDB: sonarr-log
-      DB_PASSWORD: cbadbea11abc72b3101b56ebf9045603WORD
+      DB_PASSWORD: c87df55b5c3b90bcec5616be39ac5027WORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: sonarr
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: sonarr
-#       POSTGRES_PASSWORD: cbadbea11abc72b3101b56ebf9045603WORD
+#       POSTGRES_PASSWORD: c87df55b5c3b90bcec5616be39ac5027WORD
 #       POSTGRES_USER: sonarr
 #       TZ: Etc/UTC
 #     group_add:
