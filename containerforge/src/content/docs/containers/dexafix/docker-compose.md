@@ -39,7 +39,7 @@ services:
       DEXAFIX_LISTEN: :8080
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/dexafix:0.0.11
+    image: ghcr.io/trueforge-org/dexafix:0.0.12
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -64,7 +64,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: dexafix
-#       POSTGRES_PASSWORD: 7c6877ca6a37a4e512f45185391acd47WORD
+#       POSTGRES_PASSWORD: 2f1db9d3bdca2fef58e51a5945279bc6WORD
 #       POSTGRES_USER: dexafix
 #       TZ: Etc/UTC
 #     group_add:
@@ -95,7 +95,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 4f915f0b9776830fcbaa20e63135a619WORD
+#       VALKEY_PASSWORD: 192559d56d9bd18fec8867baea166214WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

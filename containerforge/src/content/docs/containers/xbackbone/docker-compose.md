@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: xbackbone
-      MARIADB_PASSWORD: 7314d32eabfd1a9a5b75bd3624fccc46WORD
-      MARIADB_ROOT_PASSWORD: 00004f032b98cd929c9a6e53917b0f26WORD
+      MARIADB_PASSWORD: e42d05a9badc837b3cf288af7f548014WORD
+      MARIADB_ROOT_PASSWORD: 607aa3ec51e7e1d0bf8bc29c19ddea75WORD
       MARIADB_USER: xbackbone
       TZ: Etc/UTC
     group_add:
@@ -68,7 +68,7 @@ services:
       DB_CONNECTION: mysql
       DB_DATABASE: xbackbone
       DB_HOST: mariadb
-      DB_PASSWORD: 7314d32eabfd1a9a5b75bd3624fccc46WORD
+      DB_PASSWORD: e42d05a9badc837b3cf288af7f548014WORD
       DB_PORT: "3306"
       DB_USERNAME: xbackbone
       TZ: Etc/UTC

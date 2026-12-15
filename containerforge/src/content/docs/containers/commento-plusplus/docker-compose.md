@@ -61,7 +61,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: commento-plusplus
-      POSTGRES_PASSWORD: 7a27d3a42cf2cc1a079702a80d830d22WORD
+      POSTGRES_PASSWORD: 7ce1b6fa64dd586062db29bc24ab748dWORD
       POSTGRES_USER: commento-plusplus
       TZ: Etc/UTC
     group_add:

@@ -14,5 +14,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.4.0 • [Train: ]
 
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to e02c02a (#6007) • [`d5d3a2d`](https://github.com/trueforge-org/truecharts/commit/d5d3a2d74801f85ff85eb7e0524e2570379db51e) • [@TrueCharts Bot] (2026-12-15)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(booklore): add booklore image (#5633) • [`19272f2`](https://github.com/trueforge-org/truecharts/commit/19272f21260912da427876a477e366877d4bec07) • [@Kjeld Schouten] (2026-12-08)
