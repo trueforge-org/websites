@@ -65,7 +65,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: immich
-      POSTGRES_PASSWORD: ce308ab95b37d6aa4bb1b7cfdb2798faWORD
+      POSTGRES_PASSWORD: 281f26b12dc7c679338af7cd67e7d8acWORD
       POSTGRES_USER: immich
       TZ: Etc/UTC
     group_add:
@@ -98,7 +98,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: b2d099c01ce908b97276de0d849083d7WORD
+      VALKEY_PASSWORD: ed1ce3f72e1a55bb4dddb8d268b23f73WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

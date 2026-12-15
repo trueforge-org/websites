@@ -65,7 +65,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: mattermost
-      POSTGRES_PASSWORD: 5117aa78c58186ddcfb9a3698792d1ebWORD
+      POSTGRES_PASSWORD: 61d6749a55c85372a8c2ae47487a4e2cWORD
       POSTGRES_USER: mattermost
       TZ: Etc/UTC
     group_add:
