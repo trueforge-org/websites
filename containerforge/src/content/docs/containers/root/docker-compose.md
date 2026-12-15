@@ -38,7 +38,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/root:v6-42-00
+    image: ghcr.io/trueforge-org/root:v6-42-02
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

@@ -69,7 +69,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: ghostfolio
-      POSTGRES_PASSWORD: a101efa6ccb7735ef0cf5792a531f17eWORD
+      POSTGRES_PASSWORD: 6b13fc8c8a7aa202753221ca16d9a1faWORD
       POSTGRES_USER: ghostfolio
       TZ: Etc/UTC
     group_add:
@@ -102,7 +102,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 7392d1a05aa962de57bd8a78433d98b0WORD
+      VALKEY_PASSWORD: 69c4fbabcc4c86fa6ad0d88c66e67bffWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

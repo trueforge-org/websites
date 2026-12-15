@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: postgresql
-      POSTGRES_PASSWORD: ef808214174aaafc3e24518c222f8853WORD
+      POSTGRES_PASSWORD: 2d71aedc4145992fcb9b5e39ac306adbWORD
       POSTGRES_USER: postgresql
       TZ: Etc/UTC
     group_add:
