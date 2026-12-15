@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: xwiki
-      POSTGRES_PASSWORD: 9929085a9420f3b783e77e35d8529a7bWORD
+      POSTGRES_PASSWORD: 2088911d4f9719440211942f3afa2a95WORD
       POSTGRES_USER: xwiki
       TZ: Etc/UTC
     group_add:

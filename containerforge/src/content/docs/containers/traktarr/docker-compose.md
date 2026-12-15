@@ -60,7 +60,7 @@ services:
 #       DB_DATABASE: traktarr
 #       DB_HOST: postgresql
 #       DB_LOGSDB: traktarr-log
-#       DB_PASSWORD: 9491cd15387d051d297f0dc29a316790WORD
+#       DB_PASSWORD: 1059d0c6c0a158ff734d5222ad86528fWORD
 #       DB_PORT: "5432"
 #       DB_TYPE: sqlite
 #       DB_USER: traktarr
@@ -94,7 +94,7 @@ services:
 #       DB_DATABASE: traktarr
 #       DB_HOST: postgresql
 #       DB_LOGSDB: traktarr-log
-#       DB_PASSWORD: 9491cd15387d051d297f0dc29a316790WORD
+#       DB_PASSWORD: 1059d0c6c0a158ff734d5222ad86528fWORD
 #       DB_PORT: "5432"
 #       DB_TYPE: sqlite
 #       DB_USER: traktarr

@@ -72,7 +72,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: twofauth
-#       POSTGRES_PASSWORD: 98791f72a6bffc14b889f0b806e0c81aWORD
+#       POSTGRES_PASSWORD: 590b92a1969647f950b7d9a9f66e7878WORD
 #       POSTGRES_USER: twofauth
 #       TZ: Etc/UTC
 #     group_add:
