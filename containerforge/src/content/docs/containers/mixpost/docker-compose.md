@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: mixpost
-      MARIADB_PASSWORD: a732ecee8f6cc6acd4ca213c301677cbWORD
-      MARIADB_ROOT_PASSWORD: dda3fdcba6fd44402d3f6b9a26655b22WORD
+      MARIADB_PASSWORD: 023d1c98d981b60b47a3a9a6c28b2413WORD
+      MARIADB_ROOT_PASSWORD: 9b9ac85e72360a6cca5a8f75ed8c0535WORD
       MARIADB_USER: mixpost
       TZ: Etc/UTC
     group_add:
@@ -110,7 +110,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 9de36ebf846fe4ba16cb35ac481b302fWORD
+      VALKEY_PASSWORD: ec2d751798b4f976bf5d4de03eaaad52WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4
