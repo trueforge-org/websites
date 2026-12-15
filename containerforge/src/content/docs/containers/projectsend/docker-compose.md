@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: projectsend
-      MARIADB_PASSWORD: 01fcfac72fd84e3cd672975f60ab73f4WORD
-      MARIADB_ROOT_PASSWORD: 26c703e626e2ab0da75e485be42b367cWORD
+      MARIADB_PASSWORD: d27418cec009dee25117f78f99d8f21eWORD
+      MARIADB_ROOT_PASSWORD: adcf938f369950df0b1cc9426e9e0801WORD
       MARIADB_USER: projectsend
       TZ: Etc/UTC
     group_add:

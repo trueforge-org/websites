@@ -74,7 +74,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: onlyoffice-document-server
-      POSTGRES_PASSWORD: cac77b942932ed50afae8d1fc5377d12WORD
+      POSTGRES_PASSWORD: 67aa8fe50bcb7fa210c711baba59e02bWORD
       POSTGRES_USER: onlyoffice-document-server
       TZ: Etc/UTC
     group_add:
@@ -107,7 +107,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 6dca04da8768bf67b586ab558eddbc47WORD
+      VALKEY_PASSWORD: e004c48b402e3ef5f96bc4a1d4bc1de5WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

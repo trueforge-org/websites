@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.0.1 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(shapeshifter-obfuscator): add shapeshifter-obfuscator image (#5590) • [`823eef1`](https://github.com/trueforge-org/truecharts/commit/823eef16212bb59dffb0e742ad71c8255f034f65) • [@Kjeld Schouten] (2026-12-08)
