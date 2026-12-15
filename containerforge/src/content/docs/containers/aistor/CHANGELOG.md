@@ -11,6 +11,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
-## 2026.12.14 • [Train: ]
+## 2026.12.15 • [Train: ]
 
 - feat(aistor): add aistor image (#5945) • [`f066314`](https://github.com/trueforge-org/truecharts/commit/f0663148f7bc0c98b45229bbf559e30531d1abc9) • [@Kjeld Schouten] (2026-12-08)

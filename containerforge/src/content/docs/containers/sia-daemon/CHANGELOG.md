@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//sia-daemon)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 66.0.0 • [Train: ]
+
+- feat(sia-daemon): add sia-daemon image (#6419) • [`7f90465`](https://github.com/trueforge-org/truecharts/commit/7f90465a10f85c3ad39209a8ba22c3cf04e2cdf8) • [@Kjeld Schouten] (2026-12-15)

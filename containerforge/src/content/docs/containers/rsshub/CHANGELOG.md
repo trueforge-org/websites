@@ -19,13 +19,13 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.13 • [Train: ]
 
+- fix(deps): update diygod/rsshub v2026.12.13-8861.ge71adae → v2026.12.13-8863.g07a1e2e (#6306) • [`c4ada25`](https://github.com/trueforge-org/truecharts/commit/c4ada2575035407d42bc342c94c6761ee5325e77) • [@TrueCharts Bot] (2026-12-13)
+- fix(deps): update diygod/rsshub v2026.12.12-8854.g0f63e64 → v2026.12.13-8855.g586cbc8 (#6288) • [`df2a702`](https://github.com/trueforge-org/truecharts/commit/df2a702718fe7b8ae8db5914a311d4556cea1097) • [@TrueCharts Bot] (2026-12-13)
 - fix(deps): update diygod/rsshub v2026.12.13-8855.g586cbc8 → v2026.12.13-8857.gf47247a (#6290) • [`e73e605`](https://github.com/trueforge-org/truecharts/commit/e73e6050871664051c2e60a972398eb429a18d1b) • [@TrueCharts Bot] (2026-12-13)
 - fix(deps): update diygod/rsshub v2026.12.13-8863.g07a1e2e → v2026.12.13-8864.g86e92ed (#6308) • [`06f5527`](https://github.com/trueforge-org/truecharts/commit/06f55275ccf30168ec3f96b3a8c552882768771f) • [@TrueCharts Bot] (2026-12-13)
 - fix(deps): update diygod/rsshub v2026.12.13-8858.g6751b07 → v2026.12.13-8859.ge0c68f6 (#6293) • [`21776ed`](https://github.com/trueforge-org/truecharts/commit/21776edcd7dd03490c563d3d3b9bc32a8cbe8ecd) • [@TrueCharts Bot] (2026-12-13)
 - fix(deps): update diygod/rsshub v2026.12.13-8859.ge0c68f6 → v2026.12.13-8861.ge71adae (#6302) • [`69f09b1`](https://github.com/trueforge-org/truecharts/commit/69f09b1c066ddaff8078bb6c5406889002c1e653) • [@TrueCharts Bot] (2026-12-13)
 - fix(deps): update diygod/rsshub v2026.12.13-8857.gf47247a → v2026.12.13-8858.g6751b07 (#6292) • [`7b4a1b0`](https://github.com/trueforge-org/truecharts/commit/7b4a1b02774e84e02085fd540fb4c8abe2d9f5e0) • [@TrueCharts Bot] (2026-12-13)
-- fix(deps): update diygod/rsshub v2026.12.13-8861.ge71adae → v2026.12.13-8863.g07a1e2e (#6306) • [`c4ada25`](https://github.com/trueforge-org/truecharts/commit/c4ada2575035407d42bc342c94c6761ee5325e77) • [@TrueCharts Bot] (2026-12-13)
-- fix(deps): update diygod/rsshub v2026.12.12-8854.g0f63e64 → v2026.12.13-8855.g586cbc8 (#6288) • [`df2a702`](https://github.com/trueforge-org/truecharts/commit/df2a702718fe7b8ae8db5914a311d4556cea1097) • [@TrueCharts Bot] (2026-12-13)
 
 ## 2026.12.12 • [Train: ]
 
