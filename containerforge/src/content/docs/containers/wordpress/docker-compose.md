@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: wordpress
-      MARIADB_PASSWORD: df7692ab5acaf49f258d5db7bfdb71eeWORD
-      MARIADB_ROOT_PASSWORD: 8ef6f7acc9b2bb01c4df36732790c6abWORD
+      MARIADB_PASSWORD: 88847d1b099db4086147e31295a94336WORD
+      MARIADB_ROOT_PASSWORD: 71dba48004d911109c6d1ed3b80d5b54WORD
       MARIADB_USER: wordpress
       TZ: Etc/UTC
     group_add:
@@ -68,7 +68,7 @@ services:
       TZ: Etc/UTC
       WORDPRESS_DB_HOST: mariadb
       WORDPRESS_DB_NAME: wordpress
-      WORDPRESS_DB_PASSWORD: df7692ab5acaf49f258d5db7bfdb71eeWORD
+      WORDPRESS_DB_PASSWORD: 88847d1b099db4086147e31295a94336WORD
       WORDPRESS_DB_PORT: "3306"
       WORDPRESS_DB_USER: wordpress
     group_add:

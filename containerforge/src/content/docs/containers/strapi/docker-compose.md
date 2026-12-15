@@ -70,7 +70,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: strapi
-#       POSTGRES_PASSWORD: 2c0a38f716da05226a794e44de08dab9WORD
+#       POSTGRES_PASSWORD: 3c808cc4aac61640bc82cfc29c43d805WORD
 #       POSTGRES_USER: strapi
 #       TZ: Etc/UTC
 #     group_add:

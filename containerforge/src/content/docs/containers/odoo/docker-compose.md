@@ -66,7 +66,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: odoo
-      POSTGRES_PASSWORD: a8ef479880713513d5611995ea46baf0WORD
+      POSTGRES_PASSWORD: 35ff031d9c5e3815a8b119c8ef3d20aeWORD
       POSTGRES_USER: odoo
       TZ: Etc/UTC
     group_add:

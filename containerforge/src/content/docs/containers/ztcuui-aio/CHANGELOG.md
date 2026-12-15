@@ -18,5 +18,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2024.5.3 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(ztcuui-aio): add ztcuui-aio image (#5938) • [`601c15c`](https://github.com/trueforge-org/truecharts/commit/601c15ce47ead35d486194ff7ea66ac14e3821ec) • [@Kjeld Schouten] (2026-12-11)
