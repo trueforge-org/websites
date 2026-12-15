@@ -2,7 +2,7 @@
 title: paperless-ngx
 ---
 
-![Version: 3.6.0](https://img.shields.io/badge/Version-3.6.0-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: 3.6.1](https://img.shields.io/badge/Version-3.6.1-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **paperless-ngx**, including upst
 | Field | Value |
 | --- | --- |
 | App | paperless-ngx |
-| Version | 3.6.0 |
+| Version | 3.6.1 |
 | License | GPL--3.0--only |
 
 ## Source

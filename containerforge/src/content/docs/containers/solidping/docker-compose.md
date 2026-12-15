@@ -68,7 +68,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: solidping
-#       POSTGRES_PASSWORD: 99bdb61771da9b34427196969cbfdcdbWORD
+#       POSTGRES_PASSWORD: e1ac8e9ae035a4af15a104c57f2a1352WORD
 #       POSTGRES_USER: solidping
 #       TZ: Etc/UTC
 #     group_add:

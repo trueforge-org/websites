@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.6.1 • [Train: ]
+
+- fix(deps): update paperless-ngx/paperless-ngx v3.6.0 → v3.6.1 (#6443) • [`b00ae27`](https://github.com/trueforge-org/truecharts/commit/b00ae27e09a2b1bb1d7dd8f25357914e1b79481d) • [@TrueCharts Bot] (2026-12-15)
+
 ## 3.6.0 • [Train: ]
 
 - feat(deps): update paperless-ngx/paperless-ngx v3.5.1 → v3.6.0 (#6211) • [`f679de4`](https://github.com/trueforge-org/truecharts/commit/f679de413019c0449d639b7135e116206ee691b4) • [@TrueCharts Bot] (2026-12-14)

@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       TZ: Etc/UTC
-      VNC_PASSWORD: a5874b104501a0b94ed238ca849c1b5eWORD
+      VNC_PASSWORD: 9d93e99640fc4a13b8e68bdbdde76b48WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/hexchat:2.16.2
