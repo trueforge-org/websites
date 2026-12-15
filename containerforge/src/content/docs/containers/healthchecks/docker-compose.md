@@ -73,7 +73,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: healthchecks
-      POSTGRES_PASSWORD: 0972c5d5a93de57c06cd1534f37f7523WORD
+      POSTGRES_PASSWORD: 02efbec45cd5f2dfb32a7a69584ccd5aWORD
       POSTGRES_USER: healthchecks
       TZ: Etc/UTC
     group_add:

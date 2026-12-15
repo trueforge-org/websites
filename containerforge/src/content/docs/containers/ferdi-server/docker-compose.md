@@ -84,7 +84,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: ferdi-server
-#       POSTGRES_PASSWORD: 5a0def740b0ed2dbc8f143ce203a8c7cWORD
+#       POSTGRES_PASSWORD: 67cd80cb289a146e329fba1512b88f0bWORD
 #       POSTGRES_USER: ferdi-server
 #       TZ: Etc/UTC
 #     group_add:

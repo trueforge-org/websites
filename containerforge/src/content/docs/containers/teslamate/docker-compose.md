@@ -70,7 +70,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: teslamate
-      POSTGRES_PASSWORD: 94bdebd29f984a1eefbc49ab536ee925WORD
+      POSTGRES_PASSWORD: dfe63257b5e8209b0447f79db022a93aWORD
       POSTGRES_USER: teslamate
       TZ: Etc/UTC
     group_add:
@@ -103,7 +103,7 @@ services:
       CHECK_ORIGIN: "false"
       DATABASE_HOST: postgresql
       DATABASE_NAME: teslamate
-      DATABASE_PASS: 94bdebd29f984a1eefbc49ab536ee925WORD
+      DATABASE_PASS: dfe63257b5e8209b0447f79db022a93aWORD
       DATABASE_PORT: "5432"
       DATABASE_USER: teslamate
       DISABLE_MQTT: "false"
