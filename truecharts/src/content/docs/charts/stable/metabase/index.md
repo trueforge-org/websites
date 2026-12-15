@@ -2,7 +2,7 @@
 title: metabase
 ---
 
-![Version: 9.2.1](https://img.shields.io/badge/Version-9.2.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.65.10](https://img.shields.io/badge/AppVersion-0.65.10-informational?style=flat-square)
+![Version: 9.3.0](https://img.shields.io/badge/Version-9.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.66.1](https://img.shields.io/badge/AppVersion-0.66.1-informational?style=flat-square)
 
 Business intelligence, dashboards, and data visualization tools
 
