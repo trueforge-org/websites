@@ -33,7 +33,7 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      DATABASE_URL: mysql://kimai:454bfe06594413809c900c932f5c8c73WORD@mariadb:3306/kimai
+      DATABASE_URL: mysql://kimai:1da30129685ab4e58a4a5ce688c0517fWORD@mariadb:3306/kimai
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -68,8 +68,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: kimai
-      MARIADB_PASSWORD: 454bfe06594413809c900c932f5c8c73WORD
-      MARIADB_ROOT_PASSWORD: 338cd5c27d000f78ecbbec635c480d69WORD
+      MARIADB_PASSWORD: 1da30129685ab4e58a4a5ce688c0517fWORD
+      MARIADB_ROOT_PASSWORD: e1d664afc5acba575eef530ee0c7db06WORD
       MARIADB_USER: kimai
       TZ: Etc/UTC
     group_add:
