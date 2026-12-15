@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: servas
-      MARIADB_PASSWORD: 1e9d556bd32db7e1f672685494229e09WORD
-      MARIADB_ROOT_PASSWORD: 3c6da1f86ffaa96f0c562663db951b25WORD
+      MARIADB_PASSWORD: c0c2aa90df34e19fbd9900de5bd8ad60WORD
+      MARIADB_ROOT_PASSWORD: 1a3fd9e6d42ce4b5a13294d2ce363f0bWORD
       MARIADB_USER: servas
       TZ: Etc/UTC
     group_add:
