@@ -86,8 +86,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: arma3exilemod
-      MARIADB_PASSWORD: 0f544ac74718fb992f059b675642212dWORD
-      MARIADB_ROOT_PASSWORD: f68cc62dcea9084cb5946a7481f12c4aWORD
+      MARIADB_PASSWORD: 2d093415dd513e52cd7708a8c7e5d046WORD
+      MARIADB_ROOT_PASSWORD: 9b062e29c03341834a85e222d8add184WORD
       MARIADB_USER: arma3exilemod
       TZ: Etc/UTC
     group_add:

@@ -80,7 +80,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: sheetable
-#       POSTGRES_PASSWORD: f176f46196a273cef2d18910f5e210f6WORD
+#       POSTGRES_PASSWORD: 0661fae8c422454b2e9c1d495bd4309bWORD
 #       POSTGRES_USER: sheetable
 #       TZ: Etc/UTC
 #     group_add:
