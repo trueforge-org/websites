@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.3.2 • [Train: ]
+
+- fix(deps): update connorgallopo/tracearr v3.3.1 → v3.3.2 (#6450) • [`ffaec3d`](https://github.com/trueforge-org/truecharts/commit/ffaec3d7f82265d00257913d782cd128ac741104) • [@TrueCharts Bot] (2026-12-15)
+
 ## 3.3.1 • [Train: ]
 
 - fix(deps): update connorgallopo/tracearr v3.3.0 → v3.3.1 (#6347) • [`7120ca6`](https://github.com/trueforge-org/truecharts/commit/7120ca685e199091ff062084316c76197f2d308e) • [@TrueCharts Bot] (2026-12-14)

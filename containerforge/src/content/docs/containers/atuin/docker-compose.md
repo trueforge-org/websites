@@ -65,7 +65,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: atuin
-      POSTGRES_PASSWORD: 0cc3283cda29468d57601d15a6f7a9c7WORD
+      POSTGRES_PASSWORD: 63ab344a9472949381c9347bdf2719a8WORD
       POSTGRES_USER: atuin
       TZ: Etc/UTC
     group_add:
