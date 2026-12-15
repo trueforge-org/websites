@@ -72,7 +72,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: metabase
-#       POSTGRES_PASSWORD: 24e68eb83a86c7f6154bdf66381d2c19WORD
+#       POSTGRES_PASSWORD: b0a4e027da4426d10593a4bb67856df5WORD
 #       POSTGRES_USER: metabase
 #       TZ: Etc/UTC
 #     group_add:

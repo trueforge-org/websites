@@ -36,7 +36,7 @@ services:
       APP_PORT: "3000"
       ENABLE_REGISTRATIONS: "false"
       MYSQL_HOST: mariadb
-      ee6e417e8bc591dee71f638695365bbbWORD: ""
+      7840327cf97976d98b0312c6a5bfed5fWORD: ""
       MYSQL_USERNAME: clarkson
       TZ: Etc/UTC
     group_add:
@@ -61,8 +61,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: clarkson
-#       MARIADB_PASSWORD: bfb870f38ec8d98c9fa9d70cb7add2c6WORD
-#       MARIADB_ROOT_PASSWORD: 32bc59932f3c234c2f49994403fdaf36WORD
+#       MARIADB_PASSWORD: 56332b63e46b3d43d07c48cc34c7eeb5WORD
+#       MARIADB_ROOT_PASSWORD: b7aaaf410f9bd13661e4c107223d48abWORD
 #       MARIADB_USER: clarkson
 #       TZ: Etc/UTC
 #     group_add:

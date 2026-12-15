@@ -2,7 +2,7 @@
 title: minecraft-gate
 ---
 
-![Version: 0.84.8](https://img.shields.io/badge/Version-0.84.8-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 0.84.10](https://img.shields.io/badge/Version-0.84.10-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **minecraft-gate**, including ups
 | Field | Value |
 | --- | --- |
 | App | minecraft-gate |
-| Version | 0.84.8 |
+| Version | 0.84.10 |
 | License | Apache--2.0 |
 
 ## Source
