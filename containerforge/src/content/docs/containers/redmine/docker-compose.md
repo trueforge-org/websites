@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: redmine
-      POSTGRES_PASSWORD: c88dfaed310154757eb4fa1552d5812fWORD
+      POSTGRES_PASSWORD: f6eb6a8e142cafb238e2d41d4fd61c99WORD
       POSTGRES_USER: redmine
       TZ: Etc/UTC
     group_add:
@@ -65,7 +65,7 @@ services:
           memory: 4G
     environment:
       REDMINE_DB_DATABASE: redmine
-      REDMINE_DB_PASSWORD: c88dfaed310154757eb4fa1552d5812fWORD
+      REDMINE_DB_PASSWORD: f6eb6a8e142cafb238e2d41d4fd61c99WORD
       REDMINE_DB_POSTGRES: postgresql
       REDMINE_DB_USERNAME: redmine
       RUN_DB_MIGRATE: "false"

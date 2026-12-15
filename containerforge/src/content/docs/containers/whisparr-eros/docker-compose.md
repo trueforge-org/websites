@@ -36,7 +36,7 @@ services:
       DB_DATABASE: whisparr-eros
       DB_HOST: postgresql
       DB_LOGSDB: whisparr-eros-log
-      DB_PASSWORD: 982be6212462a83096b3cc2f94424b78WORD
+      DB_PASSWORD: b05b05b06b6822cfe67e1abdfbedbce8WORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: whisparr-eros
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: whisparr-eros
-#       POSTGRES_PASSWORD: 982be6212462a83096b3cc2f94424b78WORD
+#       POSTGRES_PASSWORD: b05b05b06b6822cfe67e1abdfbedbce8WORD
 #       POSTGRES_USER: whisparr-eros
 #       TZ: Etc/UTC
 #     group_add:
