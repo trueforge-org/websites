@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.2.2 • [Train: stable]
+
+- chore(minecraft-gate): update image ghcr.io/minekube/gate digest to 33dd7df (#56768) • [`75592d9`](https://github.com/trueforge-org/truecharts/commit/75592d9f38a9eeef7383c869c05fc72b5e593918) • [@TrueCharts Bot] (2026-12-15)
+
 ## 5.2.1 • [Train: stable]
 
 - chore(minecraft-gate): update image ghcr.io/minekube/gate digest to 2c2bc98 (#56743) • [`820527d`](https://github.com/trueforge-org/truecharts/commit/820527de03dbff090ce21ca3b9366b9bcf96dac0) • [@TrueCharts Bot] (2026-12-15)
@@ -667,9 +671,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.9.0 • [Train: stable]
 
+- more fixes again • [`bfe01f9`](https://github.com/trueforge-org/truecharts/commit/bfe01f93014c6f29f14dbd673273c4741dcabe33) • [@Kjeld Schouten] (2025-10-12)
 - More fixes • [`7ba53d4`](https://github.com/trueforge-org/truecharts/commit/7ba53d4a8d11546a5b96b98a1472e6f6094d8e36) • [@Kjeld Schouten] (2025-10-12)
 - chore(helm): update chart common to v28.24.0 (#40646) • [`bbc0a7e`](https://github.com/trueforge-org/truecharts/commit/bbc0a7e4c9814a6d7405c1b8f9eb1448648b5736) • [@TrueCharts Bot] (2025-10-12)
-- more fixes again • [`bfe01f9`](https://github.com/trueforge-org/truecharts/commit/bfe01f93014c6f29f14dbd673273c4741dcabe33) • [@Kjeld Schouten] (2025-10-12)
 
 ## 2.8.1 • [Train: stable]
 
