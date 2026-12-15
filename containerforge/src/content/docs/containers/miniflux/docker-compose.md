@@ -68,7 +68,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: miniflux
-      POSTGRES_PASSWORD: 0f7f233aee66052d887ac17abe8f2f4dWORD
+      POSTGRES_PASSWORD: 977e1d6bca6d0b24ab65f4c3cb1e1fa7WORD
       POSTGRES_USER: miniflux
       TZ: Etc/UTC
     group_add:

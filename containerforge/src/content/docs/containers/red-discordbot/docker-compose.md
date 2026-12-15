@@ -40,7 +40,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/red-discordbot:3.5.25
+    image: ghcr.io/trueforge-org/red-discordbot:3.5.26
     restart: unless-stopped
     shm_size: 256M
     volumes:

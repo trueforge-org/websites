@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: tracks
-      MARIADB_PASSWORD: a1d90e1a79e385cb41f20a14ffd127d7WORD
-      MARIADB_ROOT_PASSWORD: e2a4e4ae52d91ee13e9b9e348a4d4df8WORD
+      MARIADB_PASSWORD: 0a0aaf82b2da88573a27f7904359aa10WORD
+      MARIADB_ROOT_PASSWORD: 5e5cd6ebfb88aa2e012b7c0106da3381WORD
       MARIADB_USER: tracks
       TZ: Etc/UTC
     group_add:

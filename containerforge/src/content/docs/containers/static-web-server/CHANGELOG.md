@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.44.4 • [Train: ]
+
+- fix(deps): update static-web-server/static-web-server v2.44.3 → v2.44.4 (#6447) • [`27bb312`](https://github.com/trueforge-org/truecharts/commit/27bb3129b6f9c7c29a104aad175b413b616b0ab4) • [@TrueCharts Bot] (2026-12-15)
+
 ## 2.44.3 • [Train: ]
 
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

@@ -71,8 +71,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: phpmyadmin
-#       MARIADB_PASSWORD: 1eba057e32a3ea9474094fceaeb7ef2aWORD
-#       MARIADB_ROOT_PASSWORD: 359a7e9ed0cf8b407d77013a49631862WORD
+#       MARIADB_PASSWORD: 5e5ab5b78a4a4dea263c3d756e183528WORD
+#       MARIADB_ROOT_PASSWORD: ab703b332f6e7ea552d3306aaafb9419WORD
 #       MARIADB_USER: phpmyadmin
 #       TZ: Etc/UTC
 #     group_add:

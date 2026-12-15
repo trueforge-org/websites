@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.14.11 • [Train: ]
 
+- fix(deps): update feramance/qbitrr v5.14.11-1 → v5.14.11-2 (#6445) • [`118f608`](https://github.com/trueforge-org/truecharts/commit/118f60867dc233bd39aa02b55d5c457d941f8d02) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update feramance/qbitrr v5.14.10-1 → v5.14.11-1 (#6309) • [`6f6f3c7`](https://github.com/trueforge-org/truecharts/commit/6f6f3c74f5cf55221744420345470601a861d0d6) • [@TrueCharts Bot] (2026-12-13)
 
 ## 5.14.10 • [Train: ]

@@ -76,7 +76,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: spoolman
-#       POSTGRES_PASSWORD: 4aa27913b3fbd33fb8df76189c551113WORD
+#       POSTGRES_PASSWORD: 433a02d0c595ba544d29b58e39c8cfc2WORD
 #       POSTGRES_USER: spoolman
 #       TZ: Etc/UTC
 #     group_add:

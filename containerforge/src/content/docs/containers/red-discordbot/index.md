@@ -2,7 +2,7 @@
 title: red-discordbot
 ---
 
-![Version: 3.5.25](https://img.shields.io/badge/Version-3.5.25-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
+![Version: 3.5.26](https://img.shields.io/badge/Version-3.5.26-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **red-discordbot**, including ups
 | Field | Value |
 | --- | --- |
 | App | red-discordbot |
-| Version | 3.5.25 |
+| Version | 3.5.26 |
 | License | GPL--3.0 |
 
 ## Source
