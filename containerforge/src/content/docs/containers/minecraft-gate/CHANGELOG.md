@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.84.14 • [Train: ]
+
+- fix(deps): update minekube/gate v0.84.13 → v0.84.14 (#6461) • [`6f78f31`](https://github.com/trueforge-org/truecharts/commit/6f78f31f28227d6bc8a94cae48f1bfc9ec22608a) • [@TrueCharts Bot] (2026-12-15)
+
 ## 0.84.13 • [Train: ]
 
 - fix(deps): update minekube/gate v0.84.11 → v0.84.13 (#6459) • [`ef34500`](https://github.com/trueforge-org/truecharts/commit/ef34500e5144046bc6c788c9e5cc0fb304777c0c) • [@TrueCharts Bot] (2026-12-15)
