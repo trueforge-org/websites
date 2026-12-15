@@ -36,18 +36,18 @@ services:
       ALLOWED_HOSTS: '*'
       DB_HOST: postgresql
       DB_NAME: netbox
-      DB_PASSWORD: 2e0ab9aaccda7aad905799ef2e3432b4WORD
+      DB_PASSWORD: 03cb711afd10f0414e9d632c9a201711WORD
       DB_PORT: "5432"
       DB_USER: netbox
       REDIS_DB_CACHE: "1"
       REDIS_DB_TASK: "0"
       REDIS_HOST: valkey
-      REDIS_PASSWORD: 87b0c5eff52a2df330c733d7a4ed2403WORD
+      REDIS_PASSWORD: f37fbee861e100e9eb588659c237c1dfWORD
       REDIS_PORT: "6379"
       SECRET_KEY: ""
       SUPERUSER_EMAIL: ""
       SUPERUSER_NAME: admin
-      SUPERUSER_PASSWORD: 24f1c0ca8d391c66ece8aa4c738d74fbWORD
+      SUPERUSER_PASSWORD: 730bac9f75512d4f93b2b3133ed64f0bWORD
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -77,7 +77,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: netbox
-      POSTGRES_PASSWORD: 2e0ab9aaccda7aad905799ef2e3432b4WORD
+      POSTGRES_PASSWORD: 03cb711afd10f0414e9d632c9a201711WORD
       POSTGRES_USER: netbox
       TZ: Etc/UTC
     group_add:
@@ -110,7 +110,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 87b0c5eff52a2df330c733d7a4ed2403WORD
+      VALKEY_PASSWORD: f37fbee861e100e9eb588659c237c1dfWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

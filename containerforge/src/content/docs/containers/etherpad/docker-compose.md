@@ -47,7 +47,7 @@ services:
       USER_PASSWORD: ""
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/etherpad:3.3.22
+    image: ghcr.io/trueforge-org/etherpad:3.3.27
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -72,7 +72,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: etherpad
-#       POSTGRES_PASSWORD: cba2e9d904417b3a49b54546213eb4abWORD
+#       POSTGRES_PASSWORD: 6be63d5118595bafbd85bba3243f31d6WORD
 #       POSTGRES_USER: etherpad
 #       TZ: Etc/UTC
 #     group_add:

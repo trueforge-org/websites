@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.16.0 • [Train: ]
+
+- feat(deps): update homarr-labs/homarr v2.15.0 → v2.16.0 (#6190) • [`6dc360a`](https://github.com/trueforge-org/truecharts/commit/6dc360aeb64c1716b23f5620ddfb74e6467e7086) • [@TrueCharts Bot] (2026-12-15)
+
 ## 2.15.0 • [Train: ]
 
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)

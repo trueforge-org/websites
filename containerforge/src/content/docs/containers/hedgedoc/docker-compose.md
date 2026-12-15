@@ -42,7 +42,7 @@ services:
       CMD_URL_ADDPORT: "false"
       DB_HOST: postgresql
       DB_NAME: hedgedoc
-      DB_PASS: 01bb95e46115775d614e6f59dba21d3bWORD
+      DB_PASS: 36b21f0cc1564e54240f400dccc54785WORD
       DB_PORT: "5432"
       DB_USER: hedgedoc
       TZ: Etc/UTC
@@ -74,7 +74,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: hedgedoc
-      POSTGRES_PASSWORD: 01bb95e46115775d614e6f59dba21d3bWORD
+      POSTGRES_PASSWORD: 36b21f0cc1564e54240f400dccc54785WORD
       POSTGRES_USER: hedgedoc
       TZ: Etc/UTC
     group_add:

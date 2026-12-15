@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.13.0 • [Train: ]
+
+- feat(deps): update haveagitgat/tdarr 3.11.00 → 3.12.00 (#6188) • [`fe4db9e`](https://github.com/trueforge-org/truecharts/commit/fe4db9ebcc5a002847bee27a7e156e9caf7a3d42) • [@TrueCharts Bot] (2026-12-15)
+
 ## 3.11.0 • [Train: ]
 
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)

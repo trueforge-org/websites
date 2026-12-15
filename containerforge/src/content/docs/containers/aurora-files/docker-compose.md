@@ -66,8 +66,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: aurora-files
-#       MARIADB_PASSWORD: 4ab049ee55ef4feebf70389a39854e65WORD
-#       MARIADB_ROOT_PASSWORD: e8096f02b77c7b31a0fcf9f45ed30a6cWORD
+#       MARIADB_PASSWORD: 59b85ce761c2c1e5918207db345b73daWORD
+#       MARIADB_ROOT_PASSWORD: 4eae3618dcdeaee044b436571a2b2f36WORD
 #       MARIADB_USER: aurora-files
 #       TZ: Etc/UTC
 #     group_add:

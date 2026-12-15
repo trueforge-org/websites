@@ -34,7 +34,7 @@ services:
           memory: 4G
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/spegel:0.8.2
+    image: ghcr.io/trueforge-org/spegel:0.8.3
     restart: unless-stopped
     shm_size: 256M
 ```

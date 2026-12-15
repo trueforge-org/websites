@@ -2,7 +2,7 @@
 title: homarr
 ---
 
-![Version: 2.15.0](https://img.shields.io/badge/Version-2.15.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 2.16.0](https://img.shields.io/badge/Version-2.16.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **homarr**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | homarr |
-| Version | 2.15.0 |
+| Version | 2.16.0 |
 | License | Apache--2.0 |
 
 ## Source

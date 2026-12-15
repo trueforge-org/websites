@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.8.3 • [Train: ]
+
+- fix(deps): update spegel-org/spegel v0.8.2 → v0.8.3 (#6096) • [`b93a621`](https://github.com/trueforge-org/truecharts/commit/b93a6218e0645e1de24fabbc594ef2225a0758e6) • [@TrueCharts Bot] (2026-12-15)
+
 ## 0.8.2 • [Train: ]
 
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
