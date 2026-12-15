@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: zilean
-      POSTGRES_PASSWORD: 64b087cb0289b270259c7a0b33bd05e1WORD
+      POSTGRES_PASSWORD: 06d849ff68667ad99eb8e51f96c9fd3bWORD
       POSTGRES_USER: zilean
       TZ: Etc/UTC
     group_add:
@@ -66,7 +66,7 @@ services:
     environment:
       TZ: Etc/UTC
       Zilean__ApiKey: ""
-      Zilean__Database__ConnectionString: Host=postgresql;Database=zilean;Username=zilean;Password=64b087cb0289b270259c7a0b33bd05e1WORD;Include Error Detail=true;Timeout=30;CommandTimeout=3600;
+      Zilean__Database__ConnectionString: Host=postgresql;Database=zilean;Username=zilean;Password=06d849ff68667ad99eb8e51f96c9fd3bWORD;Include Error Detail=true;Timeout=30;CommandTimeout=3600;
       Zilean__Dmm__EnableScraping: "true"
       Zilean__Dmm__ScrapeSchedule: 0 * * * *
       Zilean__EnableDashboard: "false"

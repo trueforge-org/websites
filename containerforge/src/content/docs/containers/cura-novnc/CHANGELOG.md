@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.14.1 • [Train: ]
 
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 18f6b6d (#5990) • [`f13605b`](https://github.com/trueforge-org/truecharts/commit/f13605b3c664c4c42dc18a33f36bd634ec8d4088) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update ultimaker/cura 5.14.0 → 5.14.1 (#6100) • [`450bb35`](https://github.com/trueforge-org/truecharts/commit/450bb3595d512c7e0944388e1bc21de04a8ea4e1) • [@TrueCharts Bot] (2026-12-12)
 
 ## 5.14.0 • [Train: ]

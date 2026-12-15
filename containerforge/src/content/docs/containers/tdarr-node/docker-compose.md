@@ -38,7 +38,7 @@ services:
       serverPort: "8266"
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/tdarr-node:3.11.00
+    image: ghcr.io/trueforge-org/tdarr-node:3.13.00
     restart: unless-stopped
     shm_size: 256M
     volumes:

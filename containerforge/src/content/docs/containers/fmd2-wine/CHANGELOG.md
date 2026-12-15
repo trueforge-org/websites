@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.34 • [Train: ]
 
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 18f6b6d (#5990) • [`f13605b`](https://github.com/trueforge-org/truecharts/commit/f13605b3c664c4c42dc18a33f36bd634ec8d4088) • [@TrueCharts Bot] (2026-12-15)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
