@@ -15,5 +15,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
-- feat(tileserver-gl): add tileserver-gl image (#5599) • [`b769236`](https://github.com/trueforge-org/truecharts/commit/b769236d1fb3dbf74b95b9c324a751d2827145a9) • [@Kjeld Schouten] (2026-12-11)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#6008) • [`0285113`](https://github.com/trueforge-org/truecharts/commit/0285113d8252172dd9c8464abb7d96d06e13a40a) • [@TrueCharts Bot] (2026-12-11)
+- feat(tileserver-gl): add tileserver-gl image (#5599) • [`b769236`](https://github.com/trueforge-org/truecharts/commit/b769236d1fb3dbf74b95b9c324a751d2827145a9) • [@Kjeld Schouten] (2026-12-11)
