@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//lyrion-music-server)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 9.2.0 • [Train: ]
+
+- feat(lyrion-music-server): add lyrion-music-server image (#6397) • [`2e4b304`](https://github.com/trueforge-org/truecharts/commit/2e4b3043a01ce43e568eb04125b6e7da230c2b24) • [@Kjeld Schouten] (2026-12-15)

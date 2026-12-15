@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//tubesync)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.19.4 • [Train: ]
+
+- feat(tubesync): add tubesync image (#6431) • [`6df72a3`](https://github.com/trueforge-org/truecharts/commit/6df72a3f8cc0909d3fe3b60ad33d426da9feea7e) • [@Kjeld Schouten] (2026-12-15)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6491) • [`bc564fd`](https://github.com/trueforge-org/truecharts/commit/bc564fdd885a70c9a5c63f3ed92aabaec54d7eeb) • [@TrueCharts Bot] (2026-12-15)

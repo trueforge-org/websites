@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.postgresql.Driver
-      SPRING_DATASOURCE_PASSWORD: b0e5d41546205b1e0b09577889fcfca5WORD
+      SPRING_DATASOURCE_PASSWORD: 3e4357e6461d98fd1a7e4cd661c3bcf8WORD
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgresql:5432/airsonic-advanced
       SPRING_DATASOURCE_USERNAME: airsonic-advanced
       TZ: Etc/UTC
@@ -71,7 +71,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: airsonic-advanced
-#       POSTGRES_PASSWORD: b0e5d41546205b1e0b09577889fcfca5WORD
+#       POSTGRES_PASSWORD: 3e4357e6461d98fd1a7e4cd661c3bcf8WORD
 #       POSTGRES_USER: airsonic-advanced
 #       TZ: Etc/UTC
 #     group_add:

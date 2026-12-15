@@ -1,0 +1,20 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//cannery)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.5.15 • [Train: ]
+
+- fix(deps): update shibaobun/cannery 1.5.14 → 1.5.15 (#6490) • [`6f4bfca`](https://github.com/trueforge-org/truecharts/commit/6f4bfca72e76c6f59b9c3da782541a39b5fce391) • [@TrueCharts Bot] (2026-12-15)
+
+## 1.5.14 • [Train: ]
+
+- chore(deps): pin dependencies (#6486) • [`1cd6e32`](https://github.com/trueforge-org/truecharts/commit/1cd6e32adecfa0b1c7c4e827452cdad8e507a740) • [@TrueCharts Bot] (2026-12-15)

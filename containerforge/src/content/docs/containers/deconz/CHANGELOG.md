@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//deconz)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2.33.2 • [Train: ]
+
+- feat(deconz): add deconz image (#6378) • [`05f27c0`](https://github.com/trueforge-org/truecharts/commit/05f27c0afda060ad4bbb2c2e4adf6fec9961eabd) • [@Kjeld Schouten] (2026-12-15)

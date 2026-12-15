@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//frigate)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.18.4 • [Train: ]
+
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6491) • [`bc564fd`](https://github.com/trueforge-org/truecharts/commit/bc564fdd885a70c9a5c63f3ed92aabaec54d7eeb) • [@TrueCharts Bot] (2026-12-15)

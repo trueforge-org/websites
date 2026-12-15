@@ -69,8 +69,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: booklore
-      MARIADB_PASSWORD: 7a85a7e5f4f29d6679c32487b92c433aWORD
-      MARIADB_ROOT_PASSWORD: 3fa89ebc8a78d7284a6835732c783ec5WORD
+      MARIADB_PASSWORD: 7e5e1a9942f49a2be58187af121c5fdeWORD
+      MARIADB_ROOT_PASSWORD: 21c130d501532315423dae79da945cabWORD
       MARIADB_USER: booklore
       TZ: Etc/UTC
     group_add:

@@ -1,0 +1,17 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//steamos)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 2025.0.0 • [Train: ]
+
+- fix(deps): update linuxserver/steamos docker tag 2025-01-19 → 2025-07-12-ls96 (#6489) • [`2d5655e`](https://github.com/trueforge-org/truecharts/commit/2d5655e34ea49b882746decdde7abfa421d8c9ee) • [@TrueCharts Bot] (2026-12-15)
+- feat(steamos): add steamos image (#6423) • [`8739864`](https://github.com/trueforge-org/truecharts/commit/8739864a0bd53d9c6b3cdf7db8f78e9619963f04) • [@Kjeld Schouten] (2026-12-15)

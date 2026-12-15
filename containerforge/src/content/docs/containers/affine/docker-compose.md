@@ -37,7 +37,7 @@ services:
       PORT: "3010"
       POSTGRES_DB: affine
       POSTGRES_HOST: postgresql
-      POSTGRES_PASSWORD: 04aca1ec1dd65a97cc7c4357d87c1cfeWORD
+      POSTGRES_PASSWORD: 1a48336e53388d3ae770b5a9f9645928WORD
       POSTGRES_PORT: "5432"
       POSTGRES_USER: affine
       REDIS_SERVER_HOST: valkey
@@ -71,7 +71,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: affine
-      POSTGRES_PASSWORD: 827e3c9e92b489f434eb716220db2831WORD
+      POSTGRES_PASSWORD: e2c973c4600f4258a329db6951b84204WORD
       POSTGRES_USER: affine
       TZ: Etc/UTC
     group_add:
@@ -103,7 +103,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: c767cfe3a0b354477812e5b3c2972179WORD
+#       VALKEY_PASSWORD: afbf0f5b4b270440d390ec3974c5dc2aWORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4
