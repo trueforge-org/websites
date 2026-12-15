@@ -2,7 +2,7 @@
 title: rsshub
 ---
 
-![Version: v2026.12.15-8869.g86c4f59](https://img.shields.io/badge/Version-v2026.12.15-8869.g86c4f59-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
+![Version: v2026.12.15-8870.g073644e](https://img.shields.io/badge/Version-v2026.12.15-8870.g073644e-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **rsshub**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | rsshub |
-| Version | v2026.12.15-8869.g86c4f59 |
+| Version | v2026.12.15-8870.g073644e |
 | License | AGPL--3.0 |
 
 ## Source

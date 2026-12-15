@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: zoneminder
-      MARIADB_PASSWORD: eea70741da1f02d9705064d017abf6f5WORD
-      MARIADB_ROOT_PASSWORD: a4c92183daefcd09c88f868f6cd60ccaWORD
+      MARIADB_PASSWORD: 0cf61bb3754bdf8ba251cf94c943fb11WORD
+      MARIADB_ROOT_PASSWORD: 6c78a6a0e462cb9e2ad706910606418fWORD
       MARIADB_USER: zoneminder
       TZ: Etc/UTC
     group_add:

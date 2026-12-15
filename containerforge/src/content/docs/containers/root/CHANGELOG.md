@@ -15,4 +15,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - fix(deps): update notebook 7.6.5 → 7.6.6 (#6071) • [`19ac6a5`](https://github.com/trueforge-org/truecharts/commit/19ac6a551b04d304f2fceffc2daea4c0646250f9) • [@TrueCharts Bot] (2026-12-12)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
