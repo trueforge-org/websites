@@ -2,7 +2,7 @@
 title: qbitrr
 ---
 
-![Version: 5.14.11-1](https://img.shields.io/badge/Version-5.14.11-1-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 5.14.11-2](https://img.shields.io/badge/Version-5.14.11-2-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **qbitrr**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | qbitrr |
-| Version | 5.14.11-1 |
+| Version | 5.14.11-2 |
 | License | MIT |
 
 ## Source

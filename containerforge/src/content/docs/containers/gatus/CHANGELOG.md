@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.6.2 • [Train: ]
 
 - fix(deps): update home-operations/gatus-sidecar 0.6.1 → 0.6.2 (#6046) • [`10974d8`](https://github.com/trueforge-org/truecharts/commit/10974d882d62b13bcdc1dd3067f6a0a49f4fd01c) • [@TrueCharts Bot] (2026-12-12)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 0.6.1 • [Train: ]
 

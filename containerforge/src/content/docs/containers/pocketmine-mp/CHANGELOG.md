@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.44.3 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(pocketmine-mp): add pocketmine-mp image (#5679) • [`1c6e221`](https://github.com/trueforge-org/truecharts/commit/1c6e221e5130177f9bfecc827d0c14b38f1379ac) • [@Kjeld Schouten] (2026-12-11)

@@ -65,7 +65,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: discordgsm
-#       POSTGRES_PASSWORD: 1e625cc7a15184da8b62f2fa827af3d4WORD
+#       POSTGRES_PASSWORD: cb571c87c7654e242b14baeb4bfb0cdaWORD
 #       POSTGRES_USER: discordgsm
 #       TZ: Etc/UTC
 #     group_add:

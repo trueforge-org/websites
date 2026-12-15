@@ -40,7 +40,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/static-web-server:2.44.3
+    image: ghcr.io/trueforge-org/static-web-server:2.44.4
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

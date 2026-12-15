@@ -75,7 +75,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: authentik
-      POSTGRES_PASSWORD: f96bc4195ed859cd109e7a2ae499fb84WORD
+      POSTGRES_PASSWORD: d6136bf3ae34171f2ab39d01a91c80ccWORD
       POSTGRES_USER: authentik
       TZ: Etc/UTC
     group_add:

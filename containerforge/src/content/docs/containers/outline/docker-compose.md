@@ -33,7 +33,7 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      DATABASE_URL: postgres://outline:d4cc799ee34c2cbda1867a42b9f00920WORD@postgresql:5432/outline
+      DATABASE_URL: postgres://outline:7acf78c4a9a7b8ce654701f0ba8ef3f0WORD@postgresql:5432/outline
       DEFAULT_LANGUAGE: en_US
       FILE_STORAGE: local
       FILE_STORAGE_LOCAL_ROOT_DIR: /config/data
@@ -45,7 +45,7 @@ services:
       OIDC_USERINFO_URI: ""
       PGSSLMODE: ""
       PORT: "3000"
-      REDIS_URL: redis://:2388cd82421a8773b80e8baa801d1eb1WORD@valkey:6379
+      REDIS_URL: redis://:403a5b2b72c41a04bc863c6c24095e0fWORD@valkey:6379
       SECRET_KEY: ""
       SMTP_FROM_EMAIL: ""
       SMTP_PASSWORD: ""
@@ -83,7 +83,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: outline
-      POSTGRES_PASSWORD: d4cc799ee34c2cbda1867a42b9f00920WORD
+      POSTGRES_PASSWORD: 7acf78c4a9a7b8ce654701f0ba8ef3f0WORD
       POSTGRES_USER: outline
       TZ: Etc/UTC
     group_add:
@@ -116,7 +116,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 2388cd82421a8773b80e8baa801d1eb1WORD
+      VALKEY_PASSWORD: 403a5b2b72c41a04bc863c6c24095e0fWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4
