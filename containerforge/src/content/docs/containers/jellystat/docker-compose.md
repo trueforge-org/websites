@@ -67,7 +67,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: jellystat
-      POSTGRES_PASSWORD: fae5446ef7816c13235da9cf38de352aWORD
+      POSTGRES_PASSWORD: 3cef984e103c302b38c07bbef091f816WORD
       POSTGRES_USER: jellystat
       TZ: Etc/UTC
     group_add:

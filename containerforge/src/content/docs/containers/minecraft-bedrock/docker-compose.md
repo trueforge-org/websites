@@ -44,7 +44,7 @@ services:
       VERSION: LATEST
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/minecraft-bedrock:2026.12.0
+    image: ghcr.io/trueforge-org/minecraft-bedrock:2026.12.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

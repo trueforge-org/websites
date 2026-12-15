@@ -36,7 +36,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: d0c0fd01785da453ea073aa5a84bf9d9WORD
+      VALKEY_PASSWORD: 6618627246a0b6a433850ebffa18e520WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

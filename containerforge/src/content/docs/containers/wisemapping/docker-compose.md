@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: wisemapping
-      POSTGRES_PASSWORD: a425d7c33cb683a8bbeed1adc5c1bac2WORD
+      POSTGRES_PASSWORD: 8abcfda59380822982735fbb057b5f56WORD
       POSTGRES_USER: wisemapping
       TZ: Etc/UTC
     group_add:

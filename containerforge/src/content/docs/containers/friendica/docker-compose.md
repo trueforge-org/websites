@@ -37,7 +37,7 @@ services:
       FRIENDICA_URL: ""
       MYSQL_DATABASE: ""
       MYSQL_HOST: ""
-      69451cb9c6eb38cd7f926712b4053725WORD: ""
+      902cf79df49dd6ea1cebd36a889eaacaWORD: ""
       MYSQL_PORT: "3306"
       MYSQL_USER: ""
       PHP_MEMORY_LIMIT: 512M
@@ -71,8 +71,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: friendica
-      MARIADB_PASSWORD: 87241a3d0b2647b63340df5c26a5b947WORD
-      MARIADB_ROOT_PASSWORD: 2f2aaa3a4700d8f4714aa2168e2fc4d6WORD
+      MARIADB_PASSWORD: d2116727cfd21ccceb3a4eb349b4f97dWORD
+      MARIADB_ROOT_PASSWORD: 7acc7c22c2a8e732e05d8686a02d3464WORD
       MARIADB_USER: friendica
       TZ: Etc/UTC
     group_add:
@@ -104,7 +104,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 6154c84d0524f91892e4737a0f662b5aWORD
+#       VALKEY_PASSWORD: 068445bcd4ef72db3133185d0d35b475WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: romm
-      POSTGRES_PASSWORD: fde3d4a3459b843caf9e414bf92bb1e0WORD
+      POSTGRES_PASSWORD: fd3266eed3e973a72f63dcd53c845094WORD
       POSTGRES_USER: romm
       TZ: Etc/UTC
     group_add:
@@ -66,7 +66,7 @@ services:
     environment:
       DB_HOST: ""
       DB_NAME: romm
-      DB_PASSWD: fde3d4a3459b843caf9e414bf92bb1e0WORD
+      DB_PASSWD: fd3266eed3e973a72f63dcd53c845094WORD
       DB_PORT: "5432"
       DB_USER: romm
       IGDB_CLIENT_ID: ""
@@ -112,7 +112,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 282329de4de246f004d4ad882c40495eWORD
+      VALKEY_PASSWORD: 966bdff794bdf922653d0500fccf4918WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4
