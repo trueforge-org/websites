@@ -14,6 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.1.16 • [Train: ]
 
 - fix(deps): update pinry/pinry v2.1.15 → v2.1.16 (#6462) • [`271204f`](https://github.com/trueforge-org/truecharts/commit/271204f78564f8c58d33a0480ffc931b29ce9d76) • [@TrueCharts Bot] (2026-12-15)
+- some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
 
 ## 2.1.15 • [Train: ]
 

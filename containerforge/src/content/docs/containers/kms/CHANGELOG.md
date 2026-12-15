@@ -13,5 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.0.1 • [Train: ]
 
+- some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - feat(kms): add kms image (#5439) • [`883ca27`](https://github.com/trueforge-org/truecharts/commit/883ca2701a286db63a5045fe69faa500e7ebf580) • [@Kjeld Schouten] (2026-12-08)

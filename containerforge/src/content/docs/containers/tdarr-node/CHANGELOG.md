@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.11.0 • [Train: ]
 
+- some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
 - feat(tdarr-node): add tdarr-node image (#5925) • [`5b80485`](https://github.com/trueforge-org/truecharts/commit/5b804851881eb0b0fcc1bc3efca001d886f99482) • [@Kjeld Schouten] (2026-12-11)

@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//protonmail-bridge)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 3.27.2 • [Train: ]
+
+- feat(protonmail-bridge): add protonmail-bridge image (#6412) • [`76d21f5`](https://github.com/trueforge-org/truecharts/commit/76d21f5de5268def9e71ed6c426d89692c0192c6) • [@Kjeld Schouten] (2026-12-15)

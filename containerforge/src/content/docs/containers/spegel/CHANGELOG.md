@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.8.2 • [Train: ]
 
+- some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
 - feat(spegel): add spegel image (#5918) • [`2eecbc1`](https://github.com/trueforge-org/truecharts/commit/2eecbc1c57b3b3bdacc6bdb6c1bf8cc7a4de98df) • [@Kjeld Schouten] (2026-12-08)

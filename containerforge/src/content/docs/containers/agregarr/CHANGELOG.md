@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.4.2 • [Train: ]
 
+- some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
 - feat(agregarr): add agregarr image (#5627) • [`4bce666`](https://github.com/trueforge-org/truecharts/commit/4bce666a4d5b3fec5962b014b537aa1bd957c7ab) • [@Kjeld Schouten] (2026-12-11)

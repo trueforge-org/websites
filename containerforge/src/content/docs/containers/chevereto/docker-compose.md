@@ -35,7 +35,7 @@ services:
     environment:
       CHEVERETO_DB_HOST: mariadb
       CHEVERETO_DB_NAME: chevereto
-      CHEVERETO_DB_PASS: b881c731780063cc27d920e5799e9d8fWORD
+      CHEVERETO_DB_PASS: d342960a1919c592fb44e63f974b2e71WORD
       CHEVERETO_DB_PORT: "3306"
       CHEVERETO_DB_USER: chevereto
       CHEVERETO_HOSTNAME: localhost
@@ -69,8 +69,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: chevereto
-      MARIADB_PASSWORD: b881c731780063cc27d920e5799e9d8fWORD
-      MARIADB_ROOT_PASSWORD: 2fd7ace33f5f567764d98f53bf71f24aWORD
+      MARIADB_PASSWORD: d342960a1919c592fb44e63f974b2e71WORD
+      MARIADB_ROOT_PASSWORD: e4870b2a5d0ed0399c258660ea389fa7WORD
       MARIADB_USER: chevereto
       TZ: Etc/UTC
     group_add:

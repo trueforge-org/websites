@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.15.0 • [Train: ]
 
+- some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
 - feat(homarr): add homarr image (#5877) • [`b4daf0f`](https://github.com/trueforge-org/truecharts/commit/b4daf0f1ea10b12bd48cb46f0ea2f2b387ae8f47) • [@Kjeld Schouten] (2026-12-08)
