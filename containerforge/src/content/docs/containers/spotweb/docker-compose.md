@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: spotweb
-      POSTGRES_PASSWORD: 62bad994efee55047d2bb04061938b34WORD
+      POSTGRES_PASSWORD: 7358f987ada5c26f15eb504cd8eba762WORD
       POSTGRES_USER: spotweb
       TZ: Etc/UTC
     group_add:

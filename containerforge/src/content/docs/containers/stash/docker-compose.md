@@ -62,7 +62,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: stash
-#       POSTGRES_PASSWORD: 550f697032f50789d18887ffcfd9f8ecWORD
+#       POSTGRES_PASSWORD: a58367d15914b406cccf2a444ebd69c3WORD
 #       POSTGRES_USER: stash
 #       TZ: Etc/UTC
 #     group_add:
