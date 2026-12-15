@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.20261114.0 • [Train: ]
 
+- chore(deps): update 84codes/crystal:1.22.3-alpine docker digest digest to dfd3476 (#6456) • [`41f86e4`](https://github.com/trueforge-org/truecharts/commit/41f86e45231b62d79c1a4d759a08a5460d51692c) • [@TrueCharts Bot] (2026-12-15)
 - chore(deps): update 84codes/crystal:1.22.3-alpine docker digest digest to 9ad6100 (#6330) • [`0c909ec`](https://github.com/trueforge-org/truecharts/commit/0c909ec324f42289cc7b55d2d303323d839d4d0a) • [@TrueCharts Bot] (2026-12-14)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - chore(deps): update 84codes/crystal:1.22.3-alpine docker digest digest to fbb7951 (#6301) • [`55995ec`](https://github.com/trueforge-org/truecharts/commit/55995ec840b79f8284bc65398be15a79f8d2f8bd) • [@TrueCharts Bot] (2026-12-13)
