@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: plant-it
-      MARIADB_PASSWORD: 0bb15a9afb5e1b014df715480cbcacdaWORD
-      MARIADB_ROOT_PASSWORD: 8f809192361db466961f505357b3c2ffWORD
+      MARIADB_PASSWORD: 6cf7e0fa9855673028f3ef7ecb97c229WORD
+      MARIADB_ROOT_PASSWORD: 792c00c9b62799d960a7d6e84888550aWORD
       MARIADB_USER: plant-it
       TZ: Etc/UTC
     group_add:
@@ -109,7 +109,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: ed4677ace9a132f2fc4892baced11693WORD
+      VALKEY_PASSWORD: e3cef30b0ccab0b3a4a74ad79e5689e0WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

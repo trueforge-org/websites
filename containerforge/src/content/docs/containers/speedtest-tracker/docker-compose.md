@@ -38,7 +38,7 @@ services:
       DB_CONNECTION: sqlite
       DB_DATABASE: ""
       DB_HOST: ""
-      DB_PASSWORD: f971de774515f1ca6c4c395858df2648WORD
+      DB_PASSWORD: 75238c54b3a59379f023b0ca2c14606eWORD
       DB_PORT: ""
       DB_USERNAME: ""
       TZ: Etc/UTC
@@ -63,7 +63,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: speedtest-tracker
-#       POSTGRES_PASSWORD: f971de774515f1ca6c4c395858df2648WORD
+#       POSTGRES_PASSWORD: 75238c54b3a59379f023b0ca2c14606eWORD
 #       POSTGRES_USER: speedtest-tracker
 #       TZ: Etc/UTC
 #     group_add:

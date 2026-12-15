@@ -17,4 +17,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.11 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(doublecommander): add doublecommander image (#5846) • [`a8c8216`](https://github.com/trueforge-org/truecharts/commit/a8c821655fcde765e42e3f971f0664b7977986d5) • [@Kjeld Schouten] (2026-12-08)
