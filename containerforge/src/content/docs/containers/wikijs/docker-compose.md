@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: wikijs
-      POSTGRES_PASSWORD: cc93760f0e468ac9e3f934f0e0548ceaWORD
+      POSTGRES_PASSWORD: 679563b7c0fb15bdd3c1a304bacc4e69WORD
       POSTGRES_USER: wikijs
       TZ: Etc/UTC
     group_add:
@@ -66,7 +66,7 @@ services:
     environment:
       DB_HOST: postgresql
       DB_NAME: wikijs
-      DB_PASS: cc93760f0e468ac9e3f934f0e0548ceaWORD
+      DB_PASS: 679563b7c0fb15bdd3c1a304bacc4e69WORD
       DB_PORT: "5432"
       DB_TYPE: postgres
       DB_USER: wikijs
