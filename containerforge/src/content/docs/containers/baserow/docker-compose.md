@@ -73,7 +73,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: baserow
-      POSTGRES_PASSWORD: 309a452f57e07f91bec12870bac3d02dWORD
+      POSTGRES_PASSWORD: 68942831375757fd78ea0bdb2da2c46aWORD
       POSTGRES_USER: baserow
       TZ: Etc/UTC
     group_add:
@@ -106,7 +106,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: f1064fe4b9b688b4f4385d4abaa31e33WORD
+      VALKEY_PASSWORD: 0f30f54343ff1a5f781887206ecc6abdWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

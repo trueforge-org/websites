@@ -35,7 +35,7 @@ services:
     environment:
       DB_HOST: mariadb
       DB_NAME: bwapp
-      DB_PASS: 83f4548a819c718d05c0aa4bd3b5abedWORD
+      DB_PASS: f4a1c05dde53110c5942b20c52c82252WORD
       DB_PORT: "3306"
       DB_USER: bwapp
       TZ: Etc/UTC
@@ -67,8 +67,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: bwapp
-      MARIADB_PASSWORD: 83f4548a819c718d05c0aa4bd3b5abedWORD
-      MARIADB_ROOT_PASSWORD: 0c758660750a3ee8352c190515713fa5WORD
+      MARIADB_PASSWORD: f4a1c05dde53110c5942b20c52c82252WORD
+      MARIADB_ROOT_PASSWORD: 9dca6a14a436328e4fc0f72056e4fc4fWORD
       MARIADB_USER: bwapp
       TZ: Etc/UTC
     group_add:

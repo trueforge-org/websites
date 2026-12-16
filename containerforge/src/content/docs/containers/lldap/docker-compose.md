@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: lldap
-#       POSTGRES_PASSWORD: ad868f8412ffe0c6316ecdb3b27e834fWORD
+#       POSTGRES_PASSWORD: a147f6de04c4ec36d8f26f5268c199c4WORD
 #       POSTGRES_USER: lldap
 #       TZ: Etc/UTC
 #     group_add:

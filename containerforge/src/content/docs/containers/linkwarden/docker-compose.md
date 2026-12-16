@@ -62,7 +62,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: linkwarden
-      POSTGRES_PASSWORD: bb40cdb8acbcc3581b9dd23211ec0403WORD
+      POSTGRES_PASSWORD: bddee23cfc2e642ec021f62a02467755WORD
       POSTGRES_USER: linkwarden
       TZ: Etc/UTC
     group_add:
