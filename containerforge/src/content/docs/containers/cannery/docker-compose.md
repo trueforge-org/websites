@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       CLOAK_KEY: ""
-      DATABASE_URL: ecto://cannery:00c4aa99c1ed1266f3624fe731f9ff77WORD@postgresql/cannery
+      DATABASE_URL: ecto://cannery:86bc405785c9655f5915354c83d2d17eWORD@postgresql/cannery
       DISABLE_EMAIL: ""
       ECTO_IPV6: "false"
       EMAIL_FROM: ""
@@ -80,7 +80,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: cannery
-      POSTGRES_PASSWORD: 00c4aa99c1ed1266f3624fe731f9ff77WORD
+      POSTGRES_PASSWORD: 86bc405785c9655f5915354c83d2d17eWORD
       POSTGRES_USER: cannery
       TZ: Etc/UTC
     group_add:
