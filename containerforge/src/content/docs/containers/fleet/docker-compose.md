@@ -69,8 +69,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: fleet
-      MARIADB_PASSWORD: 04d55823f1e3566c8fddb926b28ddf3eWORD
-      MARIADB_ROOT_PASSWORD: 69342ba205f38f254d4c7f432f21d557WORD
+      MARIADB_PASSWORD: 61df602ead904b952163a32369db3aa0WORD
+      MARIADB_ROOT_PASSWORD: fe5b7f97c4c17f0f0d120f96f7e5e956WORD
       MARIADB_USER: fleet
       TZ: Etc/UTC
     group_add:

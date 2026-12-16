@@ -42,7 +42,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/cloudflared:2026.11.2
+    image: ghcr.io/trueforge-org/cloudflared:2026.12.0
     restart: unless-stopped
     shm_size: 256M
     volumes:
