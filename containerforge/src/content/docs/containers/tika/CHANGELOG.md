@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.3.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update org.apache.tika:tika-server-standard 3.4.0 → 4.3.0 (#6133) • [`1919d5e`](https://github.com/trueforge-org/truecharts/commit/1919d5e5da6d53123a2dadb3225c56a63511ea7f) • [@TrueCharts Bot] (2026-12-16)
+
 ## 3.4.0 • [Train: ]
 
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

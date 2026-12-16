@@ -38,7 +38,7 @@ services:
       UMASK: ""
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/shoko-server:5.3.3
+    image: ghcr.io/trueforge-org/shoko-server:6.0.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

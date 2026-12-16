@@ -38,7 +38,7 @@ services:
       XO_REDIS_URI: ""
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/xen-orchestra:5.214.1
+    image: ghcr.io/trueforge-org/xen-orchestra:5.215.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -65,7 +65,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: e23b6bc9b3eedf4dc5c0dbea0248be9bWORD
+#       VALKEY_PASSWORD: aeaa2e57c4a0eb581b83d5fa1e048345WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

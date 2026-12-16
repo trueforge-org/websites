@@ -2,7 +2,7 @@
 title: shoko-server
 ---
 
-![Version: 5.3.3](https://img.shields.io/badge/Version-5.3.3-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 6.0.1](https://img.shields.io/badge/Version-6.0.1-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **shoko-server**, including upstr
 | Field | Value |
 | --- | --- |
 | App | shoko-server |
-| Version | 5.3.3 |
+| Version | 6.0.1 |
 | License | MIT |
 
 ## Source

@@ -38,7 +38,7 @@ services:
       UMASK: "002"
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/jupyter:7.6.6
+    image: ghcr.io/trueforge-org/jupyter:7.7.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

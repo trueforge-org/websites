@@ -34,7 +34,7 @@ services:
           memory: 4G
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/shellcheck:0.11.0
+    image: ghcr.io/trueforge-org/shellcheck:0.12.0
     restart: unless-stopped
     shm_size: 256M
     volumes:

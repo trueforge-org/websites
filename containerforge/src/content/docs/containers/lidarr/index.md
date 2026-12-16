@@ -2,7 +2,7 @@
 title: lidarr
 ---
 
-![Version: 3.2.1.5196](https://img.shields.io/badge/Version-3.2.1.5196-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 4.0.0.5292](https://img.shields.io/badge/Version-4.0.0.5292-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **lidarr**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | lidarr |
-| Version | 3.2.1.5196 |
+| Version | 4.0.0.5292 |
 | License | AGPL--3.0--or--later |
 
 ## Source

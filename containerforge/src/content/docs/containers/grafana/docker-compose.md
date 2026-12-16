@@ -37,7 +37,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/grafana:13.3.2
+    image: ghcr.io/trueforge-org/grafana:13.4.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -62,7 +62,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: grafana
-#       POSTGRES_PASSWORD: a6a471f2914d95684933dbdedab5f2deWORD
+#       POSTGRES_PASSWORD: ca4ef6e131ef2c5485ce99e8708cf4f6WORD
 #       POSTGRES_USER: grafana
 #       TZ: Etc/UTC
 #     group_add:
