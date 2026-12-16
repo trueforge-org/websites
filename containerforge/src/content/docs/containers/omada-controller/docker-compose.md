@@ -42,7 +42,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/omada-controller:6.3.0.112
+    image: ghcr.io/trueforge-org/omada-controller:6.4.0.53
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

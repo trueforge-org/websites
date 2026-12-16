@@ -59,7 +59,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: quassel-core
-#       POSTGRES_PASSWORD: f5f81a24e1b1a3f789473605de192052WORD
+#       POSTGRES_PASSWORD: 80f6624c159658ab57ed13c8862d2793WORD
 #       POSTGRES_USER: quassel-core
 #       TZ: Etc/UTC
 #     group_add:

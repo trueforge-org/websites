@@ -62,7 +62,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: invidious
-      POSTGRES_PASSWORD: ec79ab4d163472330be09894be02db92WORD
+      POSTGRES_PASSWORD: 3a0d638b855d0ae7bfec3099a4038593WORD
       POSTGRES_USER: invidious
       TZ: Etc/UTC
     group_add:

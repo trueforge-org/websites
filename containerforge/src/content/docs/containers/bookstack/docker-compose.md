@@ -37,14 +37,14 @@ services:
       APP_URL: ""
       DB_DATABASE: bookstack
       DB_HOST: ""
-      DB_PASS: 4d06cdb879156e1adf8b4d2ebe56ddf0WORD
+      DB_PASS: 58ebc27ac37537c465f78868c088cef3WORD
       DB_PORT: "3306"
       DB_USER: bookstack
       QUEUE_CONNECTION: database
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/bookstack:26.12
+    image: ghcr.io/trueforge-org/bookstack:26.12.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -74,8 +74,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: bookstack
-#       MARIADB_PASSWORD: 4d06cdb879156e1adf8b4d2ebe56ddf0WORD
-#       MARIADB_ROOT_PASSWORD: 430fd9c94aa65caa33f830c231bf15f6WORD
+#       MARIADB_PASSWORD: 58ebc27ac37537c465f78868c088cef3WORD
+#       MARIADB_ROOT_PASSWORD: 1c1872805a667fb3e26f449259940abcWORD
 #       MARIADB_USER: bookstack
 #       TZ: Etc/UTC
 #     group_add:

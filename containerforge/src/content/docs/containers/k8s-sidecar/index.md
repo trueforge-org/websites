@@ -2,7 +2,7 @@
 title: k8s-sidecar
 ---
 
-![Version: 2.14.3](https://img.shields.io/badge/Version-2.14.3-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 2.14.5](https://img.shields.io/badge/Version-2.14.5-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **k8s-sidecar**, including upstre
 | Field | Value |
 | --- | --- |
 | App | k8s-sidecar |
-| Version | 2.14.3 |
+| Version | 2.14.5 |
 | License | AGPL--3.0--or--later |
 
 ## Source

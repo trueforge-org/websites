@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: observium
-      MARIADB_PASSWORD: e47bd9f838864fc6b3b2b3ce1d8e4c74WORD
-      MARIADB_ROOT_PASSWORD: 468f0b9717ee0595004cd4e59c839b40WORD
+      MARIADB_PASSWORD: 184cacf97124cd4cc8c5bfd12bd499dbWORD
+      MARIADB_ROOT_PASSWORD: 0333631ae0df955e0d777a49eb12b7eeWORD
       MARIADB_USER: observium
       TZ: Etc/UTC
     group_add:
