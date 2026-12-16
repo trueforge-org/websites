@@ -2,7 +2,7 @@
 title: dexafix
 ---
 
-![Version: 0.0.13](https://img.shields.io/badge/Version-0.0.13-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 0.0.14](https://img.shields.io/badge/Version-0.0.14-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **dexafix**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | dexafix |
-| Version | 0.0.13 |
+| Version | 0.0.14 |
 | License | AGPL--3.0--or--later |
 
 ## Source

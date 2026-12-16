@@ -40,7 +40,7 @@ services:
       cloudcmd_terminal: "false"
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/cloudcommander:19.25.4
+    image: ghcr.io/trueforge-org/cloudcommander:20.0.2
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

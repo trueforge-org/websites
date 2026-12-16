@@ -38,7 +38,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/jts3servermod:v20240801-124343-370
+    image: ghcr.io/trueforge-org/jts3servermod:v20241226-124610-688
     restart: unless-stopped
     shm_size: 256M
     volumes:

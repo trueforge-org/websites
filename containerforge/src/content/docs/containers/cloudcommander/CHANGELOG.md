@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 20.0.2 • [Train: ]
+
+- BREAKING CHANGE(deps): Update cloudcmd 19.25.4 → 20.0.2 (#6551) • [`23cb4d0`](https://github.com/trueforge-org/truecharts/commit/23cb4d0aa767519555b9cef1e9d59e2f5c8f216b) • [@TrueCharts Bot] (2026-12-16)
+
 ## 19.25.4 • [Train: ]
 
 - fix(deps): update cloudcmd 19.25.3 → 19.25.4 (#6286) • [`fd179d0`](https://github.com/trueforge-org/truecharts/commit/fd179d056b4f78fe64ff15519ba978116348c3cb) • [@TrueCharts Bot] (2026-12-12)

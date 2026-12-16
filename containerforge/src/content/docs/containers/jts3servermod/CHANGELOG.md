@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 20241226.0.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update ghcr.io/galexrt/jts3servermod Docker tag v20240801-124343-370 → v20241226-124610-688 (#6553) • [`d3f7076`](https://github.com/trueforge-org/truecharts/commit/d3f70768bf506335ecf23b0c039c4f865e399fff) • [@TrueCharts Bot] (2026-12-16)
+
 ## 20240801.0.0 • [Train: ]
 
 - BREAKING CHANGE(deps): Update ghcr.io/galexrt/jts3servermod Docker tag v20240301-172535-248 → v20240801-124343-370 (#6123) • [`d6685a8`](https://github.com/trueforge-org/truecharts/commit/d6685a80b8578ef251c50325eb3da973ff9f295a) • [@TrueCharts Bot] (2026-12-14)

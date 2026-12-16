@@ -15,14 +15,15 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - feat(deps): update syncthing/syncthing to v2.2.0 (#6142) • [`6811c86`](https://github.com/trueforge-org/truecharts/commit/6811c86cfb3adc6d88c59653869c157f8bceff6d) • [@TrueCharts Bot] (2026-12-16)
 - fix(deps): update rclone/rclone v1.76.0 → v1.76.1 (#6082) • [`a9b3183`](https://github.com/trueforge-org/truecharts/commit/a9b3183886b093d848be02e78b857c0ec525cb19) • [@TrueCharts Bot] (2026-12-16)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)
 - feat(volsync): add volsync image (#5714) • [`1227044`](https://github.com/trueforge-org/truecharts/commit/1227044740b326fad9c9f88a08c857da83eb124e) • [@Kjeld Schouten] (2026-12-08)
 
 ## 0.12.1 • [Train: ]
 
-- Merge pull request #22 from trueforge-org/renovate/volsync-docker.io-library-golang-1.x • [`db8a2e3`](https://github.com/trueforge-org/truecharts/commit/db8a2e32ccbc77169fb0ccb157a9851e12a531d2) • [@Kjeld Schouten] (2025-09-30)
 - release(volsync): update docker.io/library/golang ( 1.24 → 1.25 ) • [`a4c0c4c`](https://github.com/trueforge-org/truecharts/commit/a4c0c4c55fb038117478fc7c5ab30e936bc65bf3) • [@truecharts-admin] (2025-09-30)
 - release(volsync): update ghcr.io/rclone/rclone ( 1.69.2 → 1.71.1 ) • [`d604a64`](https://github.com/trueforge-org/truecharts/commit/d604a647f6548bf15e8bfe76aa2bd932d51b00fb) • [@truecharts-admin] (2025-09-30)
+- Merge pull request #22 from trueforge-org/renovate/volsync-docker.io-library-golang-1.x • [`db8a2e3`](https://github.com/trueforge-org/truecharts/commit/db8a2e32ccbc77169fb0ccb157a9851e12a531d2) • [@Kjeld Schouten] (2025-09-30)
 - Merge pull request #23 from trueforge-org/renovate/volsync-ghcr.io-rclone-rclone-1.x • [`f2eb66f`](https://github.com/trueforge-org/truecharts/commit/f2eb66f0300c42b8b6655cb1ab1278891e2b3c83) • [@Kjeld Schouten] (2025-09-30)
 - some more work on standardising default packages • [`87b71b5`](https://github.com/trueforge-org/truecharts/commit/87b71b55f422e1dc67eb7eeca000a2eba876d30f) • [@Kjeld Schouten] (2025-09-29)
 - remove packages already included with base image • [`b306eac`](https://github.com/trueforge-org/truecharts/commit/b306eacc72207652a36ff9ab2e39d17d5e21d28f) • [@Kjeld Schouten] (2025-09-29)

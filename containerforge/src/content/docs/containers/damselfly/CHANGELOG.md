@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.3 • [Train: ]
 
+- BREAKING CHANGE(deps): Update mcr.microsoft.com/dotnet/sdk Docker tag (#6129) • [`0453a9d`](https://github.com/trueforge-org/truecharts/commit/0453a9d08eba4ff8bd4359eb78df1deefc0dbfe4) • [@TrueCharts Bot] (2026-12-16)
 - chore(deps): update mcr.microsoft.com/dotnet/sdk:10.0 docker digest digest to 8e275ae (#6495) • [`0338272`](https://github.com/trueforge-org/truecharts/commit/0338272ebcf28318a34c57cc2d04c76fcc6b20e1) • [@TrueCharts Bot] (2026-12-15)
