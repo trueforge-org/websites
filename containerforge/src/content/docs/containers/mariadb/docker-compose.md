@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: mariadb
-      MARIADB_PASSWORD: af7d9bf58f2b7d77f65d2fb6951ff998WORD
-      MARIADB_ROOT_PASSWORD: b7e92bb50ef8388d5ce2de911a7411aeWORD
+      MARIADB_PASSWORD: d20baaa7648bc6d86300852361e9fd27WORD
+      MARIADB_ROOT_PASSWORD: 5cf904eed649cf658a2574b65d071e13WORD
       MARIADB_USER: mariadb
       TZ: Etc/UTC
     group_add:

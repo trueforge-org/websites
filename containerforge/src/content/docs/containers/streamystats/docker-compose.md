@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: streamystats
-      POSTGRES_PASSWORD: d42b8836255d0eeb66d45695671177dbWORD
+      POSTGRES_PASSWORD: 40e63a2074e74465f9f182df401d9408WORD
       POSTGRES_USER: streamystats
       TZ: Etc/UTC
     group_add:
