@@ -14,4 +14,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 215975145.0.0 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)
+- fix(freetube): drop seeding of the unused openbox autostart path (#6540) • [`54f29f9`](https://github.com/trueforge-org/truecharts/commit/54f29f9b00d214c8ecd8d54bdc19004024f787a7) • [@TrueForge Maintainer] (2026-12-16)
 - feat(freetube): add freetube image (#6387) • [`b8b3a81`](https://github.com/trueforge-org/truecharts/commit/b8b3a81e6091efbf1166da36a693488352506732) • [@Kjeld Schouten] (2026-12-15)

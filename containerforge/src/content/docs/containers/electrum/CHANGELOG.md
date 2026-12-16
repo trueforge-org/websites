@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 4.9.0 • [Train: ]
 
 - feat(deps): update spesmilo/electrum 4.8.4 → 4.9.0 (#6482) • [`2974437`](https://github.com/trueforge-org/truecharts/commit/2974437597644b2a15b2d302942d4afd9c973484) • [@TrueCharts Bot] (2026-12-15)
+
+## 4.8.4 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)

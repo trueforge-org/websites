@@ -37,7 +37,7 @@ services:
       UMASK: "002"
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/stash:0.32.0
+    image: ghcr.io/trueforge-org/stash:0.32.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -62,7 +62,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: stash
-#       POSTGRES_PASSWORD: e7a915a6a3697f2e98f79d905a8d39e5WORD
+#       POSTGRES_PASSWORD: 1669b07f6464de4814aaabfd8faf28fcWORD
 #       POSTGRES_USER: stash
 #       TZ: Etc/UTC
 #     group_add:

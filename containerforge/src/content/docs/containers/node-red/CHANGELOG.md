@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.0.11 • [Train: ]
+
+- fix(deps): update node-red 5.0.10 → 5.0.11 (#6545) • [`3fdaf03`](https://github.com/trueforge-org/truecharts/commit/3fdaf03982446b4a47809ff85a4bd159a504af37) • [@TrueCharts Bot] (2026-12-16)
+
 ## 5.0.10 • [Train: ]
 
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

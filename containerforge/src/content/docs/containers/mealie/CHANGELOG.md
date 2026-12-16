@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.33.0 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update mealie-recipes/mealie v3.32.0 → v3.33.0 (#6280) • [`59cb668`](https://github.com/trueforge-org/truecharts/commit/59cb6681c56f5c563d5722bc913a8118fd499ebc) • [@TrueCharts Bot] (2026-12-12)
 
 ## 3.32.0 • [Train: ]

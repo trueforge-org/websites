@@ -17,9 +17,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.0 • [Train: ]
 
-- fix(deps): update itzg/mc-monitor 1.21.1 → 1.21.2 (#6311) • [`60a131c`](https://github.com/trueforge-org/truecharts/commit/60a131c7bed50123b25835021b56da487e50d48b) • [@TrueCharts Bot] (2026-12-14)
 - fix(deps): update itzg/mc-server-runner 1.18.0 → 1.18.1 (#6051) • [`f892df6`](https://github.com/trueforge-org/truecharts/commit/f892df64870805cf1bb888a3df786cc0d3bf9fe6) • [@TrueCharts Bot] (2026-12-14)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - feat(deps): update itzg/mc-monitor 1.21.1 → 1.22.0 (#6343) • [`1511132`](https://github.com/trueforge-org/truecharts/commit/151113246877d43023a9524806eef924dda7b73d) • [@TrueCharts Bot] (2026-12-14)
 - fix(deps): update itzg/set-property 0.2.0 → 0.2.1 (#6317) • [`4bff94c`](https://github.com/trueforge-org/truecharts/commit/4bff94c7707397e4a903082178b16fcca80d78b2) • [@TrueCharts Bot] (2026-12-14)
+- fix(deps): update itzg/mc-monitor 1.21.1 → 1.21.2 (#6311) • [`60a131c`](https://github.com/trueforge-org/truecharts/commit/60a131c7bed50123b25835021b56da487e50d48b) • [@TrueCharts Bot] (2026-12-14)
 - feat(minecraft-bedrock): add minecraft-bedrock image (#5672) • [`bb2c7ff`](https://github.com/trueforge-org/truecharts/commit/bb2c7ffc191ba53929a598241da61eb048d662da) • [@Kjeld Schouten] (2026-12-08)
