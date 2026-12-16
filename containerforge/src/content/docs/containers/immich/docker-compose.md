@@ -39,7 +39,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/immich:3.4.2
+    image: ghcr.io/trueforge-org/immich:3.4.3
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -65,7 +65,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: immich
-      POSTGRES_PASSWORD: ffcf3d3cf4a76f0a51c5bb4c923d8a37WORD
+      POSTGRES_PASSWORD: ca16473978d6aa256c688cbaf6f4a0cdWORD
       POSTGRES_USER: immich
       TZ: Etc/UTC
     group_add:
@@ -98,7 +98,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 8467183995532093c55f89dee27d1949WORD
+      VALKEY_PASSWORD: d72b82c9d603a7d58c7d2322f0d6a945WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4
