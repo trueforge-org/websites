@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 10.6.0 • [Train: ]
+
+- feat(deps): update yacreader/yacreader 10.5.1 → 10.6.0 (#6521) • [`60b89f9`](https://github.com/trueforge-org/truecharts/commit/60b89f9554dd7775cc6289680f6163d1f1261ba8) • [@TrueCharts Bot] (2026-12-16)
+
 ## 10.5.1 • [Train: ]
 
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

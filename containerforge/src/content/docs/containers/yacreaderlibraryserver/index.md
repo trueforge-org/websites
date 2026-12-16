@@ -2,7 +2,7 @@
 title: yacreaderlibraryserver
 ---
 
-![Version: 10.5.1](https://img.shields.io/badge/Version-10.5.1-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
+![Version: 10.6.0](https://img.shields.io/badge/Version-10.6.0-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **yacreaderlibraryserver**, inclu
 | Field | Value |
 | --- | --- |
 | App | yacreaderlibraryserver |
-| Version | 10.5.1 |
+| Version | 10.6.0 |
 | License | GPL--3.0 |
 
 ## Source
