@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.4.3 • [Train: ]
 
 - fix(deps): update immich-app/immich v3.4.2 → v3.4.3 (#6558) • [`df76964`](https://github.com/trueforge-org/truecharts/commit/df7696482812c2e47bcf0d5841beedeb33fc2259) • [@TrueCharts Bot] (2026-12-16)
+
+## 3.4.2 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)

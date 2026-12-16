@@ -79,8 +79,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: fireflyiii
-      MARIADB_PASSWORD: 41aee35d7e2cad4eb33418ecc288ed03WORD
-      MARIADB_ROOT_PASSWORD: 5b99fb0b38433221f15c8b2a59399081WORD
+      MARIADB_PASSWORD: e6a5822dc693175a99ccc867d0516dccWORD
+      MARIADB_ROOT_PASSWORD: be3a219328a8e36d9d90a381a3f9b5f0WORD
       MARIADB_USER: fireflyiii
       TZ: Etc/UTC
     group_add:
@@ -110,7 +110,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: fireflyiii
-#       POSTGRES_PASSWORD: 012b67f51ac1cd762b309c23a9f4654aWORD
+#       POSTGRES_PASSWORD: f20ca54509f3e312e6e778d6a48810baWORD
 #       POSTGRES_USER: fireflyiii
 #       TZ: Etc/UTC
 #     group_add:
@@ -141,7 +141,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 1bcda927c326d395c739eccef32d7754WORD
+#       VALKEY_PASSWORD: 9edb3c9bc43b44bffef53bb20c409efbWORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

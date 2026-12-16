@@ -13,5 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.16 • [Train: ]
 
+- feat(python-dep): update ghcr.io/trueforge-org/python docker tag (#6009) • [`7aa3bd6`](https://github.com/trueforge-org/truecharts/commit/7aa3bd6bf9ea558f61a91896b3157dbbec99c6bd) • [@TrueCharts Bot] (2026-12-16)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
 - feat(appdaemon): add appdaemon image (#5272) • [`672052a`](https://github.com/trueforge-org/truecharts/commit/672052a61927104fac5b8cf6078bda9373747879) • [@Kjeld Schouten] (2026-12-01)

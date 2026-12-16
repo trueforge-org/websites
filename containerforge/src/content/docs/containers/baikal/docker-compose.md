@@ -61,8 +61,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: baikal
-#       MARIADB_PASSWORD: 52e89bfdae35ac94549ac6041b3fe947WORD
-#       MARIADB_ROOT_PASSWORD: 6a7b0fc66012dca3f2e04fa90f6091e4WORD
+#       MARIADB_PASSWORD: 0fc940b8352cae51b63c6ca28564f22fWORD
+#       MARIADB_ROOT_PASSWORD: cd16738d1be300c0d2a8a1204627215dWORD
 #       MARIADB_USER: baikal
 #       TZ: Etc/UTC
 #     group_add:

@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 8.0.47 • [Train: ]
 
+- BREAKING CHANGE(ubuntu-dep): Update ghcr.io/trueforge-org/ubuntu Docker tag 24.04 → 26.04 (#6262) • [`cf37b0c`](https://github.com/trueforge-org/truecharts/commit/cf37b0ccde0923f62ea672cc442367d4b8989525) • [@TrueCharts Bot] (2026-12-16)
 - feat(mysql-workbench): add mysql-workbench image (#5849) • [`43b7d77`](https://github.com/trueforge-org/truecharts/commit/43b7d779326a407a92bf46beb3be9502473be7ae) • [@Kjeld Schouten] (2026-12-11)

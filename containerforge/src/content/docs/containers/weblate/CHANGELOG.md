@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.2 • [Train: ]
 
+- feat(python-dep): update ghcr.io/trueforge-org/python docker tag (#6009) • [`7aa3bd6`](https://github.com/trueforge-org/truecharts/commit/7aa3bd6bf9ea558f61a91896b3157dbbec99c6bd) • [@TrueCharts Bot] (2026-12-16)
 - fix(deps): update weblate 2026.12 → 2026.12.2 (#6102) • [`2b398c7`](https://github.com/trueforge-org/truecharts/commit/2b398c7aa1939af52201efb49939b2c29f4882f1) • [@TrueCharts Bot] (2026-12-12)

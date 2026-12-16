@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//scrutiny)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 0.11.0 • [Train: ]
+
+- feat(deps): update analogj/scrutiny v0.10.0 → v0.11.0 (#6566) • [`84e1236`](https://github.com/trueforge-org/truecharts/commit/84e1236e450e7065e2831822b4a8a93d73bb3ddf) • [@TrueCharts Bot] (2026-12-16)
