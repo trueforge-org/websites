@@ -35,7 +35,7 @@ services:
     environment:
       DBNAME: data/tasmobackup
       DBTYPE: sqlite
-      8293d66b049e4b0e4e574dcf5ad792e2WORD: ""
+      3e3b00af6a546dd807f97102b27645a9WORD: ""
       MYSQL_SERVER: ""
       MYSQL_USERNAME: ""
       TZ: Etc/UTC
