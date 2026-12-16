@@ -35,16 +35,16 @@ services:
     environment:
       DDNSR53_CREDENTIALS_ACCESSKEYID: ""
       DDNSR53_CREDENTIALS_SECRETACCESSKEY: ""
-      DDNSR53_ROUTE53_HOSTEDZONEID: ""
-      DDNSR53_ROUTE53_RECORDSSET_0_NAME: ""
-      DDNSR53_ROUTE53_RECORDSSET_0_TTL: "300"
-      DDNSR53_ROUTE53_RECORDSSET_0_TYPE: A
+      DDNSR53_HOSTEDZONES_0_ID: ""
+      DDNSR53_HOSTEDZONES_0_RECORDS_0_NAME: ""
+      DDNSR53_HOSTEDZONES_0_RECORDS_0_TTL: "300"
+      DDNSR53_HOSTEDZONES_0_RECORDS_0_TYPE: A
       LOG_LEVEL: info
       SCHEDULE: '*/30 * * * *'
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/ddns-route53:2.16.1
+    image: ghcr.io/trueforge-org/ddns-route53:3.0.0
     restart: unless-stopped
     shm_size: 256M
     volumes:

@@ -37,7 +37,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/glances:4.5.10
+    image: ghcr.io/trueforge-org/glances:5.0.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

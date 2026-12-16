@@ -72,7 +72,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: tandoor-recipes
-#       POSTGRES_PASSWORD: a2a26598560a7d4781b951ac48289280WORD
+#       POSTGRES_PASSWORD: f93591ebe0dfa880a16a46abdcf20e55WORD
 #       POSTGRES_USER: tandoor-recipes
 #       TZ: Etc/UTC
 #     group_add:

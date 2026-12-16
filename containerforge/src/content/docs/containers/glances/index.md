@@ -2,7 +2,7 @@
 title: glances
 ---
 
-![Version: 4.5.10](https://img.shields.io/badge/Version-4.5.10-informational?style=flat-square) ![License: LGPL--3.0--only](https://img.shields.io/badge/License-LGPL--3.0--only-informational?style=flat-square)
+![Version: 5.0.0](https://img.shields.io/badge/Version-5.0.0-informational?style=flat-square) ![License: LGPL--3.0--only](https://img.shields.io/badge/License-LGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **glances**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | glances |
-| Version | 4.5.10 |
+| Version | 5.0.0 |
 | License | LGPL--3.0--only |
 
 ## Source

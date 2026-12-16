@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: snipe-it
-      MARIADB_PASSWORD: 207556716da63bca4e24882d1a0c1814WORD
-      MARIADB_ROOT_PASSWORD: 393ee86c5bcc91f3104628eeac0c80acWORD
+      MARIADB_PASSWORD: 853240dee712a1f5839e2551266d08bcWORD
+      MARIADB_ROOT_PASSWORD: be6ceec3ae8bce8228bb254eba985644WORD
       MARIADB_USER: snipe-it
       TZ: Etc/UTC
     group_add:
@@ -72,7 +72,7 @@ services:
       DB_CONNECTION: mysql
       DB_DATABASE: snipe-it
       DB_HOST: mariadb
-      DB_PASSWORD: 207556716da63bca4e24882d1a0c1814WORD
+      DB_PASSWORD: 853240dee712a1f5839e2551266d08bcWORD
       DB_PORT: "3306"
       DB_USERNAME: snipe-it
       TZ: Etc/UTC

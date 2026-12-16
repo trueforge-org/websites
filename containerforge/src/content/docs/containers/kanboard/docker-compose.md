@@ -61,7 +61,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: kanboard
-#       POSTGRES_PASSWORD: 466e913a25766c6f66cea91e722edd99WORD
+#       POSTGRES_PASSWORD: d643ce920bc997fa0536241f9d58c1deWORD
 #       POSTGRES_USER: kanboard
 #       TZ: Etc/UTC
 #     group_add:

@@ -39,7 +39,7 @@ services:
       RECYCLARR_LOG_LEVEL: ""
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/recyclarr:8.8.1
+    image: ghcr.io/trueforge-org/recyclarr:9.1.0
     restart: unless-stopped
     shm_size: 256M
     volumes:
