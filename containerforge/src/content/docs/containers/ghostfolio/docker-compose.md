@@ -43,7 +43,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/ghostfolio:3.105.0
+    image: ghcr.io/trueforge-org/ghostfolio:3.106.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -69,7 +69,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: ghostfolio
-      POSTGRES_PASSWORD: c923694421d8285a0cbdfb2e3d935932WORD
+      POSTGRES_PASSWORD: bd757bf8aa9db4cf7202df7ac88ac539WORD
       POSTGRES_USER: ghostfolio
       TZ: Etc/UTC
     group_add:
@@ -102,7 +102,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 3fc11e00c89dc89412b36c84a18f6434WORD
+      VALKEY_PASSWORD: 88b52624580f56c27abf9b2e2580f0ceWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

@@ -33,7 +33,7 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      HISHTORY_POSTGRES_DB: postgresql://hishtory-server:eeb6f2c844213846436790f8b43ded7bWORD@postgresql:5432/hishtory-server
+      HISHTORY_POSTGRES_DB: postgresql://hishtory-server:19a7f4d45ecbfef5dd87b2e05e0c6e3cWORD@postgresql:5432/hishtory-server
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -63,7 +63,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: hishtory-server
-      POSTGRES_PASSWORD: eeb6f2c844213846436790f8b43ded7bWORD
+      POSTGRES_PASSWORD: 19a7f4d45ecbfef5dd87b2e05e0c6e3cWORD
       POSTGRES_USER: hishtory-server
       TZ: Etc/UTC
     group_add:
