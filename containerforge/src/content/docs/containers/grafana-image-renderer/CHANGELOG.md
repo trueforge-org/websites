@@ -17,9 +17,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.12.14 • [Train: ]
 
-- feat(deps): update playwright 1.65.2 → 1.66.0 (#6215) • [`8c24680`](https://github.com/trueforge-org/truecharts/commit/8c246805b9e96a80ceca1e826796490beb41c150) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update playwright 1.65.1 → 1.65.2 (#6075) • [`ba99f5d`](https://github.com/trueforge-org/truecharts/commit/ba99f5da975e3039da1f02111b04467722f4c490) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update grafana/grafana-image-renderer v5.12.12 → v5.12.14 (#6040) • [`bc3b964`](https://github.com/trueforge-org/truecharts/commit/bc3b964c12216ad21783dfcea137fc0d9e357a54) • [@TrueCharts Bot] (2026-12-12)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- feat(deps): update playwright 1.65.2 → 1.66.0 (#6215) • [`8c24680`](https://github.com/trueforge-org/truecharts/commit/8c246805b9e96a80ceca1e826796490beb41c150) • [@TrueCharts Bot] (2026-12-12)
 
 ## 5.12.12 • [Train: ]
 

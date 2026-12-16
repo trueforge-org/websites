@@ -35,7 +35,7 @@ services:
     environment:
       CLICKHOUSE_DB: MYCLICKHOUSEDB
       CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "0"
-      CLICKHOUSE_PASSWORD: 187e57d61508b0f1e1e16b9854f9d6e8WORD
+      CLICKHOUSE_PASSWORD: 76c96420d8b97ec0d8f3dafd63ccbc43WORD
       CLICKHOUSE_USER: MYCLICKHOUSEUSER
       TZ: Etc/UTC
     group_add:
@@ -105,7 +105,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: plausible
-      POSTGRES_PASSWORD: e19c08d9dfe02300be43074f1ce0b418WORD
+      POSTGRES_PASSWORD: 12333aa3e5973b329030719c1ccd15ebWORD
       POSTGRES_USER: plausible
       TZ: Etc/UTC
     group_add:
