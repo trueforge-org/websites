@@ -62,7 +62,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: peppermint
-      POSTGRES_PASSWORD: d53b8b4486e4dc80ceaa646139ea76f4WORD
+      POSTGRES_PASSWORD: 46dece2546941251ac2b310bf707a3fcWORD
       POSTGRES_USER: peppermint
       TZ: Etc/UTC
     group_add:
