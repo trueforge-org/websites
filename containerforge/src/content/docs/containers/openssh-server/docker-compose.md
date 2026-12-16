@@ -38,7 +38,7 @@ services:
       SUDO_ACCESS: "false"
       TZ: Etc/UTC
       USER_NAME: apps
-      USER_PASSWORD: 18f31560a78c54c8e238c181dd6a6fb8WORD
+      USER_PASSWORD: 7f3dcdeace16472b544b1441704e5e8cWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/openssh-server:10.2_p1-r0-ls217

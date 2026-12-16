@@ -43,7 +43,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/chromium:156.0.8078.114
+    image: ghcr.io/trueforge-org/chromium:156.0.8078.149
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

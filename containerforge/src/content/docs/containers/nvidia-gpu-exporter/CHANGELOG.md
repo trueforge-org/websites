@@ -14,7 +14,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.2.0 • [Train: ]
 
 - BREAKING CHANGE(deps): Update utkuozdemir/nvidia_gpu_exporter v1.19.0 → v2.2.0 (#6140) • [`57ad4b6`](https://github.com/trueforge-org/truecharts/commit/57ad4b6f0ec7385dca1666e5bcbe54fb9d0bb44a) • [@TrueCharts Bot] (2026-12-14)
-
-## 1.19.0 • [Train: ]
-
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)

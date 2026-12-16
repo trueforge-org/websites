@@ -70,7 +70,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: mealie
-#       POSTGRES_PASSWORD: 127740c2993da0d09f74b68a5c2437ccWORD
+#       POSTGRES_PASSWORD: d67c2fb8e6e0172a9a5ce3aaff33ef23WORD
 #       POSTGRES_USER: mealie
 #       TZ: Etc/UTC
 #     group_add:

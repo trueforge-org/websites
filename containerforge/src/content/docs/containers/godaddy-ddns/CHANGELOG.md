@@ -11,12 +11,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
-## 2026.12.15 • [Train: ]
-
-- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
-- feat(godaddy-ddns): add godaddy-ddns image (#5319) • [`5c5c9e6`](https://github.com/trueforge-org/truecharts/commit/5c5c9e62a1363378039947e4b6d972afa586f338) • [@Kjeld Schouten] (2026-12-08)
-
-## 2026.12.14 • [Train: ]
+## 2026.12.16 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - feat(godaddy-ddns): add godaddy-ddns image (#5319) • [`5c5c9e6`](https://github.com/trueforge-org/truecharts/commit/5c5c9e62a1363378039947e4b6d972afa586f338) • [@Kjeld Schouten] (2026-12-08)

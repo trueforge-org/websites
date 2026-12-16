@@ -17,5 +17,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.8.22 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(homebridge): add homebridge image (#5878) • [`ae19533`](https://github.com/trueforge-org/truecharts/commit/ae195330d8634130f59592fe1d3f2f2b59b6e428) • [@Kjeld Schouten] (2026-12-11)

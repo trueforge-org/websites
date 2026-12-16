@@ -41,7 +41,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/whisper-asr-webservice:1.11.0
+    image: ghcr.io/trueforge-org/whisper-asr-webservice:2.0.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

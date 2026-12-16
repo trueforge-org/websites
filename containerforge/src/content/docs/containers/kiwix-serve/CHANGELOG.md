@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.7.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(kiwix-serve): add kiwix-serve image (#5438) • [`68ff2c3`](https://github.com/trueforge-org/truecharts/commit/68ff2c36f83c11e250624e0c06ee6ad12c8d43e6) • [@Kjeld Schouten] (2026-12-08)
