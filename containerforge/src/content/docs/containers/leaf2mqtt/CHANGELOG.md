@@ -14,5 +14,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.6.0 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(leaf2mqtt): add leaf2mqtt image (#5663) • [`67df470`](https://github.com/trueforge-org/truecharts/commit/67df470c7cd68eca3f620d8ef37d13b7a9564c6f) • [@Kjeld Schouten] (2026-12-08)

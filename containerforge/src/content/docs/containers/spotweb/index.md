@@ -2,7 +2,7 @@
 title: spotweb
 ---
 
-![Version: 1.6.0](https://img.shields.io/badge/Version-1.6.0-informational?style=flat-square) ![License: BSD--3--Clause](https://img.shields.io/badge/License-BSD--3--Clause-informational?style=flat-square)
+![Version: 1.6.1](https://img.shields.io/badge/Version-1.6.1-informational?style=flat-square) ![License: BSD--3--Clause](https://img.shields.io/badge/License-BSD--3--Clause-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **spotweb**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | spotweb |
-| Version | 1.6.0 |
+| Version | 1.6.1 |
 | License | BSD--3--Clause |
 
 ## Source

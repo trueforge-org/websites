@@ -37,7 +37,7 @@ services:
       DB_DATABASE: readarr
       DB_HOST: postgresql
       DB_LOGSDB: readarr-log
-      DB_PASSWORD: 21021955329f62531ea62570c41e38f5WORD
+      DB_PASSWORD: a898fafd8347960bf5a1ebc8d25ab7d9WORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: readarr
@@ -70,7 +70,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: readarr
-#       POSTGRES_PASSWORD: 21021955329f62531ea62570c41e38f5WORD
+#       POSTGRES_PASSWORD: a898fafd8347960bf5a1ebc8d25ab7d9WORD
 #       POSTGRES_USER: readarr
 #       TZ: Etc/UTC
 #     group_add:

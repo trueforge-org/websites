@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: spotweb
-      POSTGRES_PASSWORD: c15d2dfc51f93963bf00739ba5cd027fWORD
+      POSTGRES_PASSWORD: 0c685ed45207f265dab09445ba5599a3WORD
       POSTGRES_USER: spotweb
       TZ: Etc/UTC
     group_add:
@@ -74,7 +74,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/spotweb:1.6.0
+    image: ghcr.io/trueforge-org/spotweb:1.6.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
