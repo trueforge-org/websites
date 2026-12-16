@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MONGODB_DATABASE: MYMONGODBDB
-      MONGODB_PASSWORD: 816525ceb4bac1df8e56678ecdb7b282WORD
-      MONGODB_ROOT_PASSWORD: 25843efd018e8ef4b520bf93ad148fa6WORD
+      MONGODB_PASSWORD: 22055a52c8ffa5acd6d5d546d320c5baWORD
+      MONGODB_ROOT_PASSWORD: cc1aecedffae15ad47ff668bcd7fc47bWORD
       MONGODB_USERNAME: MYMONGODBUSER
       TZ: Etc/UTC
     group_add:

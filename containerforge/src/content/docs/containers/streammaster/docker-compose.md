@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: streammaster
-      POSTGRES_PASSWORD: 7dc271d404ae5434aad4d3120a08bd65WORD
+      POSTGRES_PASSWORD: c77247b5ec25241928df6359f110f805WORD
       POSTGRES_USER: streammaster
       TZ: Etc/UTC
     group_add:
@@ -66,7 +66,7 @@ services:
     environment:
       POSTGRES_DB: streammaster
       POSTGRES_HOST: postgresql
-      POSTGRES_PASSWORD: 7dc271d404ae5434aad4d3120a08bd65WORD
+      POSTGRES_PASSWORD: c77247b5ec25241928df6359f110f805WORD
       POSTGRES_USER: streammaster
     group_add:
       - "568"

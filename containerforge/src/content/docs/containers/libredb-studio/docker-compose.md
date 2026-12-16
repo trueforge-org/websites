@@ -42,7 +42,7 @@ services:
       WORKFLOW_LOCAL_DATA_DIR: /config/workflow
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/libredb-studio:2.2.0
+    image: ghcr.io/trueforge-org/libredb-studio:2.3.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

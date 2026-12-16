@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: monica
-      MARIADB_PASSWORD: 2aa7cef239d0313eef1fd156064f2f0eWORD
-      MARIADB_ROOT_PASSWORD: 029b4e01be5dfcc00bc8388636b0aa19WORD
+      MARIADB_PASSWORD: 8cd7a47a7dc577b6c627be87553ecdb7WORD
+      MARIADB_ROOT_PASSWORD: 9ef206a94cdfaeb55e52f772bb60f749WORD
       MARIADB_USER: monica
       TZ: Etc/UTC
     group_add:
@@ -71,7 +71,7 @@ services:
       DB_CONNECTION: mysql
       DB_DATABASE: monica
       DB_HOST: mariadb
-      DB_PASSWORD: 2aa7cef239d0313eef1fd156064f2f0eWORD
+      DB_PASSWORD: 8cd7a47a7dc577b6c627be87553ecdb7WORD
       DB_PORT: "3306"
       DB_USERNAME: monica
       TZ: Etc/UTC

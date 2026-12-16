@@ -72,7 +72,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: etherpad
-#       POSTGRES_PASSWORD: a5127c7c6e8ab75dcfc712243ef54fdcWORD
+#       POSTGRES_PASSWORD: 66808f3710e3107f450212d467ad3f6aWORD
 #       POSTGRES_USER: etherpad
 #       TZ: Etc/UTC
 #     group_add:
