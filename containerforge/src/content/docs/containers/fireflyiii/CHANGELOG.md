@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.7.20 • [Train: ]
+
+- fix(deps): update firefly-iii/firefly-iii v6.7.19 → v6.7.20 (#6514) • [`7ac9d32`](https://github.com/trueforge-org/truecharts/commit/7ac9d32be5da1e07f3ecb177c2c6e6d9fe6c38a4) • [@TrueCharts Bot] (2026-12-16)
+
 ## 6.7.19 • [Train: ]
 
 - fix(deps): update firefly-iii/firefly-iii v6.7.18 → v6.7.19 (#6453) • [`69e360d`](https://github.com/trueforge-org/truecharts/commit/69e360d5d58a49abfcd30daa8b8fe6a14ca6e911) • [@TrueCharts Bot] (2026-12-15)

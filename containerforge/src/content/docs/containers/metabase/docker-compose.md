@@ -47,7 +47,7 @@ services:
       MB_JETTY_PORT: "3000"
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/metabase:0.65.10
+    image: ghcr.io/trueforge-org/metabase:0.66.1
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -72,7 +72,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: metabase
-#       POSTGRES_PASSWORD: 65ff38c6235f531bd4483e4bdacbd47eWORD
+#       POSTGRES_PASSWORD: 8df7c285c53ef117612642d15f593fdcWORD
 #       POSTGRES_USER: metabase
 #       TZ: Etc/UTC
 #     group_add:
