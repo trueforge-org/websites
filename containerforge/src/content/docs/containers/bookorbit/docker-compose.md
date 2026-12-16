@@ -46,7 +46,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/bookorbit:v3.12.0
+    image: ghcr.io/trueforge-org/bookorbit:v3.13.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -72,7 +72,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: bookorbit
-      POSTGRES_PASSWORD: 5ae65e90e873140b5b50a75b1ddb6150WORD
+      POSTGRES_PASSWORD: abf472028b79d28d2f880acefac1c387WORD
       POSTGRES_USER: bookorbit
       TZ: Etc/UTC
     group_add:

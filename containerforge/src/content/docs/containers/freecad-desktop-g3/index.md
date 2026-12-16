@@ -2,7 +2,7 @@
 title: freecad-desktop-g3
 ---
 
-![Version: 1.1.4](https://img.shields.io/badge/Version-1.1.4-informational?style=flat-square) ![License: LGPL--2.1--or--later](https://img.shields.io/badge/License-LGPL--2.1--or--later-informational?style=flat-square)
+![Version: 26.3](https://img.shields.io/badge/Version-26.3-informational?style=flat-square) ![License: LGPL--2.1--or--later](https://img.shields.io/badge/License-LGPL--2.1--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **freecad-desktop-g3**, including
 | Field | Value |
 | --- | --- |
 | App | freecad-desktop-g3 |
-| Version | 1.1.4 |
+| Version | 26.3 |
 | License | LGPL--2.1--or--later |
 
 ## Source

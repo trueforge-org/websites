@@ -63,8 +63,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: gaseous-server
-      MARIADB_PASSWORD: 522ad57172d93f9a9482e5bdd75cc4b3WORD
-      MARIADB_ROOT_PASSWORD: 0441778d92842fde411b20904ed0c0fdWORD
+      MARIADB_PASSWORD: 6bd9f38c59d92d363fc0cdb9ab3159b9WORD
+      MARIADB_ROOT_PASSWORD: af74c1910328efeea0640bc09fa5c668WORD
       MARIADB_USER: gaseous-server
       TZ: Etc/UTC
     group_add:

@@ -68,7 +68,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: nocodb
-#       POSTGRES_PASSWORD: b20a998fc0f0ac42eb4c26882741977cWORD
+#       POSTGRES_PASSWORD: 2029268ed5e541d33d3f7810e556b406WORD
 #       POSTGRES_USER: nocodb
 #       TZ: Etc/UTC
 #     group_add:
@@ -99,7 +99,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 12a919fd58b6f39e09bf400b1791d92dWORD
+#       VALKEY_PASSWORD: 32d4653bdb5735aa3475d44b9de02df4WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

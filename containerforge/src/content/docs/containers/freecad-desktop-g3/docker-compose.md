@@ -41,7 +41,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/freecad-desktop-g3:1.1.4
+    image: ghcr.io/trueforge-org/freecad-desktop-g3:26.3
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

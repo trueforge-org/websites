@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.1 • [Train: ]
+
+- fix(deps): update cloudflare/cloudflared 2026.12.0 → 2026.12.1 (#6571) • [`341f55a`](https://github.com/trueforge-org/truecharts/commit/341f55acc22a0637c08b3c098791507fb4b2ba92) • [@TrueCharts Bot] (2026-12-16)
+
 ## 2026.12.0 • [Train: ]
 
 - feat(deps): update cloudflare/cloudflared to v2026.12.0 (#6168) • [`9d265dd`](https://github.com/trueforge-org/truecharts/commit/9d265ddf2a4ac9c727104950b77f82b8d7e7c2ae) • [@TrueCharts Bot] (2026-12-16)
