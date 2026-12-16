@@ -2,7 +2,7 @@
 title: cannery
 ---
 
-![Version: 1.5.15](https://img.shields.io/badge/Version-1.5.15-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 1.5.16](https://img.shields.io/badge/Version-1.5.16-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **cannery**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | cannery |
-| Version | 1.5.15 |
+| Version | 1.5.16 |
 | License | AGPL--3.0--or--later |
 
 ## Source

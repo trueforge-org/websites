@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       CLOAK_KEY: ""
-      DATABASE_URL: ecto://cannery:5696df11389fdb1c001d3d3063d2fbdcWORD@postgresql/cannery
+      DATABASE_URL: ecto://cannery:6115c27f9bbe52f37be44ad96a935e62WORD@postgresql/cannery
       DISABLE_EMAIL: ""
       ECTO_IPV6: "false"
       EMAIL_FROM: ""
@@ -54,7 +54,7 @@ services:
       UPLOADS_PATH: /config/uploads
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/cannery:1.5.15
+    image: ghcr.io/trueforge-org/cannery:1.5.16
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -80,7 +80,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: cannery
-      POSTGRES_PASSWORD: 5696df11389fdb1c001d3d3063d2fbdcWORD
+      POSTGRES_PASSWORD: 6115c27f9bbe52f37be44ad96a935e62WORD
       POSTGRES_USER: cannery
       TZ: Etc/UTC
     group_add:

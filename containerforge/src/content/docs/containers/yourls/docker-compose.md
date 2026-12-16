@@ -34,8 +34,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: yourls
-      MARIADB_PASSWORD: 88e438a0c3e0c2355cfcda3eb7593f6dWORD
-      MARIADB_ROOT_PASSWORD: 18da66d76a7b5925912adde7450863b1WORD
+      MARIADB_PASSWORD: 9acb88d34f454fbd61a0aa088ec2f3d4WORD
+      MARIADB_ROOT_PASSWORD: 512e818071a8b0559878683bc9c33f5dWORD
       MARIADB_USER: yourls
       TZ: Etc/UTC
     group_add:
@@ -69,7 +69,7 @@ services:
       YOURLS_COOKIEKEY: ""
       YOURLS_DB_HOST: mariadb
       YOURLS_DB_NAME: yourls
-      YOURLS_DB_PASS: 88e438a0c3e0c2355cfcda3eb7593f6dWORD
+      YOURLS_DB_PASS: 9acb88d34f454fbd61a0aa088ec2f3d4WORD
       YOURLS_DB_PREFIX: yourls_
       YOURLS_DB_USER: yourls
       YOURLS_PRIVATE: "true"
