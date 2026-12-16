@@ -2,7 +2,7 @@
 title: avm-exporter
 ---
 
-![Version: 4.0.3](https://img.shields.io/badge/Version-4.0.3-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 4.1.0](https://img.shields.io/badge/Version-4.1.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **avm-exporter**, including upstr
 | Field | Value |
 | --- | --- |
 | App | avm-exporter |
-| Version | 4.0.3 |
+| Version | 4.1.0 |
 | License | Apache--2.0 |
 
 ## Source

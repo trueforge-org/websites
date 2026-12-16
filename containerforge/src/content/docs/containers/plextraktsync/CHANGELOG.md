@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.36.0 • [Train: ]
+
+- feat(deps): update plextraktsync 0.35.23 → 0.36.0 (#6217) • [`f650af4`](https://github.com/trueforge-org/truecharts/commit/f650af4571f5a633c8d4f23439784e5ce499032a) • [@TrueCharts Bot] (2026-12-16)
+
 ## 0.35.23 • [Train: ]
 
 - feat(plextraktsync): add plextraktsync image (#5462) • [`b0d3b5e`](https://github.com/trueforge-org/truecharts/commit/b0d3b5eae3e9f8677294dac36fc2c5670198771d) • [@Kjeld Schouten] (2026-12-08)

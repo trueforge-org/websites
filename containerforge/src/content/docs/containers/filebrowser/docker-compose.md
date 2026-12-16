@@ -33,12 +33,10 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      FB_ADDRESS: 0.0.0.0
-      FB_PORT: "8080"
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/filebrowser:2.63.23
+    image: ghcr.io/trueforge-org/filebrowser:2.1.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

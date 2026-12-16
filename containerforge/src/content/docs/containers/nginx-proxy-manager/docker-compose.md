@@ -35,7 +35,7 @@ services:
     environment:
       DB_MYSQL_HOST: ""
       DB_MYSQL_NAME: ""
-      DB_079d839715065cfd15f161e5e88dc715WORD: ""
+      DB_9a8999c862a5c8ba3549ba5427ca3dd8WORD: ""
       DB_MYSQL_PORT: "3306"
       DB_MYSQL_USER: ""
       DB_SQLITE_FILE: /data/database.sqlite
@@ -78,8 +78,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: nginx-proxy-manager
-#       MARIADB_PASSWORD: 89410df8f5d2c7a45a3c7d2965da02bdWORD
-#       MARIADB_ROOT_PASSWORD: e3ab66db2b2d9a85b2cef929fb3fbf6aWORD
+#       MARIADB_PASSWORD: 2bd4bf9cbc7dc78a08882ed085495cf7WORD
+#       MARIADB_ROOT_PASSWORD: 7163e16836bf19997e2e0992bce46486WORD
 #       MARIADB_USER: nginx-proxy-manager
 #       TZ: Etc/UTC
 #     group_add:

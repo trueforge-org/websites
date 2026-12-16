@@ -36,7 +36,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/portainer:2.45.4
+    image: ghcr.io/trueforge-org/portainer:2.45.5
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

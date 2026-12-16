@@ -36,7 +36,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/plextraktsync:0.35.23
+    image: ghcr.io/trueforge-org/plextraktsync:0.36.0
     restart: unless-stopped
     shm_size: 256M
     volumes:

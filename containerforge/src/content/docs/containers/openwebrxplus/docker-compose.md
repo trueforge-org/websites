@@ -38,7 +38,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/openwebrxplus:1.2.132
+    image: ghcr.io/trueforge-org/openwebrxplus:1.2.133
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1

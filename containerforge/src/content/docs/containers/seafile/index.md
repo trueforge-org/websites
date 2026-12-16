@@ -2,7 +2,7 @@
 title: seafile
 ---
 
-![Version: 14.0.11](https://img.shields.io/badge/Version-14.0.11-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 14.0.12](https://img.shields.io/badge/Version-14.0.12-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **seafile**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | seafile |
-| Version | 14.0.11 |
+| Version | 14.0.12 |
 | License | AGPL--3.0--only |
 
 ## Source

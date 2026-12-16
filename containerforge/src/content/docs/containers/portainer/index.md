@@ -2,7 +2,7 @@
 title: portainer
 ---
 
-![Version: 2.45.4](https://img.shields.io/badge/Version-2.45.4-informational?style=flat-square) ![License: Zlib](https://img.shields.io/badge/License-Zlib-informational?style=flat-square)
+![Version: 2.45.5](https://img.shields.io/badge/Version-2.45.5-informational?style=flat-square) ![License: Zlib](https://img.shields.io/badge/License-Zlib-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **portainer**, including upstream
 | Field | Value |
 | --- | --- |
 | App | portainer |
-| Version | 2.45.4 |
+| Version | 2.45.5 |
 | License | Zlib |
 
 ## Source

@@ -66,7 +66,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: planka
-#       POSTGRES_PASSWORD: 4617c7ffd5805eb6465b5c83b364e2dcWORD
+#       POSTGRES_PASSWORD: 11d545dc589d650e4719ca6b3666f0a4WORD
 #       POSTGRES_USER: planka
 #       TZ: Etc/UTC
 #     group_add:

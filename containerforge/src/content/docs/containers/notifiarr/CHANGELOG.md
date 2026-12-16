@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.10.1 • [Train: ]
+
+- fix(deps): update notifiarr/notifiarr v0.10.0 → v0.10.1 (#6319) • [`def84ff`](https://github.com/trueforge-org/truecharts/commit/def84ff1add6f84d2c88c604bcff9e0d6f9c5e84) • [@TrueCharts Bot] (2026-12-16)
+
 ## 0.10.0 • [Train: ]
 
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

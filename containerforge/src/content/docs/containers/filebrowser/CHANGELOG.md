@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.63.23 • [Train: ]
 
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
+
+## 2.1.0 • [Train: ]
+
+- feat(filebrowser): switch to filebrowser quantum (#6312) • [`22f50a1`](https://github.com/trueforge-org/truecharts/commit/22f50a1abaf24362eb67dc59addc84eb77cf82d2) • [@Anes Belfodil] (2026-12-16)
