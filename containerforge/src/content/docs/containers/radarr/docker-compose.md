@@ -36,7 +36,7 @@ services:
       DB_DATABASE: radarr
       DB_HOST: postgresql
       DB_LOGSDB: radarr-log
-      DB_PASSWORD: 08ec588f448c5c79797d6d6bc6b17d3dWORD
+      DB_PASSWORD: 20e85e03a482de9feb3f194ee6719c3cWORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: radarr
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: radarr
-#       POSTGRES_PASSWORD: 08ec588f448c5c79797d6d6bc6b17d3dWORD
+#       POSTGRES_PASSWORD: 20e85e03a482de9feb3f194ee6719c3cWORD
 #       POSTGRES_USER: radarr
 #       TZ: Etc/UTC
 #     group_add:

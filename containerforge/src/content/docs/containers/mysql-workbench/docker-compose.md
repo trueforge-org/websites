@@ -56,8 +56,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: mysql-workbench
-#       MARIADB_PASSWORD: c298b7ffd92dd080cb1927d43dc380d7WORD
-#       MARIADB_ROOT_PASSWORD: b6ca08b27df8f7b64e78450b7ee0cd27WORD
+#       MARIADB_PASSWORD: 5d57b14404b41ecff388385c2f6306a5WORD
+#       MARIADB_ROOT_PASSWORD: e6240806711be9acbb70ee09437e0557WORD
 #       MARIADB_USER: mysql-workbench
 #       TZ: Etc/UTC
 #     group_add:

@@ -75,7 +75,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: vikunja
-#       POSTGRES_PASSWORD: 22920a0dbb0144853d428880b7b71b44WORD
+#       POSTGRES_PASSWORD: 9f67637f1a82c19bf6802fe60d77a8aeWORD
 #       POSTGRES_USER: vikunja
 #       TZ: Etc/UTC
 #     group_add:
@@ -106,7 +106,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 37e18b367b63130462961b1df4f397e8WORD
+#       VALKEY_PASSWORD: 8b1bb2d162e6a2cdd27c03f75d2cf0b7WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4
