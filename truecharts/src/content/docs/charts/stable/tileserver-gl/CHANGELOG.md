@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.3.0 • [Train: stable]
+
+- feat(tileserver-gl): update image maptiler/tileserver-gl v5.7.0 → v5.8.0 (#56894) • [`6de74a9`](https://github.com/trueforge-org/truecharts/commit/6de74a9436dca048ed8a44966b16ad060212f568) • [@TrueCharts Bot] (2026-12-17)
+
 ## 3.2.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.12.1 → 32.15.0 (#56663) • [`b7d5197`](https://github.com/trueforge-org/truecharts/commit/b7d519794b9646cbdc8507a3562d2faf8e00092b) • [@TrueCharts Bot] (2026-12-13)

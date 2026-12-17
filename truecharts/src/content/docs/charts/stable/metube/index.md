@@ -2,7 +2,7 @@
 title: metube
 ---
 
-![Version: 20.3.1](https://img.shields.io/badge/Version-20.3.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.14](https://img.shields.io/badge/AppVersion-2026.12.14-informational?style=flat-square)
+![Version: 20.3.2](https://img.shields.io/badge/Version-20.3.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.17](https://img.shields.io/badge/AppVersion-2026.12.17-informational?style=flat-square)
 
 Web GUI for youtube-dl.
 
