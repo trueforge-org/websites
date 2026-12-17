@@ -62,7 +62,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: grafana
-#       POSTGRES_PASSWORD: 99773205b008f3bc8b2fee375ac284e1WORD
+#       POSTGRES_PASSWORD: acc1ddd28ff07d1bf71620b69e35d5efWORD
 #       POSTGRES_USER: grafana
 #       TZ: Etc/UTC
 #     group_add:
