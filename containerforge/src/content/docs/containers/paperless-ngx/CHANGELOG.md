@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.6.2 • [Train: ]
+
+- fix(deps): update paperless-ngx/paperless-ngx v3.6.1 → v3.6.2 (#6596) • [`9b87549`](https://github.com/trueforge-org/truecharts/commit/9b875499f129e367c99b09f2e40b5bb6535d11fa) • [@TrueCharts Bot] (2026-12-17)
+
 ## 3.6.1 • [Train: ]
 
 - feat(python-dep): update ghcr.io/trueforge-org/python docker tag (#6009) • [`7aa3bd6`](https://github.com/trueforge-org/truecharts/commit/7aa3bd6bf9ea558f61a91896b3157dbbec99c6bd) • [@TrueCharts Bot] (2026-12-16)

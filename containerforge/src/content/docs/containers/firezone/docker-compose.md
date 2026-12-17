@@ -86,7 +86,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: firezone
-      POSTGRES_PASSWORD: 8f4b76affb529bc40c95a6b0944d5f11WORD
+      POSTGRES_PASSWORD: 7540f0592274bdf42d96a948000e4893WORD
       POSTGRES_USER: firezone
       TZ: Etc/UTC
     group_add:

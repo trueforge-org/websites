@@ -63,7 +63,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: farmos
-      POSTGRES_PASSWORD: 73f4c7ede63fdc0753cd1107f65e295fWORD
+      POSTGRES_PASSWORD: 7b06c3265bd5eb1b4e9f3abd8211b491WORD
       POSTGRES_USER: farmos
       TZ: Etc/UTC
     group_add:
@@ -93,8 +93,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: farmos
-#       MARIADB_PASSWORD: 713fe5ac62269803c17b352fc53a7be5WORD
-#       MARIADB_ROOT_PASSWORD: 9b51580cc348a1e976cd0ac9c5244453WORD
+#       MARIADB_PASSWORD: 9e46db42eeeb702c2f75aac58f76d976WORD
+#       MARIADB_ROOT_PASSWORD: 5d6e4229da4174833c734cf50311913aWORD
 #       MARIADB_USER: farmos
 #       TZ: Etc/UTC
 #     group_add:
