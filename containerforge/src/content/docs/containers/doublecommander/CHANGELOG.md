@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.12 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update doublecmd/doublecmd v1.2.11 → v1.2.12 (#6263) • [`c22fe06`](https://github.com/trueforge-org/truecharts/commit/c22fe0648d16caa8a901e9bec7b7ec57c407a4b5) • [@TrueCharts Bot] (2026-12-12)
 
 ## 1.2.11 • [Train: ]

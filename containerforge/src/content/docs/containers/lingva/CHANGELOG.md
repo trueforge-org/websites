@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 190.0.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(lingva): add lingva image (#5539) • [`1fac548`](https://github.com/trueforge-org/truecharts/commit/1fac548352500ec9bddc82bc6496caeb60882004) • [@Kjeld Schouten] (2026-12-08)

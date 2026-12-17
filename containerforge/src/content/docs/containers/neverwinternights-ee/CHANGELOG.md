@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.17 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(neverwinternights-ee): add neverwinternights-ee image (#5893) • [`b0ccc3d`](https://github.com/trueforge-org/truecharts/commit/b0ccc3dfdca061b528b06aa9dfb9dd2b685b32c2) • [@Kjeld Schouten] (2026-12-11)

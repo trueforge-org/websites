@@ -13,6 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.1.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - feat(sinusbot): add sinusbot image (#5916) • [`95295f1`](https://github.com/trueforge-org/truecharts/commit/95295f13422e6227b82fa6175cc316b40534eb80) • [@Kjeld Schouten] (2026-12-11)

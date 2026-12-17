@@ -17,4 +17,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.1.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(filebrowser): switch to filebrowser quantum (#6312) • [`22f50a1`](https://github.com/trueforge-org/truecharts/commit/22f50a1abaf24362eb67dc59addc84eb77cf82d2) • [@Anes Belfodil] (2026-12-16)

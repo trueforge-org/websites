@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.26.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(fossil): add fossil image (#5427) • [`af01020`](https://github.com/trueforge-org/truecharts/commit/af010202b684e88d79ce72addb7cbc552c09c8ac) • [@Kjeld Schouten] (2026-12-11)

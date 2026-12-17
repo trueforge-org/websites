@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.6.1 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update spotweb/spotweb 1.6.0 → 1.6.1 (#6520) • [`7ca7bee`](https://github.com/trueforge-org/truecharts/commit/7ca7bee36c85ad24843e5c5d41164884465a9adc) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.6.0 • [Train: ]
