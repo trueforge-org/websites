@@ -14,3 +14,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 1.30.3 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(java21-dep): update ghcr.io/trueforge-org/java21:21.0.8 docker digest digest to 74ff0a3 (#6648) • [`c812c37`](https://github.com/trueforge-org/truecharts/commit/c812c37a56c3cd57510d780a24646da3a385f459) • [@TrueCharts Bot] (2026-12-17)
