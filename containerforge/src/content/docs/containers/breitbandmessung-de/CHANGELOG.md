@@ -14,5 +14,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 4.0.0 • [Train: ]
 
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update playwright 1.65.2 → 1.66.0 (#6215) • [`8c24680`](https://github.com/trueforge-org/truecharts/commit/8c246805b9e96a80ceca1e826796490beb41c150) • [@TrueCharts Bot] (2026-12-12)
