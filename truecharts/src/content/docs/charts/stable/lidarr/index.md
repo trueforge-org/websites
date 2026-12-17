@@ -2,7 +2,7 @@
 title: lidarr
 ---
 
-![Version: 31.2.0](https://img.shields.io/badge/Version-31.2.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.2.1.5196](https://img.shields.io/badge/AppVersion-3.2.1.5196-informational?style=flat-square)
+![Version: 32.0.0](https://img.shields.io/badge/Version-32.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.0.0.5292](https://img.shields.io/badge/AppVersion-4.0.0.5292-informational?style=flat-square)
 
 Looks and smells like Sonarr but made for music
 
