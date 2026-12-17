@@ -11,14 +11,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
-## 2026.12.16 • [Train: ]
-
-- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
-
-## 2026.12.15 • [Train: ]
-
-- more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
-
-## 2026.12.14 • [Train: ]
+## 2026.12.17 • [Train: ]
 
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.3.27 • [Train: ]
 
 - fix(deps): update ether/etherpad v3.3.22 → v3.3.26 (#6152) • [`0a72f52`](https://github.com/trueforge-org/truecharts/commit/0a72f52211471d8b1a32c790136e0742cc8d235e) • [@TrueCharts Bot] (2026-12-15)
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 
 ## 3.3.22 • [Train: ]
 

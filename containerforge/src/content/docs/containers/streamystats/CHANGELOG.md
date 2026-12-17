@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.23.0 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update fredrikburmester/streamystats v2.22.3 → v2.23.0 (#6331) • [`cee51f4`](https://github.com/trueforge-org/truecharts/commit/cee51f466eb79f524aac73668023f671efa0d10b) • [@TrueCharts Bot] (2026-12-14)
 
 ## 2.22.3 • [Train: ]
