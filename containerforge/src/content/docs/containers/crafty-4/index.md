@@ -2,7 +2,7 @@
 title: crafty-4
 ---
 
-![Version: 4.11.2](https://img.shields.io/badge/Version-4.11.2-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: 4.11.1](https://img.shields.io/badge/Version-4.11.1-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **crafty-4**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | crafty-4 |
-| Version | 4.11.2 |
+| Version | 4.11.1 |
 | License | GPL--3.0--only |
 
 ## Source
