@@ -36,7 +36,7 @@ services:
       DB_DATABASE: lidarr
       DB_HOST: postgresql
       DB_LOGSDB: lidarr-log
-      DB_PASSWORD: 8462089634a135026a4a2528fb96ce0cWORD
+      DB_PASSWORD: 9aa78b8043ef1430f14f0fb20a2a872bWORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: lidarr
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: lidarr
-#       POSTGRES_PASSWORD: 8462089634a135026a4a2528fb96ce0cWORD
+#       POSTGRES_PASSWORD: 9aa78b8043ef1430f14f0fb20a2a872bWORD
 #       POSTGRES_USER: lidarr
 #       TZ: Etc/UTC
 #     group_add:

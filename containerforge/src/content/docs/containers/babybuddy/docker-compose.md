@@ -33,7 +33,7 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      DATABASE_URL: postgres://babybuddy:7cdd2b414886359a952cd1ec57d08166WORD@postgresql:5432/babybuddy
+      DATABASE_URL: postgres://babybuddy:825dffc7ffdeb4615a014c702e045afdWORD@postgresql:5432/babybuddy
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -62,7 +62,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: babybuddy
-#       POSTGRES_PASSWORD: 7cdd2b414886359a952cd1ec57d08166WORD
+#       POSTGRES_PASSWORD: 825dffc7ffdeb4615a014c702e045afdWORD
 #       POSTGRES_USER: babybuddy
 #       TZ: Etc/UTC
 #     group_add:

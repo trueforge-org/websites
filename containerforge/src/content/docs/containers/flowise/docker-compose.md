@@ -65,7 +65,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: flowise
-#       POSTGRES_PASSWORD: d01d1bfa26858643120b3fea32596dbaWORD
+#       POSTGRES_PASSWORD: ba8bfa5a528e9cc803bad2438baa9065WORD
 #       POSTGRES_USER: flowise
 #       TZ: Etc/UTC
 #     group_add:

@@ -34,7 +34,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: weblate
-      POSTGRES_PASSWORD: ed9afa3e31af8a22d3672ba644539ec2WORD
+      POSTGRES_PASSWORD: ed24718755c4080f5e1c621da908cf4cWORD
       POSTGRES_USER: weblate
       TZ: Etc/UTC
     group_add:
@@ -67,7 +67,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 546e1ff18d4da965238cb75108dfe606WORD
+      VALKEY_PASSWORD: 12af7ac44452084040989e4f2604c65dWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

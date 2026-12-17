@@ -36,7 +36,7 @@ services:
       DB_DATABASE: prowlarr
       DB_HOST: postgresql
       DB_LOGSDB: prowlarr-log
-      DB_PASSWORD: d9b1d28a9c3c5af04e31958bb04f2e96WORD
+      DB_PASSWORD: 992ea043a2bb9ef4c1eceefc4d51465eWORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: prowlarr
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: prowlarr
-#       POSTGRES_PASSWORD: d9b1d28a9c3c5af04e31958bb04f2e96WORD
+#       POSTGRES_PASSWORD: 992ea043a2bb9ef4c1eceefc4d51465eWORD
 #       POSTGRES_USER: prowlarr
 #       TZ: Etc/UTC
 #     group_add:
