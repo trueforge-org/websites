@@ -19,13 +19,13 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.16 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 7c99cf3 (#5974) • [`b969d7e`](https://github.com/trueforge-org/truecharts/commit/b969d7e6a238cd3dc273ceae00702c512300e473) • [@TrueCharts Bot] (2026-12-12)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 2026.12.15 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 7c99cf3 (#5974) • [`b969d7e`](https://github.com/trueforge-org/truecharts/commit/b969d7e6a238cd3dc273ceae00702c512300e473) • [@TrueCharts Bot] (2026-12-12)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 2026.12.14 • [Train: ]
 
