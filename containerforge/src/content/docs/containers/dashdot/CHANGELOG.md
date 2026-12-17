@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 7.0.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update MauriceNino/dashdot v6.3.4 → v7.0.0 (#6608) • [`9f83e21`](https://github.com/trueforge-org/truecharts/commit/9f83e2150d97cdb2024a5ccf033ff3473736187f) • [@TrueCharts Bot] (2026-12-17)
+
 ## 6.3.4 • [Train: ]
 
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6578) • [`5e27260`](https://github.com/trueforge-org/truecharts/commit/5e2726020061baca110913c57c2eb5abc5722351) • [@TrueCharts Bot] (2026-12-17)
