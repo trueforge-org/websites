@@ -33,9 +33,9 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      ADMIN_API_PASSWORD: e4fbae41d90a2d6df69a43f0dbe1f0deWORD
+      ADMIN_API_PASSWORD: c19b4fe1ebbd92df8ffd785cc1ffb9beWORD
       ADMIN_EMAIL: ""
-      ADMIN_PASSWORD: 3530b085f7843af55108144cf56e8e1cWORD
+      ADMIN_PASSWORD: 1577ef411461dd3290bc994c631747d7WORD
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: freshrss
-#       POSTGRES_PASSWORD: 460c7ccdadecf8206e7540d5a98daa2aWORD
+#       POSTGRES_PASSWORD: 749a561beb19ab567dd1cddcfda31844WORD
 #       POSTGRES_USER: freshrss
 #       TZ: Etc/UTC
 #     group_add:
