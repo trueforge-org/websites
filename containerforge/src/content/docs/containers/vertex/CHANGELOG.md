@@ -11,15 +11,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
-## 2026.12.16 • [Train: ]
+## 2026.12.17 • [Train: ]
 
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
-- feat(vertex): add vertex image (#5607) • [`ac0b7e3`](https://github.com/trueforge-org/truecharts/commit/ac0b7e32ca9274ddef57834545c8024a2aab70e9) • [@Kjeld Schouten] (2026-12-11)
-
-## 2026.12.15 • [Train: ]
-
-- feat(vertex): add vertex image (#5607) • [`ac0b7e3`](https://github.com/trueforge-org/truecharts/commit/ac0b7e32ca9274ddef57834545c8024a2aab70e9) • [@Kjeld Schouten] (2026-12-11)
-
-## 2026.12.14 • [Train: ]
-
 - feat(vertex): add vertex image (#5607) • [`ac0b7e3`](https://github.com/trueforge-org/truecharts/commit/ac0b7e32ca9274ddef57834545c8024a2aab70e9) • [@Kjeld Schouten] (2026-12-11)

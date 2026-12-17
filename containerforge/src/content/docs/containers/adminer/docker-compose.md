@@ -64,8 +64,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: adminer
-#       MARIADB_PASSWORD: e3729f0f22c49dbddd7c7cffbe11c86fWORD
-#       MARIADB_ROOT_PASSWORD: 7c5f2b6599345ff278a0e09bb62c1148WORD
+#       MARIADB_PASSWORD: 580f161861ba084d87628b20582064a9WORD
+#       MARIADB_ROOT_PASSWORD: 3bc8c3e68d68d376a6b2778b24d35d04WORD
 #       MARIADB_USER: adminer
 #       TZ: Etc/UTC
 #     group_add:
@@ -94,7 +94,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: adminer
-#       POSTGRES_PASSWORD: f44ebb63a4523d4279ab67a06e2d428eWORD
+#       POSTGRES_PASSWORD: 687ef67cf8de2ae4ca42fe186f263882WORD
 #       POSTGRES_USER: adminer
 #       TZ: Etc/UTC
 #     group_add:
