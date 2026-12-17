@@ -1,0 +1,16 @@
+---
+title: Changelog
+pagefind: false
+---
+
+All history information can be found at [Github History](https://github.com/trueforge-org/truecharts/commits/master/charts//flexo)
+
+:::tip
+
+If you need more than 2 scrolls to find your current version, please consider updating the chart as soon as possible.
+
+:::
+
+## 1.6.14 • [Train: ]
+
+- feat(flexo): add flexo image (#6385) • [`99b93f3`](https://github.com/trueforge-org/truecharts/commit/99b93f374b5039c592160bbcae39126bfb8598d4) • [@Kjeld Schouten] (2026-12-17)

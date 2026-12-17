@@ -37,7 +37,7 @@ services:
       BLOG_DB_NAME: blog
       BLOG_LANG: en
       BLOG_MYSQL_HOST: ""
-      BLOG_e404ee9fc5fc0345c151e98a7ffe1998: ""
+      BLOG_be3bb1dbdad450808b6b3ad269bc879b: ""
       BLOG_MYSQL_PORT: ""
       BLOG_MYSQL_USER: ""
       BLOG_NAME: Max Musermann
@@ -76,7 +76,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: blog
-#       POSTGRES_PASSWORD: 07494e28b38257a5f30dc180ed7f968aWORD
+#       POSTGRES_PASSWORD: fb29749747c070e48d9f01911217189fWORD
 #       POSTGRES_USER: blog
 #       TZ: Etc/UTC
 #     group_add:
@@ -105,8 +105,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: blog
-#       MARIADB_PASSWORD: 1655c893c2bc82411adb91faf05e8340WORD
-#       MARIADB_ROOT_PASSWORD: 85f130660ec9e0024bf9353f845ec0c6WORD
+#       MARIADB_PASSWORD: d1fe79c176a6af499335f83d673b339eWORD
+#       MARIADB_ROOT_PASSWORD: f5bff830b533b768b2887345242f1284WORD
 #       MARIADB_USER: blog
 #       TZ: Etc/UTC
 #     group_add:
