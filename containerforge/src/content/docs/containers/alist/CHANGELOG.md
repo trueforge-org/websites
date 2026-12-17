@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.70.0 • [Train: ]
+
+- feat(deps): update alistgo/alist v3.69.0 → v3.70.0 (#6604) • [`f10dc4f`](https://github.com/trueforge-org/truecharts/commit/f10dc4fcb0c65ad7604670f0c25e7346bbe1fa7e) • [@TrueCharts Bot] (2026-12-17)
+
 ## 3.69.0 • [Train: ]
 
 - feat(deps): update alistgo/alist v3.68.0 → v3.69.0 (#6338) • [`06a0237`](https://github.com/trueforge-org/truecharts/commit/06a023705101127beb5e1c62fc1fddd020da405e) • [@TrueCharts Bot] (2026-12-14)

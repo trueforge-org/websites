@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: cloudreve
-#       POSTGRES_PASSWORD: c75197b4208107818bc0e4e3da3e769dWORD
+#       POSTGRES_PASSWORD: 6d2f2671b56b983bc45b84810ae389d1WORD
 #       POSTGRES_USER: cloudreve
 #       TZ: Etc/UTC
 #     group_add:
@@ -100,7 +100,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: a294d453bb2f3250ad2979197ec683a8WORD
+#       VALKEY_PASSWORD: 09f1365b12a964a2b81c6d1aeef84a23WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4
