@@ -68,7 +68,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: homebox
-#       POSTGRES_PASSWORD: e8eb5cb469895128bf4039dacdf7d9c9WORD
+#       POSTGRES_PASSWORD: 72acdbcc07a891ba773128b4444b130fWORD
 #       POSTGRES_USER: homebox
 #       TZ: Etc/UTC
 #     group_add:
