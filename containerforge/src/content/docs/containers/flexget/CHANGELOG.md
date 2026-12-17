@@ -28,9 +28,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.22.20 • [Train: ]
 
-- fix(deps): update flexget/flexget v3.22.16 → v3.22.20 (#6156) • [`4e638fb`](https://github.com/trueforge-org/truecharts/commit/4e638fbb47db34d4b2cd13dfd043a96d58049504) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag (#6161) • [`4f84f58`](https://github.com/trueforge-org/truecharts/commit/4f84f58c85c7bdb01fb69fac17164895f1f38e17) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.14 → 0.13.15 (#6265) • [`e0f43d8`](https://github.com/trueforge-org/truecharts/commit/e0f43d88b8bc6cf277f642356cb114131bbde6b0) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update flexget/flexget v3.22.16 → v3.22.20 (#6156) • [`4e638fb`](https://github.com/trueforge-org/truecharts/commit/4e638fbb47db34d4b2cd13dfd043a96d58049504) • [@TrueCharts Bot] (2026-12-12)
 
 ## 3.22.16 • [Train: ]
 
@@ -73,8 +73,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.22.8 • [Train: ]
 
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.5 → 0.13.6 (#4300) • [`8d89453`](https://github.com/trueforge-org/truecharts/commit/8d8945357b53af0f75b71e5f6b1c0de6436142e5) • [@TrueCharts Bot] (2026-10-27)
-- fix(deps): update flexget/flexget v3.22.7 → v3.22.8 (#4293) • [`144ebda`](https://github.com/trueforge-org/truecharts/commit/144ebda787f454f9d455903d3fe5fea5281497aa) • [@TrueCharts Bot] (2026-10-26)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.1 → 3.15.2 (#4295) • [`e0ab141`](https://github.com/trueforge-org/truecharts/commit/e0ab1414d0c3990ae6af48e86df1a3e2c5d0a81a) • [@TrueCharts Bot] (2026-10-26)
+- fix(deps): update flexget/flexget v3.22.7 → v3.22.8 (#4293) • [`144ebda`](https://github.com/trueforge-org/truecharts/commit/144ebda787f454f9d455903d3fe5fea5281497aa) • [@TrueCharts Bot] (2026-10-26)
 
 ## 3.22.7 • [Train: ]
 
@@ -105,8 +105,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.22.2 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.14.7 → 3.14.8 (#3880) • [`d2c7fc5`](https://github.com/trueforge-org/truecharts/commit/d2c7fc54250bff8a72e42ed633b6ff96bfc2270a) • [@TrueCharts Bot] (2026-10-11)
 - chore(python-dep): update ghcr.io/trueforge-org/python:3.14.8 docker digest digest to f099b70 (#4006) • [`e284398`](https://github.com/trueforge-org/truecharts/commit/e28439837fdedafeb090f3b028a39612d8dade65) • [@TrueCharts Bot] (2026-10-11)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.14.7 → 3.14.8 (#3880) • [`d2c7fc5`](https://github.com/trueforge-org/truecharts/commit/d2c7fc54250bff8a72e42ed633b6ff96bfc2270a) • [@TrueCharts Bot] (2026-10-11)
 - feat(deps): update ghcr.io/astral-sh/uv docker tag 0.12.24 → 0.13.0 (#3971) • [`dde8466`](https://github.com/trueforge-org/truecharts/commit/dde84667a39ea5fbee69728e766d44b0ade9d2fb) • [@TrueCharts Bot] (2026-10-09)
 - fix(deps): update flexget/flexget v3.22.1 → v3.22.2 (#3970) • [`deaa297`](https://github.com/trueforge-org/truecharts/commit/deaa2972bcb906c178af83f9f343d03e4cbe234a) • [@TrueCharts Bot] (2026-10-09)
 
@@ -121,8 +121,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.21.4 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.14.6 → 3.14.7 (#3075) • [`689c90a`](https://github.com/trueforge-org/truecharts/commit/689c90a6150d81cc6a45b6561b377afbff32350b) • [@TrueCharts Bot] (2026-10-06)
 - fix(deps): update flexget/flexget v3.21.3 → v3.21.4 (#3869) • [`1acb48f`](https://github.com/trueforge-org/truecharts/commit/1acb48f9c8c3652934c5e7c94cd9528d73540b75) • [@TrueCharts Bot] (2026-10-06)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.14.6 → 3.14.7 (#3075) • [`689c90a`](https://github.com/trueforge-org/truecharts/commit/689c90a6150d81cc6a45b6561b377afbff32350b) • [@TrueCharts Bot] (2026-10-06)
 
 ## 3.21.3 • [Train: ]
 
@@ -234,8 +234,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.11.31 → 0.11.32 (#2915) • [`8832a5e`](https://github.com/trueforge-org/truecharts/commit/8832a5e88566fb3c4331e16fa0db7b947456fddd) • [@TrueCharts Bot] (2026-07-24)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.11.30 → 0.11.31 (#2890) • [`8bf79b8`](https://github.com/trueforge-org/truecharts/commit/8bf79b84ca2248c80567253a6c1a24aa2985aa44) • [@TrueCharts Bot] (2026-07-22)
 - chore(python-dep): update ghcr.io/trueforge-org/python:3.14.6 docker digest digest to dc837e1 (#2878) • [`a46f842`](https://github.com/trueforge-org/truecharts/commit/a46f8421be435439c9ee9f34aa003fd981b426d8) • [@TrueCharts Bot] (2026-07-21)
-- fix(deps): update ghcr.io/astral-sh/uv docker tag 0.11.29 → 0.11.30 (#2863) • [`b94b904`](https://github.com/trueforge-org/truecharts/commit/b94b90422497fdf1a537c85c4079fc18f4dc6cec) • [@TrueCharts Bot] (2026-07-20)
 - fix(deps): update flexget/flexget v3.19.29 → v3.19.30 (#2862) • [`bde9a18`](https://github.com/trueforge-org/truecharts/commit/bde9a185fcd136605eb6416d14b4ffde24c9d477) • [@TrueCharts Bot] (2026-07-20)
+- fix(deps): update ghcr.io/astral-sh/uv docker tag 0.11.29 → 0.11.30 (#2863) • [`b94b904`](https://github.com/trueforge-org/truecharts/commit/b94b90422497fdf1a537c85c4079fc18f4dc6cec) • [@TrueCharts Bot] (2026-07-20)
 
 ## 3.19.29 • [Train: ]
 

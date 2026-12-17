@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.0.2 • [Train: ]
+
+- fix(deps): update baserow/baserow 3.0.1 → 3.0.2 (#6659) • [`dddfa2e`](https://github.com/trueforge-org/truecharts/commit/dddfa2e52ccde0e9c28dd1ae9813f1ffa310e1c6) • [@TrueCharts Bot] (2026-12-17)
+
 ## 3.0.1 • [Train: ]
 
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.15 → 0.13.16 (#6511) • [`0ad108d`](https://github.com/trueforge-org/truecharts/commit/0ad108d461417ed9561b87bdaac62953f643bce1) • [@TrueCharts Bot] (2026-12-16)
