@@ -43,7 +43,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/solidping:0.69.2
+    image: ghcr.io/trueforge-org/solidping:0.70.0
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -68,7 +68,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: solidping
-#       POSTGRES_PASSWORD: b5679c10fa29c71295b45266dac69893WORD
+#       POSTGRES_PASSWORD: 2ee3c31e69e14d7ec5ad02e24f4d8a58WORD
 #       POSTGRES_USER: solidping
 #       TZ: Etc/UTC
 #     group_add:
