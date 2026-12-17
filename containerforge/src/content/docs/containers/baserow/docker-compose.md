@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -73,7 +68,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: baserow
-      POSTGRES_PASSWORD: b00f47a72273fb35fb9f86b5af0eefa5WORD
+      POSTGRES_PASSWORD: 8a04367fcda5ee63beaf02e7344773d0WORD
       POSTGRES_USER: baserow
       TZ: Etc/UTC
     group_add:
@@ -106,7 +101,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 88204c09e7563a8ca38be15070d04039WORD
+      VALKEY_PASSWORD: 2ae85c7eb55918245052d7b54a056243WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

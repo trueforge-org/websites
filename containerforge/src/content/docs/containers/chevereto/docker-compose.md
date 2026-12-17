@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -35,7 +30,7 @@ services:
     environment:
       CHEVERETO_DB_HOST: mariadb
       CHEVERETO_DB_NAME: chevereto
-      CHEVERETO_DB_PASS: e7d40e2141f589b778acc4247a49618dWORD
+      CHEVERETO_DB_PASS: cf34e2ec034b1bfe569ad3d6f2a45250WORD
       CHEVERETO_DB_PORT: "3306"
       CHEVERETO_DB_USER: chevereto
       CHEVERETO_HOSTNAME: localhost
@@ -69,8 +64,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: chevereto
-      MARIADB_PASSWORD: e7d40e2141f589b778acc4247a49618dWORD
-      MARIADB_ROOT_PASSWORD: 4eedf2de259160066b247bcd763f997fWORD
+      MARIADB_PASSWORD: cf34e2ec034b1bfe569ad3d6f2a45250WORD
+      MARIADB_ROOT_PASSWORD: d48e26d5eb351b0416df179120b8cb44WORD
       MARIADB_USER: chevereto
       TZ: Etc/UTC
     group_add:

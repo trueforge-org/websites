@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -34,8 +29,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: seafile
-      MARIADB_PASSWORD: a29105c6783164df043905bff5319ed8WORD
-      MARIADB_ROOT_PASSWORD: 732e679863ac3ef3e524e80cb32e36fbWORD
+      MARIADB_PASSWORD: f7f31f3829cad31262e063389e6c4c35WORD
+      MARIADB_ROOT_PASSWORD: 7f536fbb5a3337aea7cbaf1a5e197e4dWORD
       MARIADB_USER: seafile
       TZ: Etc/UTC
     group_add:
@@ -76,7 +71,7 @@ services:
       REDIS_PORT: "6379"
       SEAFILE_MYSQL_DB_CCNET_DB_NAME: ccnet_db
       SEAFILE_MYSQL_DB_HOST: mariadb
-      SEAFILE_bab1c2ced2b0b105c1098b621bd1cc4cWORD: ""
+      SEAFILE_a84181eaca15e0d8648a28df3e1824deWORD: ""
       SEAFILE_MYSQL_DB_PORT: "3306"
       SEAFILE_MYSQL_DB_SEAFILE_DB_NAME: seafile_db
       SEAFILE_MYSQL_DB_SEAHUB_DB_NAME: seahub_db
@@ -114,7 +109,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 535719bf4add4b34c9ecc5c4afb1151aWORD
+      VALKEY_PASSWORD: c5fd6e9eb5ef6fdb5264b212be5bdf7bWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -64,8 +59,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: adminer
-#       MARIADB_PASSWORD: f802cfd3c9324efa2f942f3954ecb2ecWORD
-#       MARIADB_ROOT_PASSWORD: 0e9468a2b67bb6d247d38d18ad7b8c58WORD
+#       MARIADB_PASSWORD: fd7007f9dc176a391249cead0835d778WORD
+#       MARIADB_ROOT_PASSWORD: ea19a320a2a4a85a4dc562cea96242aeWORD
 #       MARIADB_USER: adminer
 #       TZ: Etc/UTC
 #     group_add:
@@ -94,7 +89,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: adminer
-#       POSTGRES_PASSWORD: 8c74f1eda2b6fa0f205b696249b5ace8WORD
+#       POSTGRES_PASSWORD: 161fbaa607ea3fc6136dec2e823e0d97WORD
 #       POSTGRES_USER: adminer
 #       TZ: Etc/UTC
 #     group_add:

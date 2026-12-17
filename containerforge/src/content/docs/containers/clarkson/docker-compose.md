@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -36,7 +31,7 @@ services:
       APP_PORT: "3000"
       ENABLE_REGISTRATIONS: "false"
       MYSQL_HOST: mariadb
-      fb13f0c9dec565352cd8ab8980528735WORD: ""
+      b51e7d3f101755b21e2dc13c3dc22349WORD: ""
       MYSQL_USERNAME: clarkson
       TZ: Etc/UTC
     group_add:
@@ -61,8 +56,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: clarkson
-#       MARIADB_PASSWORD: bcd5cc113aefab534977bf7abc83c8f5WORD
-#       MARIADB_ROOT_PASSWORD: 73f880da8a0636a697f9801ae76f6657WORD
+#       MARIADB_PASSWORD: bc075195640ac59b0298ec669aa10219WORD
+#       MARIADB_ROOT_PASSWORD: 918827724dd336d165244b2396e7d309WORD
 #       MARIADB_USER: clarkson
 #       TZ: Etc/UTC
 #     group_add:

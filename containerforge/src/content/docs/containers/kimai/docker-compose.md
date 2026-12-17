@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -33,7 +28,7 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      DATABASE_URL: mysql://kimai:492d957babe2dc060cda075a49115d55WORD@mariadb:3306/kimai
+      DATABASE_URL: mysql://kimai:f553af7089b8c914dadfc1efd64a84a9WORD@mariadb:3306/kimai
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -68,8 +63,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: kimai
-      MARIADB_PASSWORD: 492d957babe2dc060cda075a49115d55WORD
-      MARIADB_ROOT_PASSWORD: f600fdbe8f590c298af26d29b7944830WORD
+      MARIADB_PASSWORD: f553af7089b8c914dadfc1efd64a84a9WORD
+      MARIADB_ROOT_PASSWORD: 3fabc307ea7600c28fb5fad20e906afdWORD
       MARIADB_USER: kimai
       TZ: Etc/UTC
     group_add:

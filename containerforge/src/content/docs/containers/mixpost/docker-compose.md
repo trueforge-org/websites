@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -34,8 +29,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: mixpost
-      MARIADB_PASSWORD: f494249477eac4a02b45f46634c372c3WORD
-      MARIADB_ROOT_PASSWORD: 08994a675fb1a864b0e41a02d5c8458cWORD
+      MARIADB_PASSWORD: 693ab2ffe6cc227b8327e4e8d8dbceeaWORD
+      MARIADB_ROOT_PASSWORD: d48a6716b52965fbe78ee2b69e89560eWORD
       MARIADB_USER: mixpost
       TZ: Etc/UTC
     group_add:
@@ -110,7 +105,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 99152847c5241aba7922e21f2280e61eWORD
+      VALKEY_PASSWORD: 715b4d72618ede67a21812038ef8b075WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

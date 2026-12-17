@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -35,11 +30,11 @@ services:
     environment:
       NX_POSTGRES_HOST: postgresql
       NX_POSTGRES_NAME: nextcloud-notify-push
-      NX_POSTGRES_PASSWORD: 684fc9e8ae9b524bbbf1d680fa3b6f56WORD
+      NX_POSTGRES_PASSWORD: c0cab5d55983585f2dca9eba0161a439WORD
       NX_POSTGRES_PORT: "5432"
       NX_POSTGRES_USER: nextcloud-notify-push
       NX_REDIS_HOST: valkey
-      NX_REDIS_PASS: 14f300417f9ab6a2bc3fc1c61d04fb56WORD
+      NX_REDIS_PASS: 06406d0668f55fe2ddd60ce7f199d571WORD
       NX_REDIS_PORT: "6379"
       TZ: Etc/UTC
     group_add:
@@ -86,7 +81,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: nextcloud-notify-push
-      POSTGRES_PASSWORD: 684fc9e8ae9b524bbbf1d680fa3b6f56WORD
+      POSTGRES_PASSWORD: c0cab5d55983585f2dca9eba0161a439WORD
       POSTGRES_USER: nextcloud-notify-push
       TZ: Etc/UTC
     group_add:
@@ -119,7 +114,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 14f300417f9ab6a2bc3fc1c61d04fb56WORD
+      VALKEY_PASSWORD: 06406d0668f55fe2ddd60ce7f199d571WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

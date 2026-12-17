@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -33,7 +28,7 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      DATABASE_URL: postgres://outline:cc8e8c06ae746e88131ad0841e0bff56WORD@postgresql:5432/outline
+      DATABASE_URL: postgres://outline:0d4aed335fd7077528e14fde7cb1d7c3WORD@postgresql:5432/outline
       DEFAULT_LANGUAGE: en_US
       FILE_STORAGE: local
       FILE_STORAGE_LOCAL_ROOT_DIR: /config/data
@@ -45,7 +40,7 @@ services:
       OIDC_USERINFO_URI: ""
       PGSSLMODE: ""
       PORT: "3000"
-      REDIS_URL: redis://:250cef9f5b0f98e52075924842fc13f4WORD@valkey:6379
+      REDIS_URL: redis://:8c1cf6341819c4f081c41745bf81da20WORD@valkey:6379
       SECRET_KEY: ""
       SMTP_FROM_EMAIL: ""
       SMTP_PASSWORD: ""
@@ -83,7 +78,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: outline
-      POSTGRES_PASSWORD: cc8e8c06ae746e88131ad0841e0bff56WORD
+      POSTGRES_PASSWORD: 0d4aed335fd7077528e14fde7cb1d7c3WORD
       POSTGRES_USER: outline
       TZ: Etc/UTC
     group_add:
@@ -116,7 +111,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 250cef9f5b0f98e52075924842fc13f4WORD
+      VALKEY_PASSWORD: 8c1cf6341819c4f081c41745bf81da20WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

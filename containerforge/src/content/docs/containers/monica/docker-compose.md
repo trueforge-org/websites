@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -34,8 +29,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: monica
-      MARIADB_PASSWORD: 11f8ad046cbe9e687b5304665c830d12WORD
-      MARIADB_ROOT_PASSWORD: 07929d61a7c974e740e7391a3529f7acWORD
+      MARIADB_PASSWORD: e0de1a5c5099e50a36a5d29716dd7d13WORD
+      MARIADB_ROOT_PASSWORD: 4eab6f3fabe726ae693c1f6f5a4ef5a0WORD
       MARIADB_USER: monica
       TZ: Etc/UTC
     group_add:
@@ -71,7 +66,7 @@ services:
       DB_CONNECTION: mysql
       DB_DATABASE: monica
       DB_HOST: mariadb
-      DB_PASSWORD: 11f8ad046cbe9e687b5304665c830d12WORD
+      DB_PASSWORD: e0de1a5c5099e50a36a5d29716dd7d13WORD
       DB_PORT: "3306"
       DB_USERNAME: monica
       TZ: Etc/UTC

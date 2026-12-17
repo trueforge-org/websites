@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -69,8 +64,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: iyuuplus
-      MARIADB_PASSWORD: 69175e8ef53c423293892079b80389d5WORD
-      MARIADB_ROOT_PASSWORD: c1c5ab61e400a3d0a5b22a9eba36692bWORD
+      MARIADB_PASSWORD: ece81f0ffc7baa00e3550513155458d3WORD
+      MARIADB_ROOT_PASSWORD: defaf4fca45dec4f2f520f48eb08742bWORD
       MARIADB_USER: iyuuplus
       TZ: Etc/UTC
     group_add:

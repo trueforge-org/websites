@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -34,8 +29,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: wordpress
-      MARIADB_PASSWORD: e6d4cf7877a5d8617ff4ba88d6c473a8WORD
-      MARIADB_ROOT_PASSWORD: bf216e83a7f49d521a6abfd3d2ac6d9fWORD
+      MARIADB_PASSWORD: bcbee7f2e39f9267e6e66380f53db6e1WORD
+      MARIADB_ROOT_PASSWORD: 63636e1cc34f6262b4bd9bdf594f719bWORD
       MARIADB_USER: wordpress
       TZ: Etc/UTC
     group_add:
@@ -68,7 +63,7 @@ services:
       TZ: Etc/UTC
       WORDPRESS_DB_HOST: mariadb
       WORDPRESS_DB_NAME: wordpress
-      WORDPRESS_DB_PASSWORD: e6d4cf7877a5d8617ff4ba88d6c473a8WORD
+      WORDPRESS_DB_PASSWORD: bcbee7f2e39f9267e6e66380f53db6e1WORD
       WORDPRESS_DB_PORT: "3306"
       WORDPRESS_DB_USER: wordpress
     group_add:

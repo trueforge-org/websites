@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -64,8 +59,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: photoprism
-#       MARIADB_PASSWORD: 9905e2f756d303ee10767d9aacc0cdebWORD
-#       MARIADB_ROOT_PASSWORD: 4a724616c94e9d136b3ccb4c5dd842efWORD
+#       MARIADB_PASSWORD: 77129cbe89ad859efac2102ec208a599WORD
+#       MARIADB_ROOT_PASSWORD: 0b0b962ba4890aa56e10474fa1c9dcd1WORD
 #       MARIADB_USER: photoprism
 #       TZ: Etc/UTC
 #     group_add:

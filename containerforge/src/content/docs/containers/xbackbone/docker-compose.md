@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -34,8 +29,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: xbackbone
-      MARIADB_PASSWORD: b20565bad7cfbaa6aff8ea52ea9a35cbWORD
-      MARIADB_ROOT_PASSWORD: 5bc7e121618bc61a3385f4a9bb9eb5acWORD
+      MARIADB_PASSWORD: b0d7514ca2d9cb5437c8ab59b94165b7WORD
+      MARIADB_ROOT_PASSWORD: 89bf518f19c12b00a6847fe9c2cafd6dWORD
       MARIADB_USER: xbackbone
       TZ: Etc/UTC
     group_add:
@@ -68,7 +63,7 @@ services:
       DB_CONNECTION: mysql
       DB_DATABASE: xbackbone
       DB_HOST: mariadb
-      DB_PASSWORD: b20565bad7cfbaa6aff8ea52ea9a35cbWORD
+      DB_PASSWORD: b0d7514ca2d9cb5437c8ab59b94165b7WORD
       DB_PORT: "3306"
       DB_USERNAME: xbackbone
       TZ: Etc/UTC

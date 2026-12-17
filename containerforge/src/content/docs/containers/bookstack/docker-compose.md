@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -37,7 +32,7 @@ services:
       APP_URL: ""
       DB_DATABASE: bookstack
       DB_HOST: ""
-      DB_PASS: 1522155ce973e3a4dc4bd5a05b2ce631WORD
+      DB_PASS: d38bd5bf9765b893e9f434b6b2127b2aWORD
       DB_PORT: "3306"
       DB_USER: bookstack
       QUEUE_CONNECTION: database
@@ -74,8 +69,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: bookstack
-#       MARIADB_PASSWORD: 1522155ce973e3a4dc4bd5a05b2ce631WORD
-#       MARIADB_ROOT_PASSWORD: 6104a34bf0f0169c2e9d84264c39503eWORD
+#       MARIADB_PASSWORD: d38bd5bf9765b893e9f434b6b2127b2aWORD
+#       MARIADB_ROOT_PASSWORD: 3447b030dde95e72a480b7cdd3c2d8a4WORD
 #       MARIADB_USER: bookstack
 #       TZ: Etc/UTC
 #     group_add:

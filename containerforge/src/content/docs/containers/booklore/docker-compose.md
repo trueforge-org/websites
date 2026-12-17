@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -69,8 +64,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: booklore
-      MARIADB_PASSWORD: 0ad7ca018156acebb36caa1ab64008ceWORD
-      MARIADB_ROOT_PASSWORD: 6ef299a673b0cb5b57d1b20295078d30WORD
+      MARIADB_PASSWORD: c4a0bdda610984743a39b6e06be69c2aWORD
+      MARIADB_ROOT_PASSWORD: 35fb3b4e72d14197972ca1c3f4f5ad87WORD
       MARIADB_USER: booklore
       TZ: Etc/UTC
     group_add:

@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -37,7 +32,7 @@ services:
       FRIENDICA_URL: ""
       MYSQL_DATABASE: ""
       MYSQL_HOST: ""
-      804ad08b858996c8f0d2a9dfac49dd66WORD: ""
+      9e5ce79a69ee19ce180eb78bc4c9e75eWORD: ""
       MYSQL_PORT: "3306"
       MYSQL_USER: ""
       PHP_MEMORY_LIMIT: 512M
@@ -71,8 +66,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: friendica
-      MARIADB_PASSWORD: 1c5c8bd3fb4b7538de58c6f80cea5800WORD
-      MARIADB_ROOT_PASSWORD: e739e55f2a468b63761fc3a530d6eca6WORD
+      MARIADB_PASSWORD: f74786d19c9306d7375ebe275be5ffd6WORD
+      MARIADB_ROOT_PASSWORD: d4fdf8ac57642572cef0482ea9fd43d4WORD
       MARIADB_USER: friendica
       TZ: Etc/UTC
     group_add:
@@ -104,7 +99,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 0c42b1886b031215f8c5316274f77e9dWORD
+#       VALKEY_PASSWORD: 04fe0af4d2a754c67c8e1ad1fd85c4e7WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

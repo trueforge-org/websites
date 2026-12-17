@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -37,7 +32,7 @@ services:
       BLOG_DB_NAME: blog
       BLOG_LANG: en
       BLOG_MYSQL_HOST: ""
-      BLOG_cbab004572c223b33de50491bbca3910: ""
+      BLOG_8eb6e00ff40d95ac2d0edf24eb53a45e: ""
       BLOG_MYSQL_PORT: ""
       BLOG_MYSQL_USER: ""
       BLOG_NAME: Max Musermann
@@ -76,7 +71,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: blog
-#       POSTGRES_PASSWORD: 6d8d6a0fd2f748acc19947c272a63d72WORD
+#       POSTGRES_PASSWORD: 1d5239429670ee9e71dae085e8b22e21WORD
 #       POSTGRES_USER: blog
 #       TZ: Etc/UTC
 #     group_add:
@@ -105,8 +100,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: blog
-#       MARIADB_PASSWORD: 05bd54eef7662ec3a9a3d8c83b1e1a2dWORD
-#       MARIADB_ROOT_PASSWORD: b9168741b0882028156f5deab6ce85bdWORD
+#       MARIADB_PASSWORD: dbd329a8236f7f669266492078ba784aWORD
+#       MARIADB_ROOT_PASSWORD: 26ae54e9cc9bb54968974d1e5b55c90eWORD
 #       MARIADB_USER: blog
 #       TZ: Etc/UTC
 #     group_add:

@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -33,9 +28,9 @@ services:
           cpus: 4
           memory: 4G
     environment:
-      ADMIN_API_PASSWORD: c19b4fe1ebbd92df8ffd785cc1ffb9beWORD
+      ADMIN_API_PASSWORD: ef1b71fb70ad53818a95695ed94a9cb9WORD
       ADMIN_EMAIL: ""
-      ADMIN_PASSWORD: 1577ef411461dd3290bc994c631747d7WORD
+      ADMIN_PASSWORD: a8a611abb679fea8b6e0a04291c06ec6WORD
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -69,7 +64,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: freshrss
-#       POSTGRES_PASSWORD: 749a561beb19ab567dd1cddcfda31844WORD
+#       POSTGRES_PASSWORD: 86d8e4f842dc46451f53f74bc6039170WORD
 #       POSTGRES_USER: freshrss
 #       TZ: Etc/UTC
 #     group_add:

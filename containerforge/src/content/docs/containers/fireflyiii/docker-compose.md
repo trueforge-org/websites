@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -79,8 +74,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: fireflyiii
-      MARIADB_PASSWORD: c3b91e6f85ddd9f5e41e4e4f21ef8ef5WORD
-      MARIADB_ROOT_PASSWORD: a46f6d380a928bb8e01dfa11d829308fWORD
+      MARIADB_PASSWORD: 60c7d3179aabaddc22e2db4324e98653WORD
+      MARIADB_ROOT_PASSWORD: 1a5b205ab26ea97eba1fd219fa05b7c2WORD
       MARIADB_USER: fireflyiii
       TZ: Etc/UTC
     group_add:
@@ -110,7 +105,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: fireflyiii
-#       POSTGRES_PASSWORD: 72af126890cab5b27d1a702216a42837WORD
+#       POSTGRES_PASSWORD: de690f7d8222f58c402d5ee3cc8ba5ecWORD
 #       POSTGRES_USER: fireflyiii
 #       TZ: Etc/UTC
 #     group_add:
@@ -141,7 +136,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 3be4757ab39c7006e8b4c02d33424af0WORD
+#       VALKEY_PASSWORD: 2565d3b2157b29b32c83cc194638fa34WORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

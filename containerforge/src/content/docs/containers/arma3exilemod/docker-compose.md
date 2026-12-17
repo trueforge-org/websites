@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -86,8 +81,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: arma3exilemod
-      MARIADB_PASSWORD: 7ce64f4afb9b31ac614317149a7ff805WORD
-      MARIADB_ROOT_PASSWORD: ab61916f2866a540d18855b7d7f22b11WORD
+      MARIADB_PASSWORD: e7ef3a8c5b83983ff979c793ce1e2248WORD
+      MARIADB_ROOT_PASSWORD: 4a42ccd605b2ce314423a272c5aa02ffWORD
       MARIADB_USER: arma3exilemod
       TZ: Etc/UTC
     group_add:

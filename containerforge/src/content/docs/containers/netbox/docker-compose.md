@@ -2,16 +2,11 @@
 title: Docker-Compose
 ---
 
-:::warning
-
-These settings are best-effort and will likely require additional work to implement
-
-:::
-
 Every docker-container we build, can be easily loaded using a docker-compose file.
 
-Please note that any dependencies need to be manually connected (primarily their database names, usernames and passwords.
-Any optional dependancies or env-vars are commented out.
+This is the same file our container tests use as their base, so the stack (including any dependencies such as a database) is known to start.
+The `x-forgetool` block is only metadata for our tooling and is ignored by docker compose.
+Optional dependencies and env-vars are commented out.
 
 Please do check the application source for installation instructions and any env-vars and ports that are not managed/created by us.
 
@@ -36,18 +31,18 @@ services:
       ALLOWED_HOSTS: '*'
       DB_HOST: postgresql
       DB_NAME: netbox
-      DB_PASSWORD: b56882c4f2ed361d5fe202eae02d0e67WORD
+      DB_PASSWORD: 254e91e9365d3ddfa5b1bae90d33e8dfWORD
       DB_PORT: "5432"
       DB_USER: netbox
       REDIS_DB_CACHE: "1"
       REDIS_DB_TASK: "0"
       REDIS_HOST: valkey
-      REDIS_PASSWORD: 738ffd166d3296680dcf1e1a66dcdfebWORD
+      REDIS_PASSWORD: 36645f35b9b133c6314a87a3a5dac346WORD
       REDIS_PORT: "6379"
       SECRET_KEY: ""
       SUPERUSER_EMAIL: ""
       SUPERUSER_NAME: admin
-      SUPERUSER_PASSWORD: 15a60ddef1a3e08c3056294f423b7b28WORD
+      SUPERUSER_PASSWORD: bde8b3998bc61e7c3924124a018fcdc5WORD
       TZ: Etc/UTC
     group_add:
       - "568"
@@ -77,7 +72,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: netbox
-      POSTGRES_PASSWORD: b56882c4f2ed361d5fe202eae02d0e67WORD
+      POSTGRES_PASSWORD: 254e91e9365d3ddfa5b1bae90d33e8dfWORD
       POSTGRES_USER: netbox
       TZ: Etc/UTC
     group_add:
@@ -110,7 +105,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 738ffd166d3296680dcf1e1a66dcdfebWORD
+      VALKEY_PASSWORD: 36645f35b9b133c6314a87a3a5dac346WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4
