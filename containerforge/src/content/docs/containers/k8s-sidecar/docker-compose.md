@@ -40,7 +40,7 @@ services:
       RESOURCE: configmap
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/k8s-sidecar:2.17.0
+    image: ghcr.io/trueforge-org/k8s-sidecar:2.18.0
     restart: unless-stopped
     shm_size: 256M
     volumes:

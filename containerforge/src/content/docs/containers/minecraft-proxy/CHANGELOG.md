@@ -17,8 +17,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to e02c02a (#6007) • [`d5d3a2d`](https://github.com/trueforge-org/truecharts/commit/d5d3a2d74801f85ff85eb7e0524e2570379db51e) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update itzg/mc-monitor 1.21.1 → 1.22.0 (#6343) • [`1511132`](https://github.com/trueforge-org/truecharts/commit/151113246877d43023a9524806eef924dda7b73d) • [@TrueCharts Bot] (2026-12-14)
 - fix(deps): update itzg/mc-monitor 1.21.1 → 1.21.2 (#6311) • [`60a131c`](https://github.com/trueforge-org/truecharts/commit/60a131c7bed50123b25835021b56da487e50d48b) • [@TrueCharts Bot] (2026-12-14)
-- fix(deps): update itzg/mc-image-helper 1.81.1 → 1.81.2 (#6316) • [`f05945d`](https://github.com/trueforge-org/truecharts/commit/f05945d375c9f31c1d3b52a5454ded8e656023b3) • [@TrueCharts Bot] (2026-12-13)
 - feat(deps): update itzg/mc-image-helper 1.81.1 → 1.82.0 (#6318) • [`c420339`](https://github.com/trueforge-org/truecharts/commit/c420339256fd7dc0b4ca6a678d535e4c9687fa41) • [@TrueCharts Bot] (2026-12-13)
+- fix(deps): update itzg/mc-image-helper 1.81.1 → 1.81.2 (#6316) • [`f05945d`](https://github.com/trueforge-org/truecharts/commit/f05945d375c9f31c1d3b52a5454ded8e656023b3) • [@TrueCharts Bot] (2026-12-13)
 - feat(deps): update itzg/docker-mc-proxy 2026.11.3 → 2026.12.0 (#6195) • [`b833d69`](https://github.com/trueforge-org/truecharts/commit/b833d69ba29ce0ea448778b806a2a105ba8b2760) • [@TrueCharts Bot] (2026-12-12)
 
 ## 2026.11.3 • [Train: ]

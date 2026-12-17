@@ -43,7 +43,7 @@ services:
       PAPERLESS_SECRET_KEY: ""
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/paperless-ngx:3.6.1
+    image: ghcr.io/trueforge-org/paperless-ngx:3.6.2
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
@@ -69,7 +69,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: paperless-ngx
-      POSTGRES_PASSWORD: 5c6a2f13630d02e182c237d321ae05ccWORD
+      POSTGRES_PASSWORD: 377750d884f35be79156b2d7fc470462WORD
       POSTGRES_USER: paperless-ngx
       TZ: Etc/UTC
     group_add:
@@ -102,7 +102,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 1d5287db815ae354d2f14f3519233529WORD
+      VALKEY_PASSWORD: 95122ffa5318abf67e3d8fbb4bb2638eWORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4
