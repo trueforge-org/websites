@@ -67,8 +67,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: humhub
-      MARIADB_PASSWORD: 423749503156c4c6f2e0dbfc08915339WORD
-      MARIADB_ROOT_PASSWORD: c7ad602479d5ef9229149c8350aa08adWORD
+      MARIADB_PASSWORD: 4940afc980d8a8e68a71584199e07a11WORD
+      MARIADB_ROOT_PASSWORD: f4156914f3fb1e7ae35c9e1ca5c04ca9WORD
       MARIADB_USER: humhub
       TZ: Etc/UTC
     group_add:
@@ -100,7 +100,7 @@ services:
 #       TZ: Etc/UTC
 #       VALKEY_APPENDONLY: "yes"
 #       VALKEY_DATA_DIR: /config
-#       VALKEY_PASSWORD: 80d3b8879400b07cb2cb52ccda2f2c95WORD
+#       VALKEY_PASSWORD: 8a60256c81d80bb9aef34dc03d9c489eWORD
 #     group_add:
 #       - "568"
 #     image: ghcr.io/trueforge-org/valkey:9.0.4

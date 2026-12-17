@@ -71,7 +71,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: photoview
-#       POSTGRES_PASSWORD: 48ebb14a7176c369eaab2ee40d49b344WORD
+#       POSTGRES_PASSWORD: aabd2c9e90cc8998aaa62ac322a762f9WORD
 #       POSTGRES_USER: photoview
 #       TZ: Etc/UTC
 #     group_add:

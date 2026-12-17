@@ -64,7 +64,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: vaultwarden
-#       POSTGRES_PASSWORD: 36c96b73d6b746d93273f0625b4a3190WORD
+#       POSTGRES_PASSWORD: a977386174b55874418857a4449ee906WORD
 #       POSTGRES_USER: vaultwarden
 #       TZ: Etc/UTC
 #     group_add:
