@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2025.8.11 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update kmahyyg/ztncui-aio v2024.5.3-rc1 → v2025.08.11-rc1 (#6127) • [`2e0f695`](https://github.com/trueforge-org/truecharts/commit/2e0f69509f9c0a95524173d2c68cbeb8019fdada) • [@TrueCharts Bot] (2026-12-14)
 
 ## 2024.5.3 • [Train: ]
