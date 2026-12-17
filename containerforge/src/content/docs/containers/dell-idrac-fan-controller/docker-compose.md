@@ -49,7 +49,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/dell-idrac-fan-controller:1.114
+    image: ghcr.io/trueforge-org/dell-idrac-fan-controller:1.115
     restart: unless-stopped
     shm_size: 256M
     volumes:

@@ -75,7 +75,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: passwordpusher
-#       POSTGRES_PASSWORD: b727e87e4cffc29e9b1db81514c18b16WORD
+#       POSTGRES_PASSWORD: 47e6a9526f3d66971aa2d41629bfe90aWORD
 #       POSTGRES_USER: passwordpusher
 #       TZ: Etc/UTC
 #     group_add:

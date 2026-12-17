@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.11.9 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update influxdata/chronograf 1.11.8 → 1.11.9 (#6048) • [`49619ae`](https://github.com/trueforge-org/truecharts/commit/49619aed5ea40042361a7ddaf5ea6735c70dad22) • [@TrueCharts Bot] (2026-12-12)
 
 ## 1.11.8 • [Train: ]
