@@ -36,7 +36,7 @@ services:
       DB_DATABASE: whisparr
       DB_HOST: postgresql
       DB_LOGSDB: whisparr-log
-      DB_PASSWORD: 68edb4ca9381ef040ed1096f68cca95aWORD
+      DB_PASSWORD: ed0b46f5acdc608ed6a4be7bff56beecWORD
       DB_PORT: "5432"
       DB_TYPE: sqlite
       DB_USER: whisparr
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: whisparr
-#       POSTGRES_PASSWORD: 68edb4ca9381ef040ed1096f68cca95aWORD
+#       POSTGRES_PASSWORD: ed0b46f5acdc608ed6a4be7bff56beecWORD
 #       POSTGRES_USER: whisparr
 #       TZ: Etc/UTC
 #     group_add:

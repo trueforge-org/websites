@@ -35,7 +35,7 @@ services:
     environment:
       FG_CONFIG_FILE: /config/config.yml
       FG_LOG_LEVEL: info
-      FG_WEBUI_PASSWORD: 738c11c081c75e755a0c117161739bd2WORD
+      FG_WEBUI_PASSWORD: 8fcd88ccb225646f3f028aca842f4c8aWORD
       TZ: Etc/UTC
     group_add:
       - "568"

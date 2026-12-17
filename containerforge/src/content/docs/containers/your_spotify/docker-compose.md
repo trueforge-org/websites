@@ -69,8 +69,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MONGODB_DATABASE: MYMONGODBDB
-#       MONGODB_PASSWORD: bda19f197f2e489def3cdf2f7356a8dcWORD
-#       MONGODB_ROOT_PASSWORD: dcff24ac6aae35befb8a0bfdeef80a5eWORD
+#       MONGODB_PASSWORD: fafdda2b2ea7a22380223a9f6a6be0e8WORD
+#       MONGODB_ROOT_PASSWORD: 05932b5b6dee5c4390cc2d23906957a9WORD
 #       MONGODB_USERNAME: MYMONGODBUSER
 #       TZ: Etc/UTC
 #     group_add:

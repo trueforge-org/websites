@@ -64,8 +64,8 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       MARIADB_DATABASE: photoprism
-#       MARIADB_PASSWORD: 74d2f2cc1cdfd396bae3355e15a1d3ddWORD
-#       MARIADB_ROOT_PASSWORD: d85804a1201dec6d7d59c4808ca08993WORD
+#       MARIADB_PASSWORD: 9d67807f7f6caf165ece5bf7b16bd098WORD
+#       MARIADB_ROOT_PASSWORD: e6f384a34648dc83348323934e0dcd8aWORD
 #       MARIADB_USER: photoprism
 #       TZ: Etc/UTC
 #     group_add:

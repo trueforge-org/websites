@@ -38,7 +38,7 @@ services:
       TZ: Etc/UTC
     group_add:
       - "568"
-    image: ghcr.io/trueforge-org/ollama:0.40.22
+    image: ghcr.io/trueforge-org/ollama:0.40.23
     ports:
       - mode: ingress
         # host_ip: 127.0.0.1
