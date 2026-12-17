@@ -69,8 +69,8 @@ services:
           memory: 4G
     environment:
       MARIADB_DATABASE: iyuuplus
-      MARIADB_PASSWORD: da15f07debb803ad6877689a277e18b1WORD
-      MARIADB_ROOT_PASSWORD: c5a98a8dc2a47964ad35b2958e34941eWORD
+      MARIADB_PASSWORD: a616652d9de1f6b75a64f5f1888e449eWORD
+      MARIADB_ROOT_PASSWORD: 0acb2b167992a8fd82c9bbc463663008WORD
       MARIADB_USER: iyuuplus
       TZ: Etc/UTC
     group_add:

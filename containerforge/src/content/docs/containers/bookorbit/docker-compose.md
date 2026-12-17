@@ -72,7 +72,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: bookorbit
-      POSTGRES_PASSWORD: 4e187e3ab775acacbff65b6930a804aaWORD
+      POSTGRES_PASSWORD: 6a3871bcbe58e703d4c002c6d6f28005WORD
       POSTGRES_USER: bookorbit
       TZ: Etc/UTC
     group_add:

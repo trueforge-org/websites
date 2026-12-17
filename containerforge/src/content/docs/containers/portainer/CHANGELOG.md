@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.45.6 • [Train: ]
+
+- fix(deps): update portainer/portainer 2.45.5 → 2.45.6 (#6591) • [`49d075b`](https://github.com/trueforge-org/truecharts/commit/49d075b15f3a8f484d1bcf37435463ac400b0cfb) • [@TrueCharts Bot] (2026-12-17)
+
 ## 2.45.5 • [Train: ]
 
 - fix(deps): update portainer/portainer 2.45.4 → 2.45.5 (#6077) • [`09f7fd3`](https://github.com/trueforge-org/truecharts/commit/09f7fd3a55be2db5df1373eb9d60c9a54db396c3) • [@TrueCharts Bot] (2026-12-16)

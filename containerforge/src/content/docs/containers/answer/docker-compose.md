@@ -82,7 +82,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: answer
-#       POSTGRES_PASSWORD: 8377c4dcb61a569e599c72553b7beffcWORD
+#       POSTGRES_PASSWORD: 5ea3155a5e97ad55771e182732334f9dWORD
 #       POSTGRES_USER: answer
 #       TZ: Etc/UTC
 #     group_add:

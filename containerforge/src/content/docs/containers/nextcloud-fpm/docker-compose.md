@@ -35,11 +35,11 @@ services:
     environment:
       NX_POSTGRES_HOST: postgresql
       NX_POSTGRES_NAME: nextcloud-fpm
-      NX_POSTGRES_PASSWORD: f2be24ff350cc5d0f4c2d494781b56c2WORD
+      NX_POSTGRES_PASSWORD: 60e2985e96db220b646ecb21eaa54a38WORD
       NX_POSTGRES_PORT: "5432"
       NX_POSTGRES_USER: nextcloud-fpm
       NX_REDIS_HOST: valkey
-      NX_REDIS_PASS: 83be8a096d3f6d0ae305b02c0ecf4856WORD
+      NX_REDIS_PASS: 294473574da9edd0af941df49c248941WORD
       NX_REDIS_PORT: "6379"
       TZ: Etc/UTC
     group_add:
@@ -64,7 +64,7 @@ services:
           memory: 4G
     environment:
       POSTGRES_DB: nextcloud-fpm
-      POSTGRES_PASSWORD: f2be24ff350cc5d0f4c2d494781b56c2WORD
+      POSTGRES_PASSWORD: 60e2985e96db220b646ecb21eaa54a38WORD
       POSTGRES_USER: nextcloud-fpm
       TZ: Etc/UTC
     group_add:
@@ -97,7 +97,7 @@ services:
       TZ: Etc/UTC
       VALKEY_APPENDONLY: "yes"
       VALKEY_DATA_DIR: /config
-      VALKEY_PASSWORD: 83be8a096d3f6d0ae305b02c0ecf4856WORD
+      VALKEY_PASSWORD: 294473574da9edd0af941df49c248941WORD
     group_add:
       - "568"
     image: ghcr.io/trueforge-org/valkey:9.0.4

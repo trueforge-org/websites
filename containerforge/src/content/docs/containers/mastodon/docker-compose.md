@@ -36,9 +36,9 @@ services:
       ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY: ""
       ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT: ""
       ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY: ""
-      DATABASE_URL: postgresql://mastodon:ce42d60862e838017742af24f026cbf2WORD@postgresql:5432/mastodon
+      DATABASE_URL: postgresql://mastodon:bf14bb0cd019fea0f4068d6c4f9419c0WORD@postgresql:5432/mastodon
       OTP_SECRET: ""
-      REDIS_URL: redis://:b3bcaa3ec0be2d03cbcda901da2df958WORD@valkey:6379
+      REDIS_URL: redis://:c0336b9c709f0595c7a09b5500fe10d4WORD@valkey:6379
       RUN_DB_PREPARE: "false"
       SECRET_KEY_BASE: ""
       TZ: Etc/UTC
@@ -69,7 +69,7 @@ services:
 #           memory: "4294967296"
 #     environment:
 #       POSTGRES_DB: mastodon
-#       POSTGRES_PASSWORD: ce42d60862e838017742af24f026cbf2WORD
+#       POSTGRES_PASSWORD: bf14bb0cd019fea0f4068d6c4f9419c0WORD
 #       POSTGRES_USER: mastodon
 #       TZ: Etc/UTC
 #     group_add:
