@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 5.18.1 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update luanti-org/luanti 5.18.0 → 5.18.1 (#5295) • [`e18889c`](https://github.com/trueforge-org/truecharts/commit/e18889cde224fce30a73e63b099ecc6117960554) • [@TrueCharts Bot] (2026-12-01)
 
 ## 5.18.0 • [Train: ]

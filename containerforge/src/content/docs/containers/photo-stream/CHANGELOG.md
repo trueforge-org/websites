@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.5.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
-- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)

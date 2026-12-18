@@ -15,7 +15,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update feramance/qbitrr v5.14.11-1 → v5.14.11-2 (#6445) • [`118f608`](https://github.com/trueforge-org/truecharts/commit/118f60867dc233bd39aa02b55d5c457d941f8d02) • [@TrueCharts Bot] (2026-12-15)
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update feramance/qbitrr v5.14.10-1 → v5.14.11-1 (#6309) • [`6f6f3c7`](https://github.com/trueforge-org/truecharts/commit/6f6f3c74f5cf55221744420345470601a861d0d6) • [@TrueCharts Bot] (2026-12-13)
 
 ## 5.14.10 • [Train: ]
