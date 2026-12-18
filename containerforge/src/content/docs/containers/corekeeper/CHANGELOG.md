@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(corekeeper): add corekeeper image (#5641) • [`9e7bd20`](https://github.com/trueforge-org/truecharts/commit/9e7bd20dec1f7e8d31fcd28aca9370392ddc6c24) • [@Kjeld Schouten] (2026-12-11)

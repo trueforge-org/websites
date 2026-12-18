@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.1 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update cloudflare/cloudflared 2026.12.0 → 2026.12.1 (#6571) • [`341f55a`](https://github.com/trueforge-org/truecharts/commit/341f55acc22a0637c08b3c098791507fb4b2ba92) • [@TrueCharts Bot] (2026-12-16)
 
 ## 2026.12.0 • [Train: ]

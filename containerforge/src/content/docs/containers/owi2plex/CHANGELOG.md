@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.1.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update pyyaml 6.0.4 → 6.0.5 (#6444) • [`9e0c235`](https://github.com/trueforge-org/truecharts/commit/9e0c235ad91deab3391738093a4ca6c1cb915042) • [@TrueCharts Bot] (2026-12-16)
 - BREAKING CHANGE(deps): Update click 7.1.2 → 8.5.1 (#6121) • [`9ea0584`](https://github.com/trueforge-org/truecharts/commit/9ea058408f09f61204300f5034d35c6be906bf45) • [@TrueCharts Bot] (2026-12-16)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
