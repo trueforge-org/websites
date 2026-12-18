@@ -2,7 +2,7 @@
 title: node-red
 ---
 
-![Version: 5.0.11](https://img.shields.io/badge/Version-5.0.11-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 5.0.12](https://img.shields.io/badge/Version-5.0.12-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **node-red**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | node-red |
-| Version | 5.0.11 |
+| Version | 5.0.12 |
 | License | Apache--2.0 |
 
 ## Source
