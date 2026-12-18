@@ -2,15 +2,15 @@
 title: llalon-github-backup
 ---
 
-![Version: 12.0.0](https://img.shields.io/badge/Version-12.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
+![Version: 12.0.0](https://img.shields.io/badge/Version-12.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.1.0](https://img.shields.io/badge/AppVersion-0.1.0-informational?style=flat-square)
 
 Automatically backup github repositories on schedule. Allows for custom configuration.
 
 ## Chart Sources
 
 - https://github.com/abusesa/github-backup
+- https://github.com/trueforge-org/containers/tree/main/apps/llalon-github-backup
 - https://github.com/trueforge-org/truecharts/tree/master/charts/stable/llalon-github-backup
-- https://hub.docker.com/r/llalon/github-backup
 
 ## Available Documentation
 
