@@ -2,7 +2,7 @@
 title: tdarr-node
 ---
 
-![Version: 3.13.00](https://img.shields.io/badge/Version-3.13.00-informational?style=flat-square) ![License: LicenseRef--Tdarr--EULA](https://img.shields.io/badge/License-LicenseRef--Tdarr--EULA-informational?style=flat-square)
+![Version: 3.14.00](https://img.shields.io/badge/Version-3.14.00-informational?style=flat-square) ![License: LicenseRef--Tdarr--EULA](https://img.shields.io/badge/License-LicenseRef--Tdarr--EULA-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tdarr-node**, including upstrea
 | Field | Value |
 | --- | --- |
 | App | tdarr-node |
-| Version | 3.13.00 |
+| Version | 3.14.00 |
 | License | LicenseRef--Tdarr--EULA |
 
 ## Source
