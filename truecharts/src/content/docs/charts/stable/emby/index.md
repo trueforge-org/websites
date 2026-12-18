@@ -2,7 +2,7 @@
 title: emby
 ---
 
-![Version: 29.2.2](https://img.shields.io/badge/Version-29.2.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.11.0.26](https://img.shields.io/badge/AppVersion-4.11.0.26-informational?style=flat-square)
+![Version: 29.2.3](https://img.shields.io/badge/Version-29.2.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.11.0.27](https://img.shields.io/badge/AppVersion-4.11.0.27-informational?style=flat-square)
 
 Emby Server is a home media server
 

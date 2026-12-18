@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.2.1 • [Train: stable]
+
+- fix(openwebrxplus): update image docker.io/slechev/openwebrxplus-softmbe 1.2.133 → 1.2.134 (#56962) • [`0159540`](https://github.com/trueforge-org/truecharts/commit/01595408bd87f9757b8e7c5ac7d803af1be077c1) • [@TrueCharts Bot] (2026-12-18)
+
 ## 5.2.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.12.1 → 32.15.0 (#56663) • [`b7d5197`](https://github.com/trueforge-org/truecharts/commit/b7d519794b9646cbdc8507a3562d2faf8e00092b) • [@TrueCharts Bot] (2026-12-13)
