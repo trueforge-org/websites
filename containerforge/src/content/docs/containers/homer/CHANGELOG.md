@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 26.12.2 • [Train: ]
+
+- fix(deps): update homer-dashboard/homer v26.12.1 → v26.12.2 (#6696) • [`d7e57aa`](https://github.com/trueforge-org/truecharts/commit/d7e57aa5cb8a051f2b354852448986f436e8e30d) • [@TrueCharts Bot] (2026-12-18)
+
 ## 26.12.1 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)

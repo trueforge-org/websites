@@ -2,7 +2,7 @@
 title: homer
 ---
 
-![Version: v26.12.1](https://img.shields.io/badge/Version-v26.12.1-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: v26.12.2](https://img.shields.io/badge/Version-v26.12.2-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **homer**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | homer |
-| Version | v26.12.1 |
+| Version | v26.12.2 |
 | License | Apache--2.0 |
 
 ## Source
