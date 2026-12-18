@@ -13,6 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(steamcmd-dep): pin ghcr.io/trueforge-org/steamcmd docker tag digest to cc4726c (#5983) • [`c53ba01`](https://github.com/trueforge-org/truecharts/commit/c53ba01b22dc168d44eed1dc31c3efd036fab88e) • [@TrueCharts Bot] (2026-12-12)
 - feat(craftopia): add craftopia image (#5411) • [`20230ed`](https://github.com/trueforge-org/truecharts/commit/20230ed0ddbd2c8e169f948a78faffe956afd8de) • [@Kjeld Schouten] (2026-12-11)

@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 9.1.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update recyclarr/recyclarr v8.8.1 → v9.1.0 (#6135) • [`cbb4d2a`](https://github.com/trueforge-org/truecharts/commit/cbb4d2a99683ef8ec6fe78a8542e1db68d458278) • [@TrueCharts Bot] (2026-12-16)
 
 ## 8.8.1 • [Train: ]
