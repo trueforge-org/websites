@@ -13,8 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.14.1 • [Train: ]
 
-- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 18f6b6d (#5990) • [`f13605b`](https://github.com/trueforge-org/truecharts/commit/f13605b3c664c4c42dc18a33f36bd634ec8d4088) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update ultimaker/cura 5.14.0 → 5.14.1 (#6100) • [`450bb35`](https://github.com/trueforge-org/truecharts/commit/450bb3595d512c7e0944388e1bc21de04a8ea4e1) • [@TrueCharts Bot] (2026-12-12)
 
