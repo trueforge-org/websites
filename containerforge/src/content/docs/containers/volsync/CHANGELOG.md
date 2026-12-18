@@ -13,9 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.17.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update syncthing/syncthing to v2.2.0 (#6142) • [`6811c86`](https://github.com/trueforge-org/truecharts/commit/6811c86cfb3adc6d88c59653869c157f8bceff6d) • [@TrueCharts Bot] (2026-12-16)
 - fix(deps): update rclone/rclone v1.76.0 → v1.76.1 (#6082) • [`a9b3183`](https://github.com/trueforge-org/truecharts/commit/a9b3183886b093d848be02e78b857c0ec525cb19) • [@TrueCharts Bot] (2026-12-16)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)
 - feat(volsync): add volsync image (#5714) • [`1227044`](https://github.com/trueforge-org/truecharts/commit/1227044740b326fad9c9f88a08c857da83eb124e) • [@Kjeld Schouten] (2026-12-08)
 
@@ -27,9 +27,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 - Merge pull request #22 from trueforge-org/renovate/volsync-docker.io-library-golang-1.x • [`db8a2e3`](https://github.com/trueforge-org/truecharts/commit/db8a2e32ccbc77169fb0ccb157a9851e12a531d2) • [@Kjeld Schouten] (2025-09-30)
 - some more work on standardising default packages • [`87b71b5`](https://github.com/trueforge-org/truecharts/commit/87b71b55f422e1dc67eb7eeca000a2eba876d30f) • [@Kjeld Schouten] (2025-09-29)
 - remove packages already included with base image • [`b306eac`](https://github.com/trueforge-org/truecharts/commit/b306eacc72207652a36ff9ab2e39d17d5e21d28f) • [@Kjeld Schouten] (2025-09-29)
-- move alpine to our base image • [`e0de4fa`](https://github.com/trueforge-org/truecharts/commit/e0de4fa9e042f6db2bfda5f41f2e2e7c35fde35d) • [@Kjeld Schouten] (2025-09-29)
-- Some more work on alpine and docker labels • [`a3532dc`](https://github.com/trueforge-org/truecharts/commit/a3532dcdc8a72895ab27fe2eb6ac3cad10eac116) • [@Kjeld Schouten] (2025-09-29)
 - fix whisparr and volsync • [`84d115a`](https://github.com/trueforge-org/truecharts/commit/84d115a91cd979f657e22a48ca172d1af2001524) • [@Kjeld Schouten] (2025-09-29)
+- Some more work on alpine and docker labels • [`a3532dc`](https://github.com/trueforge-org/truecharts/commit/a3532dcdc8a72895ab27fe2eb6ac3cad10eac116) • [@Kjeld Schouten] (2025-09-29)
+- move alpine to our base image • [`e0de4fa`](https://github.com/trueforge-org/truecharts/commit/e0de4fa9e042f6db2bfda5f41f2e2e7c35fde35d) • [@Kjeld Schouten] (2025-09-29)
 - Change default license and add note about licenses • [`44bc503`](https://github.com/trueforge-org/truecharts/commit/44bc503ecbbd86e59878cd4bd06251f8f64ae5df) • [@Kjeld Schouten] (2025-09-28)
 - Revert &#34;feat: deprecate volsync (#465)&#34; • [`02e80f2`](https://github.com/trueforge-org/truecharts/commit/02e80f2a1826d1973454f178084d15ffc216023d) • [@Kjeld Schouten] (2025-09-28)
 - fix(container): update image ghcr.io/rclone/rclone (1.69.1 → 1.69.2) (#400) • [`9602253`](https://github.com/trueforge-org/truecharts/commit/9602253e48289bad8b8bffbac3173f816f0e7a0a) • [@sticky-gecko[bot]] (2025-05-01)

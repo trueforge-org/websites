@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 32.7.4 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - BREAKING CHANGE(deps): Update org.apache.tomcat:tomcat 9.0.125 → 11.0.30 (#6134) • [`d2aa9aa`](https://github.com/trueforge-org/truecharts/commit/d2aa9aa1cf9ec3a41a6f171627cd22211f2a9252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update org.apache.tomcat:tomcat 9.0.124 → 9.0.125 (#6074) • [`bbb970b`](https://github.com/trueforge-org/truecharts/commit/bbb970bbbd55705734682fe82f470015ee2f2274) • [@TrueCharts Bot] (2026-12-14)
 - chore(java11-dep): update ghcr.io/trueforge-org/java11:11.0.29 docker digest digest to d7d651a (#6006) • [`d4d65f0`](https://github.com/trueforge-org/truecharts/commit/d4d65f018ce72d9fa1609774093cbd7d0352c836) • [@TrueCharts Bot] (2026-12-11)
