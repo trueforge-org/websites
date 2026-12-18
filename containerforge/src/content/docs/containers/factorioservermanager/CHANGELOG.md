@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.11.0 • [Train: ]
+
+- feat(deps): update openfactorioservermanager/factorio-server-manager 0.10.1 → 0.11.0 (#6723) • [`aafce44`](https://github.com/trueforge-org/truecharts/commit/aafce44698a46fd2f019b6d4828ad8140cfe3b59) • [@TrueCharts Bot] (2026-12-18)
+
 ## 0.10.1 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
