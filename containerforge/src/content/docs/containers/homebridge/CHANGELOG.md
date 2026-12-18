@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.30 • [Train: ]
+
+- fix(deps): update homebridge/homebridge-apt-pkg v2.0.29 → v2.0.30 (#6707) • [`1af810a`](https://github.com/trueforge-org/truecharts/commit/1af810a929feb57ae662497208c58bd35e8d7e12) • [@TrueCharts Bot] (2026-12-18)
+
 ## 2.0.29 • [Train: ]
 
 - BREAKING CHANGE(deps): Update homebridge/homebridge-apt-pkg v1.8.22 → v2.0.29 (#6126) • [`66f55b5`](https://github.com/trueforge-org/truecharts/commit/66f55b55381cae52439ef1e80900c7f0118929aa) • [@TrueCharts Bot] (2026-12-14)

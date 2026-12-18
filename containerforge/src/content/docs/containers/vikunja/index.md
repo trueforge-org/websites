@@ -2,7 +2,7 @@
 title: vikunja
 ---
 
-![Version: 2.8.0](https://img.shields.io/badge/Version-2.8.0-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 2.9.1](https://img.shields.io/badge/Version-2.9.1-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **vikunja**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | vikunja |
-| Version | 2.8.0 |
+| Version | 2.9.1 |
 | License | AGPL--3.0--or--later |
 
 ## Source
