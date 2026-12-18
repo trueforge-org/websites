@@ -2,7 +2,7 @@
 title: solidping
 ---
 
-![Version: 0.70.0](https://img.shields.io/badge/Version-0.70.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
+![Version: 0.71.0](https://img.shields.io/badge/Version-0.71.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **solidping**, including upstream
 | Field | Value |
 | --- | --- |
 | App | solidping |
-| Version | 0.70.0 |
+| Version | 0.71.0 |
 | License | AGPL--3.0 |
 
 ## Source

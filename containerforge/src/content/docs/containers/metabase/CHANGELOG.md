@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.66.1 • [Train: ]
 
-- fix(metabase): only track open-source v0.x releases (#6131) • [`55eea0c`](https://github.com/trueforge-org/truecharts/commit/55eea0c8e334abc258ccf1c52a71bb3121a77f5e) • [@TrueCharts Bot] (2026-12-16)
 - feat(deps): update metabase/metabase v0.65.10 → v0.66.1 (#6515) • [`2e13f60`](https://github.com/trueforge-org/truecharts/commit/2e13f60c6d5c9f4a8afdb1a91d9e8d5c8dff6d82) • [@TrueCharts Bot] (2026-12-16)
+- fix(metabase): only track open-source v0.x releases (#6131) • [`55eea0c`](https://github.com/trueforge-org/truecharts/commit/55eea0c8e334abc258ccf1c52a71bb3121a77f5e) • [@TrueCharts Bot] (2026-12-16)
 
 ## 0.65.10 • [Train: ]
 
