@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.1.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update fritz-exporter 4.0.3 → 4.1.0 (#6497) • [`5e4bbc9`](https://github.com/trueforge-org/truecharts/commit/5e4bbc9a4bd9d3c36750b880e4bb8173cab079a4) • [@TrueCharts Bot] (2026-12-16)
 
 ## 4.0.3 • [Train: ]

@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 9.2.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(digikam): add digikam image (#5845) • [`ebca7c8`](https://github.com/trueforge-org/truecharts/commit/ebca7c80da604ba4c058f6f4f9752886bfc79063) • [@Kjeld Schouten] (2026-12-11)
