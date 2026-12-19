@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.215.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update ronivay/xen-orchestra docker tag 5.214.1 → 5.215.0 (#6281) • [`967016f`](https://github.com/trueforge-org/truecharts/commit/967016f51ccc696217bd95b7d393f9e114686a63) • [@TrueCharts Bot] (2026-12-16)
 
 ## 5.214.1 • [Train: ]
