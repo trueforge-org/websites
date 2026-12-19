@@ -2,7 +2,7 @@
 title: wekan
 ---
 
-![Version: 28.21.0](https://img.shields.io/badge/Version-28.21.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 13.72.0](https://img.shields.io/badge/AppVersion-13.72.0-informational?style=flat-square)
+![Version: 28.22.0](https://img.shields.io/badge/Version-28.22.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 13.73.0](https://img.shields.io/badge/AppVersion-13.73.0-informational?style=flat-square)
 
 WeKan - Open Source kanban
 
