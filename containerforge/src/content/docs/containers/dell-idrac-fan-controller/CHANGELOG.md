@@ -18,7 +18,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 1.115.0 • [Train: ]
 
 - feat(deps): update tigerblue77/dell_idrac_fan_controller_docker v1.114 → v1.115 (#6601) • [`d51a6fb`](https://github.com/trueforge-org/truecharts/commit/d51a6fba271cc3c9b9c8782eb8f9fd4cbd22ac6c) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 
 ## 1.114.0 • [Train: ]
 
@@ -38,5 +37,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.108.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(dell-idrac-fan-controller): add dell-idrac-fan-controller image (#5423) • [`4baa5b9`](https://github.com/trueforge-org/truecharts/commit/4baa5b98894e34009805162bbecf56cb13b4cd37) • [@Kjeld Schouten] (2026-12-08)

@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.12.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update unpoller/unpoller v5.10.2 → v5.12.0 (#6232) • [`5542373`](https://github.com/trueforge-org/truecharts/commit/55423730527841c47df47380d28d6701713736d8) • [@TrueCharts Bot] (2026-12-12)
 
 ## 5.10.2 • [Train: ]

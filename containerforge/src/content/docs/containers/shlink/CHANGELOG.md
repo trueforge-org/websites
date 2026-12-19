@@ -13,7 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.2.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update roadrunner-server/roadrunner v3.4.0 → v3.5.0 (#6481) • [`45b8162`](https://github.com/trueforge-org/truecharts/commit/45b8162d272730e54733ba5273b866471475c069) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update shlinkio/shlink v5.1.9 → v5.2.0 (#6248) • [`d28130c`](https://github.com/trueforge-org/truecharts/commit/d28130cfe728f7572c853746adfe082e4942590d) • [@TrueCharts Bot] (2026-12-14)
 

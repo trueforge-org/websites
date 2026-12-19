@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.3.1 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update blender/blender v5.3.0 → v5.3.1 (#6015) • [`725d2b4`](https://github.com/trueforge-org/truecharts/commit/725d2b4c4d353f26924d47f1d57bc7abb36da77b) • [@TrueCharts Bot] (2026-12-14)
 
 ## 5.3.0 • [Train: ]

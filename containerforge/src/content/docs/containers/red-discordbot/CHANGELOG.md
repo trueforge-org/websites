@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.5.26 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update red-discordbot 3.5.25 → 3.5.26 (#6446) • [`8d84e84`](https://github.com/trueforge-org/truecharts/commit/8d84e84c81e8e1ffe7d0c921635b4ef5de257d89) • [@TrueCharts Bot] (2026-12-15)
 
 ## 3.5.25 • [Train: ]

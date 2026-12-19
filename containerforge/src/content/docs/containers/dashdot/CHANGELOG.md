@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 7.0.0 • [Train: ]
 
 - BREAKING CHANGE(deps): Update MauriceNino/dashdot v6.3.4 → v7.0.0 (#6608) • [`9f83e21`](https://github.com/trueforge-org/truecharts/commit/9f83e2150d97cdb2024a5ccf033ff3473736187f) • [@TrueCharts Bot] (2026-12-17)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 
 ## 6.3.4 • [Train: ]
 
