@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.10.1 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update notifiarr/notifiarr v0.10.0 → v0.10.1 (#6319) • [`def84ff`](https://github.com/trueforge-org/truecharts/commit/def84ff1add6f84d2c88c604bcff9e0d6f9c5e84) • [@TrueCharts Bot] (2026-12-16)
 
 ## 0.10.0 • [Train: ]

@@ -11,20 +11,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
-## 2026.12.17 • [Train: ]
-
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
-- feat(webtop): add webtop image (#5942) • [`346f711`](https://github.com/trueforge-org/truecharts/commit/346f71166696670449a3406ebeb40045b0402d43) • [@Kjeld Schouten] (2026-12-08)
-
-## 2026.12.16 • [Train: ]
-
-- feat(webtop): add webtop image (#5942) • [`346f711`](https://github.com/trueforge-org/truecharts/commit/346f71166696670449a3406ebeb40045b0402d43) • [@Kjeld Schouten] (2026-12-08)
-
-## 2026.12.15 • [Train: ]
+## 2026.12.19 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
-- feat(webtop): add webtop image (#5942) • [`346f711`](https://github.com/trueforge-org/truecharts/commit/346f71166696670449a3406ebeb40045b0402d43) • [@Kjeld Schouten] (2026-12-08)
-
-## 2026.12.14 • [Train: ]
-
 - feat(webtop): add webtop image (#5942) • [`346f711`](https://github.com/trueforge-org/truecharts/commit/346f71166696670449a3406ebeb40045b0402d43) • [@Kjeld Schouten] (2026-12-08)
