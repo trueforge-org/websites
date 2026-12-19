@@ -11,14 +11,16 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.18.3 • [Train: ]
+
+- fix(deps): update jeessy2/ddns-go v6.18.2 → v6.18.3 (#6761) • [`ee37f85`](https://github.com/trueforge-org/truecharts/commit/ee37f8561054f79a5abf826d993cef262878ad22) • [@TrueCharts Bot] (2026-12-19)
+
 ## 6.18.2 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update jeessy2/ddns-go v6.18.0 → v6.18.2 (#6053) • [`1fb8209`](https://github.com/trueforge-org/truecharts/commit/1fb8209eb169f3db0810ca7cd0545a6f80630aaa) • [@TrueCharts Bot] (2026-12-15)
 
 ## 6.18.0 • [Train: ]
 
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)

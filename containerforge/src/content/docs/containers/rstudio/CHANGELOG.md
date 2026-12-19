@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.11.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(rstudio): add rstudio image (#5907) • [`87785f1`](https://github.com/trueforge-org/truecharts/commit/87785f1302cca54da80646d26068dec27634ff0e) • [@Kjeld Schouten] (2026-12-08)
