@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.39.0 • [Train: ]
+
+- feat(deps): update fluidd-core/fluidd v1.38.2 → v1.39.0 (#6760) • [`b125e2d`](https://github.com/trueforge-org/truecharts/commit/b125e2d43860ed63d19c43461f4fb8eaddec533a) • [@TrueCharts Bot] (2026-12-19)
+
 ## 1.38.2 • [Train: ]
 
 - fix(deps): update fluidd-core/fluidd v1.38.1 → v1.38.2 (#6157) • [`09a6d5d`](https://github.com/trueforge-org/truecharts/commit/09a6d5db3755e613e9c1165cb57f9d79b334547d) • [@TrueCharts Bot] (2026-12-14)

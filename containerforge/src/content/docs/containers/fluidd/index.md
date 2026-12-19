@@ -2,7 +2,7 @@
 title: fluidd
 ---
 
-![Version: 1.38.2](https://img.shields.io/badge/Version-1.38.2-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: 1.39.0](https://img.shields.io/badge/Version-1.39.0-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **fluidd**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | fluidd |
-| Version | 1.38.2 |
+| Version | 1.39.0 |
 | License | GPL--3.0--only |
 
 ## Source
