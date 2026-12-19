@@ -13,6 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 7.1.5 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(wordpress): fix build failures from CI logs • [`b391fbd`](https://github.com/trueforge-org/truecharts/commit/b391fbd78e18985f8f3a514c2fe58188cce401ca) • [@Kjeld Schouten] (2026-12-02)

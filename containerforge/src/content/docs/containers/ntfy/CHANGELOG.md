@@ -13,6 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.38.4 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update binwiederhier/ntfy v2.38.3 → v2.38.4 (#6013) • [`3455056`](https://github.com/trueforge-org/truecharts/commit/345505640617db0289aa3878f6f1b32b1254d818) • [@TrueCharts Bot] (2026-12-11)
