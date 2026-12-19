@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.12 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update doublecmd/doublecmd v1.2.11 → v1.2.12 (#6263) • [`c22fe06`](https://github.com/trueforge-org/truecharts/commit/c22fe0648d16caa8a901e9bec7b7ec57c407a4b5) • [@TrueCharts Bot] (2026-12-12)
 
 ## 1.2.11 • [Train: ]

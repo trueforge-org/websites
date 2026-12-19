@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.27.2 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(protonmail-bridge): add protonmail-bridge image (#6412) • [`76d21f5`](https://github.com/trueforge-org/truecharts/commit/76d21f5de5268def9e71ed6c426d89692c0192c6) • [@Kjeld Schouten] (2026-12-15)

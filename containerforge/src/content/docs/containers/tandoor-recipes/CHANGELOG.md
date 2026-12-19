@@ -11,6 +11,11 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.7.10 • [Train: ]
+
+- fix(deps): update tandoorrecipes/recipes 2.7.9 → 2.7.10 (#6744) • [`51bb303`](https://github.com/trueforge-org/truecharts/commit/51bb303a3ad09719513bbac9fb1a373c07de7da2) • [@TrueCharts Bot] (2026-12-19)
+
 ## 2.7.9 • [Train: ]
 
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(tandoor-recipes): add tandoor-recipes image (#6425) • [`ab34fd1`](https://github.com/trueforge-org/truecharts/commit/ab34fd1e59636a1bcea0f32b772c9106e65f627c) • [@Kjeld Schouten] (2026-12-15)

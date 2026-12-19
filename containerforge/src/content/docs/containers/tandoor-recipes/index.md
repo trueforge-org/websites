@@ -2,7 +2,7 @@
 title: tandoor-recipes
 ---
 
-![Version: 2.7.9](https://img.shields.io/badge/Version-2.7.9-informational?style=flat-square) ![License: NOASSERTION](https://img.shields.io/badge/License-NOASSERTION-informational?style=flat-square)
+![Version: 2.7.10](https://img.shields.io/badge/Version-2.7.10-informational?style=flat-square) ![License: NOASSERTION](https://img.shields.io/badge/License-NOASSERTION-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tandoor-recipes**, including up
 | Field | Value |
 | --- | --- |
 | App | tandoor-recipes |
-| Version | 2.7.9 |
+| Version | 2.7.10 |
 | License | NOASSERTION |
 
 ## Source

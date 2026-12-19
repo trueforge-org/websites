@@ -14,4 +14,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 8.7.1 • [Train: ]
 
 - chore(deps): update docker.io/library/golang:1.27.5-trixie docker digest digest to 261318a (#6739) • [`7f86d4d`](https://github.com/trueforge-org/truecharts/commit/7f86d4d018256b9f1a3ab168f324e8a6be93e8be) • [@TrueCharts Bot] (2026-12-19)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)

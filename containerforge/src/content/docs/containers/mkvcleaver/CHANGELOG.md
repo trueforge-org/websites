@@ -13,6 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 802.0.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update jlesage/mkvcleaver docker tag v26.11.2 → v26.12.1 (#6199) • [`1f60ae3`](https://github.com/trueforge-org/truecharts/commit/1f60ae3558f141c210596579dd2c73b151822fb8) • [@TrueCharts Bot] (2026-12-12)
 - feat(mkvcleaver): add mkvcleaver image (#5888) • [`03cd65f`](https://github.com/trueforge-org/truecharts/commit/03cd65f35770d23de5b64b64a9e39ce8d98fd440) • [@Kjeld Schouten] (2026-12-11)

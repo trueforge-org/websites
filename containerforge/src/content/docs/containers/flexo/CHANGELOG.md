@@ -14,4 +14,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 1.6.14 • [Train: ]
 
 - feat(flexo): add flexo image (#6385) • [`99b93f3`](https://github.com/trueforge-org/truecharts/commit/99b93f374b5039c592160bbcae39126bfb8598d4) • [@Kjeld Schouten] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
