@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.16.0 • [Train: ]
 
-- feat(deps): update homarr-labs/homarr v2.15.0 → v2.16.0 (#6190) • [`6dc360a`](https://github.com/trueforge-org/truecharts/commit/6dc360aeb64c1716b23f5620ddfb74e6467e7086) • [@TrueCharts Bot] (2026-12-15)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
+- feat(deps): update homarr-labs/homarr v2.15.0 → v2.16.0 (#6190) • [`6dc360a`](https://github.com/trueforge-org/truecharts/commit/6dc360aeb64c1716b23f5620ddfb74e6467e7086) • [@TrueCharts Bot] (2026-12-15)
 
 ## 2.15.0 • [Train: ]
 
