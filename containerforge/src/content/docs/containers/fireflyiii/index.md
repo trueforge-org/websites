@@ -2,7 +2,7 @@
 title: fireflyiii
 ---
 
-![Version: 6.7.21](https://img.shields.io/badge/Version-6.7.21-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 6.7.22](https://img.shields.io/badge/Version-6.7.22-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **fireflyiii**, including upstrea
 | Field | Value |
 | --- | --- |
 | App | fireflyiii |
-| Version | 6.7.21 |
+| Version | 6.7.22 |
 | License | AGPL--3.0--only |
 
 ## Source

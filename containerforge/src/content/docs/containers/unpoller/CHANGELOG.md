@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.12.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update unpoller/unpoller v5.10.2 → v5.12.0 (#6232) • [`5542373`](https://github.com/trueforge-org/truecharts/commit/55423730527841c47df47380d28d6701713736d8) • [@TrueCharts Bot] (2026-12-12)
 
 ## 5.10.2 • [Train: ]
