@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 7.6.0 • [Train: ]
+
+- feat(deps): update timothepoznanski/poznote 7.5.0 → 7.6.0 (#6751) • [`e21fecc`](https://github.com/trueforge-org/truecharts/commit/e21fecc28f3358948145d34b57529b0ca131bfd4) • [@TrueCharts Bot] (2026-12-19)
+
 ## 7.5.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
