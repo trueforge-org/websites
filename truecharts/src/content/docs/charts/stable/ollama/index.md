@@ -2,7 +2,7 @@
 title: ollama
 ---
 
-![Version: 11.2.6](https://img.shields.io/badge/Version-11.2.6-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.40.24](https://img.shields.io/badge/AppVersion-0.40.24-informational?style=flat-square)
+![Version: 11.2.8](https://img.shields.io/badge/Version-11.2.8-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.40.25](https://img.shields.io/badge/AppVersion-0.40.25-informational?style=flat-square)
 
 Get up and running with large language models locally.
 
