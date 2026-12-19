@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.38.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update 0xerr0r/blocky v0.37.0 → v0.38.0 (#6107) • [`a46cdaf`](https://github.com/trueforge-org/truecharts/commit/a46cdafcd176ada1d7109581437aa7c34a0e361d) • [@TrueCharts Bot] (2026-12-16)
 
 ## 0.37.0 • [Train: ]

@@ -14,3 +14,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 26.4.7 • [Train: ]
 
 - fix(deps): update docker.io/collabora/code docker tag 26.04.6.2.1 → 26.04.7.1.1 (#6695) • [`1e8f05d`](https://github.com/trueforge-org/truecharts/commit/1e8f05d245b16f69ca240aeb0eabe41a346970d7) • [@TrueCharts Bot] (2026-12-18)
+
+## 26.4.6 • [Train: ]
+
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
