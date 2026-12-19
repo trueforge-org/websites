@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.3 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update photostructure 2026.10.3 → 2026.12.3 (#6213) • [`a34ebcd`](https://github.com/trueforge-org/truecharts/commit/a34ebcdc5536d8ff1411642aeddd56918aebca17) • [@TrueCharts Bot] (2026-12-12)
 
 ## 2026.10.3 • [Train: ]
