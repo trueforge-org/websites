@@ -13,7 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2025.0.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update lexiforest/curl-impersonate v1.5.6 → v2.4.2 (#6128) • [`03363e4`](https://github.com/trueforge-org/truecharts/commit/03363e452b898c366331edb6e5b3095571fb5fe8) • [@TrueCharts Bot] (2026-12-16)
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(rss-bridge): add rss-bridge image (#5684) • [`de8172a`](https://github.com/trueforge-org/truecharts/commit/de8172a25997352daa7f1a4e2a12184ed929d36f) • [@Kjeld Schouten] (2026-12-11)

@@ -13,11 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.0.15 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
-- Update default VERSION to 0.0.15 • [`99215ce`](https://github.com/trueforge-org/truecharts/commit/99215ce6bb430290717adac3f8cbd86b2e4bece4) • [@Kjeld Schouten] (2026-12-17)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
+- Update default VERSION to 0.0.15 • [`99215ce`](https://github.com/trueforge-org/truecharts/commit/99215ce6bb430290717adac3f8cbd86b2e4bece4) • [@Kjeld Schouten] (2026-12-17)
 
 ## 0.0.14 • [Train: ]
 
@@ -41,6 +38,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.0.9 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - update dexafix • [`698f1a7`](https://github.com/trueforge-org/truecharts/commit/698f1a78d85aa70f0cec99c981e43ddd13c88fd5) • [@Kjeld Schouten] (2026-12-08)
 
 ## 0.0.8 • [Train: ]
@@ -83,14 +81,14 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.0.1 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to f5810a8 (#4657) • [`0096adc`](https://github.com/trueforge-org/truecharts/commit/0096adcca624c6f05e77a2da00e1db28d80486b9) • [@TrueCharts Bot] (2026-11-12)
-- some tweaks to dexafix container • [`17fdef0`](https://github.com/trueforge-org/truecharts/commit/17fdef0ff5e3c4b2b5f9fe6570c66bd1c409df0f) • [@Kjeld Schouten] (2026-11-10)
+- fixups • [`06ec505`](https://github.com/trueforge-org/truecharts/commit/06ec50590f94a18cadac2f090e75f84a17084041) • [@Kjeld Schouten] (2026-11-10)
 - Add dexafix container • [`21f54ff`](https://github.com/trueforge-org/truecharts/commit/21f54ff06a8373a67c732295df7a03e072c34872) • [@Kjeld Schouten] (2026-11-10)
+- fix typo in dexafix • [`455d2bd`](https://github.com/trueforge-org/truecharts/commit/455d2bdcedb41dddee5d0518f5eb6fc8d1952601) • [@Kjeld Schouten] (2026-11-10)
 - fix another stupid mistake • [`975f7d0`](https://github.com/trueforge-org/truecharts/commit/975f7d0d1e7596808aae491464f2e59359fba45e) • [@Kjeld Schouten] (2026-11-10)
-- fix url • [`b82943b`](https://github.com/trueforge-org/truecharts/commit/b82943be5804c349dd9228dffdb9b542f4ce25b2) • [@Kjeld Schouten] (2026-11-10)
+- fix wrong dexafix path • [`02af18d`](https://github.com/trueforge-org/truecharts/commit/02af18dea9876a521eb3827bb1ab650860e176c2) • [@Kjeld Schouten] (2026-11-10)
 - fix executable fetching • [`046e465`](https://github.com/trueforge-org/truecharts/commit/046e465acc5b4a011c960756beedef1d8d3aeb3b) • [@Kjeld Schouten] (2026-11-10)
+- some tweaks to dexafix container • [`17fdef0`](https://github.com/trueforge-org/truecharts/commit/17fdef0ff5e3c4b2b5f9fe6570c66bd1c409df0f) • [@Kjeld Schouten] (2026-11-10)
 - get the right fucking binary for dexafix • [`1fbe62d`](https://github.com/trueforge-org/truecharts/commit/1fbe62dcae6317b16cd928c4dca94afb75e8b5b1) • [@Kjeld Schouten] (2026-11-10)
 - fix stupid mistake • [`20ffacb`](https://github.com/trueforge-org/truecharts/commit/20ffacb7a8d91b78cfd46976ac07f074423092fb) • [@Kjeld Schouten] (2026-11-10)
-- fix typo in dexafix • [`455d2bd`](https://github.com/trueforge-org/truecharts/commit/455d2bdcedb41dddee5d0518f5eb6fc8d1952601) • [@Kjeld Schouten] (2026-11-10)
 - fix copy error • [`8983932`](https://github.com/trueforge-org/truecharts/commit/89839320237c6dc689c0bfb5790aeaa64dea2b66) • [@Kjeld Schouten] (2026-11-10)
-- fix wrong dexafix path • [`02af18d`](https://github.com/trueforge-org/truecharts/commit/02af18dea9876a521eb3827bb1ab650860e176c2) • [@Kjeld Schouten] (2026-11-10)
-- fixups • [`06ec505`](https://github.com/trueforge-org/truecharts/commit/06ec50590f94a18cadac2f090e75f84a17084041) • [@Kjeld Schouten] (2026-11-10)
+- fix url • [`b82943b`](https://github.com/trueforge-org/truecharts/commit/b82943be5804c349dd9228dffdb9b542f4ce25b2) • [@Kjeld Schouten] (2026-11-10)
