@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.4.0 • [Train: stable]
+
+- feat(pocket-id): update image ghcr.io/pocket-id/pocket-id v3.2.0 → v3.3.0 (#57026) • [`68b1ca8`](https://github.com/trueforge-org/truecharts/commit/68b1ca859b90f675374c76a479414193b8f723db) • [@TrueCharts Bot] (2026-12-20)
+
 ## 4.3.0 • [Train: stable]
 
 - feat(pocket-id): update image ghcr.io/pocket-id/pocket-id v3.1.0 → v3.2.0 (#56820) • [`fb39e52`](https://github.com/trueforge-org/truecharts/commit/fb39e52de1d2df6d91d57aedf217acd53d9d8241) • [@TrueCharts Bot] (2026-12-16)
