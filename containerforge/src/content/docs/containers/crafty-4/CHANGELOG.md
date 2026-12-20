@@ -13,5 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.11.2 • [Train: ]
 
-- fix(deps): update crafty-controller/crafty-4 v4.11.1 → v4.11.2 (#6576) • [`e66b860`](https://github.com/trueforge-org/truecharts/commit/e66b860a71c51522360b431971b9b834e4917efd) • [@TrueCharts Bot] (2026-12-17)
 - chore(java21-dep): update ghcr.io/trueforge-org/java21:21.0.8 docker digest digest to 74ff0a3 (#6648) • [`c812c37`](https://github.com/trueforge-org/truecharts/commit/c812c37a56c3cd57510d780a24646da3a385f459) • [@TrueCharts Bot] (2026-12-17)
+- fix(deps): update crafty-controller/crafty-4 v4.11.1 → v4.11.2 (#6576) • [`e66b860`](https://github.com/trueforge-org/truecharts/commit/e66b860a71c51522360b431971b9b834e4917efd) • [@TrueCharts Bot] (2026-12-17)

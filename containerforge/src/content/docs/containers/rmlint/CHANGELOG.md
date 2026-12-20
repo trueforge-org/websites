@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.10.2 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(rmlint): actually disable Renovate tracking of sahib/rmlint (#6538) • [`f4e7ae7`](https://github.com/trueforge-org/truecharts/commit/f4e7ae764b7384f972f2de0269ac789b2af6edb5) • [@TrueForge Maintainer] (2026-12-16)

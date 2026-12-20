@@ -14,5 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.4.0 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to e02c02a (#6007) • [`d5d3a2d`](https://github.com/trueforge-org/truecharts/commit/d5d3a2d74801f85ff85eb7e0524e2570379db51e) • [@TrueCharts Bot] (2026-12-15)
 - feat(booklore): add booklore image (#5633) • [`19272f2`](https://github.com/trueforge-org/truecharts/commit/19272f21260912da427876a477e366877d4bec07) • [@Kjeld Schouten] (2026-12-08)

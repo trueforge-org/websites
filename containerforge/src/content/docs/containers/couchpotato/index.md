@@ -2,7 +2,7 @@
 title: couchpotato
 ---
 
-![Version: 3.312.0](https://img.shields.io/badge/Version-3.312.0-informational?style=flat-square) ![License: GPL--3.0--or--later](https://img.shields.io/badge/License-GPL--3.0--or--later-informational?style=flat-square)
+![Version: 3.324.0](https://img.shields.io/badge/Version-3.324.0-informational?style=flat-square) ![License: GPL--3.0--or--later](https://img.shields.io/badge/License-GPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **couchpotato**, including upstre
 | Field | Value |
 | --- | --- |
 | App | couchpotato |
-| Version | 3.312.0 |
+| Version | 3.324.0 |
 | License | GPL--3.0--or--later |
 
 ## Source

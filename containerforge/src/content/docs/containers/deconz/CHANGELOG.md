@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.33.2 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deconz): add deconz image (#6378) • [`05f27c0`](https://github.com/trueforge-org/truecharts/commit/05f27c0afda060ad4bbb2c2e4adf6fec9961eabd) • [@Kjeld Schouten] (2026-12-15)

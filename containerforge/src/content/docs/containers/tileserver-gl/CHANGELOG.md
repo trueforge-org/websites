@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.8.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update tileserver-gl 5.7.0 → 5.8.0 (#6512) • [`05d1428`](https://github.com/trueforge-org/truecharts/commit/05d142814a0b2313fb532d9c722f5bb6c9acd188) • [@TrueCharts Bot] (2026-12-16)
 
 ## 5.7.0 • [Train: ]

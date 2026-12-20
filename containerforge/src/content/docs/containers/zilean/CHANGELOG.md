@@ -13,5 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.5.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - BREAKING CHANGE(deps): Update mcr.microsoft.com/dotnet/sdk Docker tag (#6129) • [`0453a9d`](https://github.com/trueforge-org/truecharts/commit/0453a9d08eba4ff8bd4359eb78df1deefc0dbfe4) • [@TrueCharts Bot] (2026-12-16)
 - feat(zilean): add zilean image (#5838) • [`6c24557`](https://github.com/trueforge-org/truecharts/commit/6c24557f659324bce220686dbeedc85125151725) • [@Kjeld Schouten] (2026-12-11)

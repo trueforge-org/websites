@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 7.6.3 • [Train: ]
+
+- fix(deps): update timothepoznanski/poznote 7.6.2 → 7.6.3 (#6792) • [`aee4e50`](https://github.com/trueforge-org/truecharts/commit/aee4e5058a6ddc4a4e807b1f67961d302ba7d305) • [@TrueCharts Bot] (2026-12-20)
+
 ## 7.6.2 • [Train: ]
 
 - fix(deps): update timothepoznanski/poznote 7.6.1 → 7.6.2 (#6780) • [`bc22148`](https://github.com/trueforge-org/truecharts/commit/bc22148d18aec7a552a772fdb370a1ea256b9ed5) • [@TrueCharts Bot] (2026-12-19)
@@ -25,4 +29,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 7.5.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update timothepoznanski/poznote 7.4.0 → 7.5.0 (#6498) • [`262315e`](https://github.com/trueforge-org/truecharts/commit/262315e0d186c3c3886650a255e88706f2dcd5e1) • [@TrueCharts Bot] (2026-12-15)
