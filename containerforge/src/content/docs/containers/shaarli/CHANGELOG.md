@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.16.12 • [Train: ]
+
+- fix(deps): update shaarli/shaarli v0.16.11 → v0.16.12 (#6755) • [`f3e3068`](https://github.com/trueforge-org/truecharts/commit/f3e306880969641fa67f2a2caa8f2d87d0783143) • [@TrueCharts Bot] (2026-12-20)
+
 ## 0.16.11 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)

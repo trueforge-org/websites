@@ -2,7 +2,7 @@
 title: shaarli
 ---
 
-![Version: 0.16.11](https://img.shields.io/badge/Version-0.16.11-informational?style=flat-square) ![License: Zlib](https://img.shields.io/badge/License-Zlib-informational?style=flat-square)
+![Version: 0.16.12](https://img.shields.io/badge/Version-0.16.12-informational?style=flat-square) ![License: Zlib](https://img.shields.io/badge/License-Zlib-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **shaarli**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | shaarli |
-| Version | 0.16.11 |
+| Version | 0.16.12 |
 | License | Zlib |
 
 ## Source
