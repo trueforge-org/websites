@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.40.25 • [Train: ]
+
+- fix(deps): update ollama/ollama v0.40.24 → v0.40.25 (#6779) • [`971d733`](https://github.com/trueforge-org/truecharts/commit/971d7337be5445fe3c8837605f78744598eb41b3) • [@TrueCharts Bot] (2026-12-20)
+
 ## 0.40.24 • [Train: ]
 
 - fix(deps): update ollama/ollama v0.40.23 → v0.40.24 (#6688) • [`3833dd2`](https://github.com/trueforge-org/truecharts/commit/3833dd2ab6c5dfc93ef29535900b793d350d73ff) • [@TrueCharts Bot] (2026-12-18)

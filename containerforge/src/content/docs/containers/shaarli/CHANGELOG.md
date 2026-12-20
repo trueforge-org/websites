@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.16.12 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update shaarli/shaarli v0.16.11 → v0.16.12 (#6755) • [`f3e3068`](https://github.com/trueforge-org/truecharts/commit/f3e306880969641fa67f2a2caa8f2d87d0783143) • [@TrueCharts Bot] (2026-12-20)
 
 ## 0.16.11 • [Train: ]
