@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.3.0 • [Train: ]
+
+- feat(deps): update pocket-id/pocket-id v3.2.0 → v3.3.0 (#6802) • [`8b741e2`](https://github.com/trueforge-org/truecharts/commit/8b741e2f0b34bb6d84ed3dc270f214127bd4a506) • [@TrueCharts Bot] (2026-12-20)
+
 ## 3.2.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
