@@ -2,7 +2,7 @@
 title: watcharr
 ---
 
-![Version: 4.6.0](https://img.shields.io/badge/Version-4.6.0-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
+![Version: 4.6.1](https://img.shields.io/badge/Version-4.6.1-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **watcharr**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | watcharr |
-| Version | 4.6.0 |
+| Version | 4.6.1 |
 | License | GPL--3.0 |
 
 ## Source

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.6.1 • [Train: ]
+
+- fix(deps): update sbondco/watcharr v4.6.0 → v4.6.1 (#6804) • [`2987901`](https://github.com/trueforge-org/truecharts/commit/2987901fbea130a36b60f2c1290c4590ff4f7ff3) • [@TrueCharts Bot] (2026-12-20)
+
 ## 4.6.0 • [Train: ]
 
 - feat(deps): update sbondco/watcharr v4.5.1 → v4.6.0 (#6787) • [`66d607c`](https://github.com/trueforge-org/truecharts/commit/66d607c8de8a4a91f4627ba8ed640d8799a66a41) • [@TrueCharts Bot] (2026-12-20)
