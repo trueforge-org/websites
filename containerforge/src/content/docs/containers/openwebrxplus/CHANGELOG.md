@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.133 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update slechev/openwebrxplus-softmbe docker tag 1.2.132 → 1.2.133 (#6093) • [`e2e62bf`](https://github.com/trueforge-org/truecharts/commit/e2e62bfdf2ff58f0abc6e7fd5e1ed1c0761b0e4d) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.2.132 • [Train: ]

@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(americasarmy-pg): add americasarmy-pg image (#5388) • [`9affac2`](https://github.com/trueforge-org/truecharts/commit/9affac26ef0423e0786976c7f5163ad26106cb1b) • [@Kjeld Schouten] (2026-12-08)

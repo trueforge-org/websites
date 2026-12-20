@@ -11,12 +11,17 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.5.0 • [Train: ]
+
+- feat(deps): update libredb/libredb-studio 2.4.0 → 2.5.0 (#6796) • [`fce5e85`](https://github.com/trueforge-org/truecharts/commit/fce5e8540a87b666b3c144cc5a578e790641314e) • [@TrueCharts Bot] (2026-12-20)
+
 ## 2.4.0 • [Train: ]
 
 - feat(deps): update libredb/libredb-studio 2.3.0 → 2.4.0 (#6724) • [`b3059bd`](https://github.com/trueforge-org/truecharts/commit/b3059bd96a3b0dc8cd35df5b5847861e1953a570) • [@TrueCharts Bot] (2026-12-19)
 
 ## 2.3.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update libredb/libredb-studio 2.2.0 → 2.3.0 (#6507) • [`63b1dbe`](https://github.com/trueforge-org/truecharts/commit/63b1dbe38cc4ee4fcdd6ccc4f9839e992f257b3f) • [@TrueCharts Bot] (2026-12-16)
 
 ## 2.2.0 • [Train: ]
@@ -25,4 +30,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.1.0 • [Train: ]
 
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update libredb/libredb-studio 2.0.0 → 2.1.0 (#6468) • [`974325b`](https://github.com/trueforge-org/truecharts/commit/974325b323441b89d8e6077be80bbbd697100d96) • [@TrueCharts Bot] (2026-12-15)
