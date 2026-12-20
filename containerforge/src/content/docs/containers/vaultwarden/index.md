@@ -2,7 +2,7 @@
 title: vaultwarden
 ---
 
-![Version: 1.37.5](https://img.shields.io/badge/Version-1.37.5-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
+![Version: 1.38.0](https://img.shields.io/badge/Version-1.38.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **vaultwarden**, including upstre
 | Field | Value |
 | --- | --- |
 | App | vaultwarden |
-| Version | 1.37.5 |
+| Version | 1.38.0 |
 | License | AGPL--3.0 |
 
 ## Source

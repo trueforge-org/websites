@@ -25,8 +25,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.25.204 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update jackett/jackett v0.25.188 → v0.25.204 (#6592) • [`b818735`](https://github.com/trueforge-org/truecharts/commit/b818735d835978db6915a284fff1c8cb3802ff01) • [@TrueCharts Bot] (2026-12-17)
 
 ## 0.25.188 • [Train: ]
@@ -51,8 +49,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.25.136 • [Train: ]
 
-- fix(deps): update jackett/jackett v0.25.77 → v0.25.136 (#6052) • [`a08df5e`](https://github.com/trueforge-org/truecharts/commit/a08df5e6ad3bad7e65c1dcf749220d013eb73523) • [@TrueCharts Bot] (2026-12-12)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update jackett/jackett v0.25.77 → v0.25.136 (#6052) • [`a08df5e`](https://github.com/trueforge-org/truecharts/commit/a08df5e6ad3bad7e65c1dcf749220d013eb73523) • [@TrueCharts Bot] (2026-12-12)
 
 ## 0.25.77 • [Train: ]
 
@@ -124,8 +122,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.3078 • [Train: ]
 
-- fix(deps): update jackett/jackett v0.24.3073 → v0.24.3078 (#4760) • [`da58731`](https://github.com/trueforge-org/truecharts/commit/da587319c2e62e224af14207157629e0f29feb7d) • [@TrueCharts Bot] (2026-11-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 5b73e70 (#4782) • [`ab4f13b`](https://github.com/trueforge-org/truecharts/commit/ab4f13b62466f4bce1153d74c5eed143244fb9e1) • [@TrueCharts Bot] (2026-11-17)
+- fix(deps): update jackett/jackett v0.24.3073 → v0.24.3078 (#4760) • [`da58731`](https://github.com/trueforge-org/truecharts/commit/da587319c2e62e224af14207157629e0f29feb7d) • [@TrueCharts Bot] (2026-11-17)
 
 ## 0.24.3073 • [Train: ]
 
@@ -373,8 +371,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.24.2605 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 2f8d64c (#3657) • [`4155fde`](https://github.com/trueforge-org/truecharts/commit/4155fde8b8afaf2953d0ee354e6c0693c6edb674) • [@TrueCharts Bot] (2026-09-18)
-- fix(deps): update jackett/jackett v0.24.2601 → v0.24.2605 (#3627) • [`5e7a4ff`](https://github.com/trueforge-org/truecharts/commit/5e7a4ff537a72d43495fdc8667f4c68d824b7bf7) • [@TrueCharts Bot] (2026-09-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to b9eec94 (#3629) • [`39d6348`](https://github.com/trueforge-org/truecharts/commit/39d63480f83ad3cf5f75580667c1bfbfe8917b4e) • [@TrueCharts Bot] (2026-09-17)
+- fix(deps): update jackett/jackett v0.24.2601 → v0.24.2605 (#3627) • [`5e7a4ff`](https://github.com/trueforge-org/truecharts/commit/5e7a4ff537a72d43495fdc8667f4c68d824b7bf7) • [@TrueCharts Bot] (2026-09-17)
 
 ## 0.24.2601 • [Train: ]
 
@@ -553,8 +551,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.2327 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to e855efe (#3034) • [`d286596`](https://github.com/trueforge-org/truecharts/commit/d28659641d45e6e8f912c6b124fd43bd6adec5c6) • [@TrueCharts Bot] (2026-08-04)
 - fix(deps): update jackett/jackett v0.24.2323 → v0.24.2327 (#3033) • [`1b9a952`](https://github.com/trueforge-org/truecharts/commit/1b9a952ff1468b6e9d9cc4757de529ccd87aaa43) • [@TrueCharts Bot] (2026-08-04)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to e855efe (#3034) • [`d286596`](https://github.com/trueforge-org/truecharts/commit/d28659641d45e6e8f912c6b124fd43bd6adec5c6) • [@TrueCharts Bot] (2026-08-04)
 
 ## 0.24.2323 • [Train: ]
 
@@ -606,8 +604,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.2251 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 2b0e3e5 (#2871) • [`af989e3`](https://github.com/trueforge-org/truecharts/commit/af989e37ab15235dc1c742e6f9b21838ec8bbac6) • [@TrueCharts Bot] (2026-07-21)
 - fix(deps): update jackett/jackett v0.24.2246 → v0.24.2251 (#2868) • [`9b015dd`](https://github.com/trueforge-org/truecharts/commit/9b015dd7cd00f6bdf1fb62d19f913fef847c7377) • [@TrueCharts Bot] (2026-07-21)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 2b0e3e5 (#2871) • [`af989e3`](https://github.com/trueforge-org/truecharts/commit/af989e37ab15235dc1c742e6f9b21838ec8bbac6) • [@TrueCharts Bot] (2026-07-21)
 
 ## 0.24.2246 • [Train: ]
 
@@ -753,9 +751,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.1822 • [Train: ]
 
+- fix(deps): update jackett/jackett v0.24.1816 → v0.24.1822 (#2277) • [`6e93779`](https://github.com/trueforge-org/truecharts/commit/6e93779411cb81f2fdc49c9c598fe7e803358c5a) • [@TrueCharts Bot] (2026-05-07)
 - bump ubuntu everywhere • [`c836718`](https://github.com/trueforge-org/truecharts/commit/c8367182e4be747867b020bea73ced96dcc385b8) • [@Kjeld Schouten] (2026-05-07)
 - chore(ubuntu-dep): pin ghcr.io/trueforge-org/ubuntu docker tag digest to 17312da (#2279) • [`cef52a5`](https://github.com/trueforge-org/truecharts/commit/cef52a527b26763e550add85793e53a87a39a944) • [@TrueCharts Bot] (2026-05-07)
-- fix(deps): update jackett/jackett v0.24.1816 → v0.24.1822 (#2277) • [`6e93779`](https://github.com/trueforge-org/truecharts/commit/6e93779411cb81f2fdc49c9c598fe7e803358c5a) • [@TrueCharts Bot] (2026-05-07)
 
 ## 0.24.1816 • [Train: ]
 
@@ -826,10 +824,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.1622 • [Train: ]
 
+- fix(deps): update jackett/jackett v0.24.1616 → v0.24.1622 (#1885) • [`e140942`](https://github.com/trueforge-org/truecharts/commit/e140942c1a51656404c7071f0088baabf45782af) • [@TrueCharts Bot] (2026-04-19)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to 8b0b1f0 (#1905) • [`20a527b`](https://github.com/trueforge-org/truecharts/commit/20a527bd40e7ba2654b000ee00636a54cd8e42e9) • [@TrueCharts Bot] (2026-04-19)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to bec52e9 (#1929) • [`5d334f4`](https://github.com/trueforge-org/truecharts/commit/5d334f478dcb81a0f8560e9c158c650cd1a6d8f0) • [@TrueCharts Bot] (2026-04-19)
 - fix(ubuntu): fix yaml and update ubuntu tests (#1902) • [`91b5362`](https://github.com/trueforge-org/truecharts/commit/91b5362fc0dacdd7d544f9457e5826f99a70c16f) • [@Alfred Göppel] (2026-04-19)
-- fix(deps): update jackett/jackett v0.24.1616 → v0.24.1622 (#1885) • [`e140942`](https://github.com/trueforge-org/truecharts/commit/e140942c1a51656404c7071f0088baabf45782af) • [@TrueCharts Bot] (2026-04-19)
 
 ## 0.24.1616 • [Train: ]
 
@@ -842,18 +840,18 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.24.1167 • [Train: ]
 
 - Harden healthcheck.sh and fix container-test.yaml for apps failing in the PR queue (#1815) • [`126c003`](https://github.com/trueforge-org/truecharts/commit/126c00389e48d823d4ff1f7cff4c6dd6227164f9) • [@Copilot] (2026-04-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to b91efc2 (#1786) • [`a199fd0`](https://github.com/trueforge-org/truecharts/commit/a199fd0d56a7d1e90dec4d0f324dc58c94922c4e) • [@TrueCharts Bot] (2026-04-16)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to c5a3b56 (#1796) • [`e262b17`](https://github.com/trueforge-org/truecharts/commit/e262b170c46f318a17077a5cc2f6288fba0cb4e4) • [@TrueCharts Bot] (2026-04-16)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to b91efc2 (#1786) • [`a199fd0`](https://github.com/trueforge-org/truecharts/commit/a199fd0d56a7d1e90dec4d0f324dc58c94922c4e) • [@TrueCharts Bot] (2026-04-16)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to cc82810 (#1730) • [`fba0e4c`](https://github.com/trueforge-org/truecharts/commit/fba0e4cb9838b3e432a4dc6854905fb7c09c36b0) • [@TrueCharts Bot] (2026-04-07)
-- Change HTTP status code from 400 to 200 • [`e30e61d`](https://github.com/trueforge-org/truecharts/commit/e30e61d7d17024cf665186f22050079f331daad8) • [@Kjeld Schouten] (2026-03-29)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to 1685c0f (#1696) • [`64d05ad`](https://github.com/trueforge-org/truecharts/commit/64d05ad1bb1da5beb109e92fc7aece41925f51ed) • [@TrueCharts Bot] (2026-03-29)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to 8f6de6a (#1685) • [`321716c`](https://github.com/trueforge-org/truecharts/commit/321716c160d4572147dcda1c8ae42f23a25ee2a5) • [@TrueCharts Bot] (2026-03-29)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to 1685c0f (#1696) • [`64d05ad`](https://github.com/trueforge-org/truecharts/commit/64d05ad1bb1da5beb109e92fc7aece41925f51ed) • [@TrueCharts Bot] (2026-03-29)
+- Change HTTP status code from 400 to 200 • [`e30e61d`](https://github.com/trueforge-org/truecharts/commit/e30e61d7d17024cf665186f22050079f331daad8) • [@Kjeld Schouten] (2026-03-29)
 - chore: test tests 2 (#1507) • [`9f06e63`](https://github.com/trueforge-org/truecharts/commit/9f06e63b0e0c037db8b68b48bc3c10bf8599aae3) • [@Kjeld Schouten] (2026-02-21)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 63879ad (#1481) • [`b49359f`](https://github.com/trueforge-org/truecharts/commit/b49359f2585ed49985b911ab9e60950a0be221ea) • [@TrueCharts Bot] (2026-02-21)
 - chore: test tests (#1467) • [`6d9a63e`](https://github.com/trueforge-org/truecharts/commit/6d9a63e332da940dc8d94fb29cbd1118840cf077) • [@Kjeld Schouten] (2026-02-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to e550737 (#1480) • [`d8ea9e3`](https://github.com/trueforge-org/truecharts/commit/d8ea9e3403e31b7602a787361a314c7d0cee81c8) • [@TrueCharts Bot] (2026-02-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 654a659 (#1496) • [`fbfbee6`](https://github.com/trueforge-org/truecharts/commit/fbfbee6dae22b93890f78a384abcc16c1ddb5138) • [@TrueCharts Bot] (2026-02-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 1c87476 (#1511) • [`0556001`](https://github.com/trueforge-org/truecharts/commit/0556001d37198a73ecdf76d3e7e61153479a1635) • [@TrueCharts Bot] (2026-02-21)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 63879ad (#1481) • [`b49359f`](https://github.com/trueforge-org/truecharts/commit/b49359f2585ed49985b911ab9e60950a0be221ea) • [@TrueCharts Bot] (2026-02-21)
 - feat: move to new trueforge backed container tests (#1466) • [`540a92f`](https://github.com/trueforge-org/truecharts/commit/540a92f30e737b59381922e88d19ceec21e98408) • [@Kjeld Schouten] (2026-02-20)
 - fix(deps): update jackett/jackett v0.24.1157 → v0.24.1167 (#1456) • [`9bdc407`](https://github.com/trueforge-org/truecharts/commit/9bdc40781b24fa6f283de2a76319244e5b76ba6b) • [@TrueCharts Bot] (2026-02-20)
 
@@ -878,20 +876,20 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.1127 • [Train: ]
 
+- fix(ci): correct ubuntu:24.4.0 digest to 5348eb7 (#1272) • [`94a3bb3`](https://github.com/trueforge-org/truecharts/commit/94a3bb35723fda2de6261bf3aee87bde79b4cec5) • [@Copilot] (2026-02-16)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 5d05227 (#1251) • [`94b1945`](https://github.com/trueforge-org/truecharts/commit/94b1945d051c20186c519345781fac62acc476d0) • [@TrueCharts Bot] (2026-02-16)
 - fix(deps): update jackett/jackett v0.24.1124 → v0.24.1127 (#1214) • [`c95a5f7`](https://github.com/trueforge-org/truecharts/commit/c95a5f7993bfa83445c519f43e412e32ae96a35b) • [@TrueCharts Bot] (2026-02-16)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 9a693d4 (#1212) • [`2d0d19e`](https://github.com/trueforge-org/truecharts/commit/2d0d19e64e0529573d339654efe15a834c20e9f4) • [@TrueCharts Bot] (2026-02-16)
 - feat: move go testing to runtime instead of go test -v (#1235) • [`3c9d92a`](https://github.com/trueforge-org/truecharts/commit/3c9d92a388d6c3271d4da542f236e8fdbe5de3a5) • [@Kjeld Schouten] (2026-02-16)
 - feat: python update and test fix (#1231) • [`6726e6e`](https://github.com/trueforge-org/truecharts/commit/6726e6e27dd2429860696d81844654f9f6e88611) • [@Kjeld Schouten] (2026-02-16)
-- fix(ci): correct ubuntu:24.4.0 digest to 5348eb7 (#1272) • [`94a3bb3`](https://github.com/trueforge-org/truecharts/commit/94a3bb35723fda2de6261bf3aee87bde79b4cec5) • [@Copilot] (2026-02-16)
 
 ## 0.24.1124 • [Train: ]
 
+- setup initial work on container-test.yaml files • [`7cabf85`](https://github.com/trueforge-org/truecharts/commit/7cabf85c2d9de84a2525cf303d3a5aef62b21309) • [@Kjeld Schouten] (2026-02-15)
 - test: standardize all container tests on shared image helper pattern (#1184) • [`a0ed683`](https://github.com/trueforge-org/truecharts/commit/a0ed68388c83990e063b6ec632f181272f1cdf27) • [@Copilot] (2026-02-15)
 - Fix container startup regressions in Python apps and harden container tests for rootless /config mounts (#1180) • [`aa531a1`](https://github.com/trueforge-org/truecharts/commit/aa531a1e1a9a785568f17bc64371cd8c95bcd5aa) • [@Copilot] (2026-02-15)
 - fix(deps): update jackett/jackett v0.24.1113 → v0.24.1124 (#1171) • [`d3a91e8`](https://github.com/trueforge-org/truecharts/commit/d3a91e8a1acfee03e06ba71c994f19a1ae7aeb2b) • [@TrueCharts Bot] (2026-02-15)
 - test: mount host-backed /config in container tests (#1178) • [`ed57e3c`](https://github.com/trueforge-org/truecharts/commit/ed57e3c5601790a3254ea43e5fe388b357946893) • [@Copilot] (2026-02-15)
-- setup initial work on container-test.yaml files • [`7cabf85`](https://github.com/trueforge-org/truecharts/commit/7cabf85c2d9de84a2525cf303d3a5aef62b21309) • [@Kjeld Schouten] (2026-02-15)
 
 ## 0.24.1113 • [Train: ]
 
@@ -912,8 +910,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.1094 • [Train: ]
 
-- fix(deps): update jackett/jackett v0.24.1089 → v0.24.1094 (#1080) • [`c30dcde`](https://github.com/trueforge-org/truecharts/commit/c30dcde74f099539226833753f1f1a3f47b7a7ca) • [@TrueCharts Bot] (2026-02-11)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 3b826c0 (#1082) • [`4e662ce`](https://github.com/trueforge-org/truecharts/commit/4e662ce2ecf0df72c7b9acee0c2c20033e18bc43) • [@TrueCharts Bot] (2026-02-11)
+- fix(deps): update jackett/jackett v0.24.1089 → v0.24.1094 (#1080) • [`c30dcde`](https://github.com/trueforge-org/truecharts/commit/c30dcde74f099539226833753f1f1a3f47b7a7ca) • [@TrueCharts Bot] (2026-02-11)
 
 ## 0.24.1089 • [Train: ]
 
@@ -1030,9 +1028,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.24.441 • [Train: ]
 
-- release(update): update ubuntu (#697) • [`63df187`](https://github.com/trueforge-org/truecharts/commit/63df18769ec5e8c552a6838a6ec5715c7acdabb6) • [@TrueCharts Bot] (2025-12-12)
 - release(jackett): update release jackett/jackett (v0.24.436 → v0.24.441) (#689) • [`648f448`](https://github.com/trueforge-org/truecharts/commit/648f4483c41a30ebb465099cb169224a22064ce6) • [@TrueCharts Bot] (2025-12-12)
 - release(update): update image ghcr.io/trueforge-org/ubuntu (f8e39d9 → 14fdd75) (#692) • [`85497ad`](https://github.com/trueforge-org/truecharts/commit/85497ad2624bb4cabfa07c2d0f5b43c3628532f1) • [@TrueCharts Bot] (2025-12-12)
+- release(update): update ubuntu (#697) • [`63df187`](https://github.com/trueforge-org/truecharts/commit/63df18769ec5e8c552a6838a6ec5715c7acdabb6) • [@TrueCharts Bot] (2025-12-12)
 
 ## 0.24.436 • [Train: ]
 
@@ -1120,10 +1118,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.24.327 • [Train: ]
 
 - release(update): update ubuntu (#445) • [`15eaca3`](https://github.com/trueforge-org/truecharts/commit/15eaca342b88eac64c37c87df9dd508d117ffd02) • [@TrueCharts Bot] (2025-11-20)
+- release(jackett): update release jackett/jackett (v0.24.324 → v0.24.327) (#418) • [`a2eee22`](https://github.com/trueforge-org/truecharts/commit/a2eee22bea6bfe9812e7fb5cf56c2c11f4ee1003) • [@TrueCharts Bot] (2025-11-19)
 - release(update): update image ghcr.io/trueforge-org/ubuntu (d7637b3 → 4199c14) (#421) • [`f7dac7a`](https://github.com/trueforge-org/truecharts/commit/f7dac7ae5afde520cd28bdaf63c7ef65d64e5320) • [@TrueCharts Bot] (2025-11-19)
 - release(update): update image ghcr.io/trueforge-org/ubuntu (2af39d6 → d7637b3) (#419) • [`8232c2d`](https://github.com/trueforge-org/truecharts/commit/8232c2d1b1678ec51f0b34a21ca8561a3adb4d6c) • [@TrueCharts Bot] (2025-11-19)
 - release(update): update image ghcr.io/trueforge-org/ubuntu (accb079 → 2af39d6) (#416) • [`8370657`](https://github.com/trueforge-org/truecharts/commit/837065772dd3f6275aaa0d4bbbcbffb4542d5d22) • [@TrueCharts Bot] (2025-11-19)
-- release(jackett): update release jackett/jackett (v0.24.324 → v0.24.327) (#418) • [`a2eee22`](https://github.com/trueforge-org/truecharts/commit/a2eee22bea6bfe9812e7fb5cf56c2c11f4ee1003) • [@TrueCharts Bot] (2025-11-19)
 
 ## 0.24.324 • [Train: ]
 
@@ -1186,45 +1184,45 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.24.244 • [Train: ]
 
 - fix ubunut digests • [`442e223`](https://github.com/trueforge-org/truecharts/commit/442e2233662bd8eb2db2bb02cd5c5d0cfc359f48) • [@Kjeld Schouten] (2025-11-07)
+- upload everything to quay • [`2b6f79d`](https://github.com/trueforge-org/truecharts/commit/2b6f79d056c0fe62762f5e1101dd8453437ccb1d) • [@Kjeld Schouten] (2025-11-04)
+- Test not running on github-hosted runners • [`278f365`](https://github.com/trueforge-org/truecharts/commit/278f365f2473574ecb969c46a3a8336a73faf312) • [@Kjeld Schouten] (2025-11-04)
+- again • [`feca821`](https://github.com/trueforge-org/truecharts/commit/feca821bfb20b14c8c4640057d14d47e59f6e966) • [@Kjeld Schouten] (2025-11-04)
+- back to gh sign verify • [`8d8c03a`](https://github.com/trueforge-org/truecharts/commit/8d8c03ab0d30c08b97354ac19b4e42383a6c8544) • [@Kjeld Schouten] (2025-11-04)
 - trigger rebuilds and republic • [`97d8992`](https://github.com/trueforge-org/truecharts/commit/97d899261bfb7bd91b0b08ef9a3737d6b9d54cf0) • [@Kjeld Schouten] (2025-11-04)
-- bundle formet • [`9bf3b0f`](https://github.com/trueforge-org/truecharts/commit/9bf3b0fcadc9d4d2aa3ed21a0b3c1df8c654f82f) • [@Kjeld Schouten] (2025-11-04)
-- oops • [`393e940`](https://github.com/trueforge-org/truecharts/commit/393e940df9db45a2986e64b091d01d746adbf223) • [@Kjeld Schouten] (2025-11-04)
-- fix some issues with signing/attestation • [`f547b61`](https://github.com/trueforge-org/truecharts/commit/f547b6199d4f2d92d2d8e0887cd1d89b9ae92c18) • [@Kjeld Schouten] (2025-11-04)
+- try signing for tfoci • [`0312925`](https://github.com/trueforge-org/truecharts/commit/0312925be1c606d2f2a063362fa9e821605d58a4) • [@Kjeld Schouten] (2025-11-04)
 - digest pin ubuntu • [`48231b6`](https://github.com/trueforge-org/truecharts/commit/48231b6dd0358c8407a86ff67b76f70e2f5bef6c) • [@Kjeld Schouten] (2025-11-04)
+- more work on signing/attestation • [`a8534c4`](https://github.com/trueforge-org/truecharts/commit/a8534c49f61139959003dc1e4efbe4c401fbd9d0) • [@Kjeld Schouten] (2025-11-04)
+- oops • [`393e940`](https://github.com/trueforge-org/truecharts/commit/393e940df9db45a2986e64b091d01d746adbf223) • [@Kjeld Schouten] (2025-11-04)
+- tweaks • [`788b35f`](https://github.com/trueforge-org/truecharts/commit/788b35f971c33d2857b45a5f3068b2c56f98aa00) • [@Kjeld Schouten] (2025-11-04)
+- fix some issues with signing/attestation • [`f547b61`](https://github.com/trueforge-org/truecharts/commit/f547b6199d4f2d92d2d8e0887cd1d89b9ae92c18) • [@Kjeld Schouten] (2025-11-04)
+- triggertest • [`7f86379`](https://github.com/trueforge-org/truecharts/commit/7f86379fc27ff16f6a9718ddf49873ccbb0a1eb2) • [@Kjeld Schouten] (2025-11-04)
 - test again • [`b7f16e1`](https://github.com/trueforge-org/truecharts/commit/b7f16e1beff978afd4e562bf2a526fdae8d1643b) • [@Kjeld Schouten] (2025-11-04)
 - oops • [`6cfe14a`](https://github.com/trueforge-org/truecharts/commit/6cfe14a1c5dbd6bd0b3a538d820ee53355a058f7) • [@Kjeld Schouten] (2025-11-04)
-- triggertest • [`7f86379`](https://github.com/trueforge-org/truecharts/commit/7f86379fc27ff16f6a9718ddf49873ccbb0a1eb2) • [@Kjeld Schouten] (2025-11-04)
-- tweaks • [`788b35f`](https://github.com/trueforge-org/truecharts/commit/788b35f971c33d2857b45a5f3068b2c56f98aa00) • [@Kjeld Schouten] (2025-11-04)
-- Test not running on github-hosted runners • [`278f365`](https://github.com/trueforge-org/truecharts/commit/278f365f2473574ecb969c46a3a8336a73faf312) • [@Kjeld Schouten] (2025-11-04)
-- upload everything to quay • [`2b6f79d`](https://github.com/trueforge-org/truecharts/commit/2b6f79d056c0fe62762f5e1101dd8453437ccb1d) • [@Kjeld Schouten] (2025-11-04)
-- try signing for tfoci • [`0312925`](https://github.com/trueforge-org/truecharts/commit/0312925be1c606d2f2a063362fa9e821605d58a4) • [@Kjeld Schouten] (2025-11-04)
-- again • [`feca821`](https://github.com/trueforge-org/truecharts/commit/feca821bfb20b14c8c4640057d14d47e59f6e966) • [@Kjeld Schouten] (2025-11-04)
-- more work on signing/attestation • [`a8534c4`](https://github.com/trueforge-org/truecharts/commit/a8534c49f61139959003dc1e4efbe4c401fbd9d0) • [@Kjeld Schouten] (2025-11-04)
-- back to gh sign verify • [`8d8c03a`](https://github.com/trueforge-org/truecharts/commit/8d8c03ab0d30c08b97354ac19b4e42383a6c8544) • [@Kjeld Schouten] (2025-11-04)
-- trigger • [`e5e0f29`](https://github.com/trueforge-org/truecharts/commit/e5e0f29c004cb5c8ce56bec70ef79a7297b000dc) • [@Kjeld Schouten] (2025-11-03)
-- hmm only use platform on push • [`fd9144b`](https://github.com/trueforge-org/truecharts/commit/fd9144ba479c030d411c5b5ed2b6ed89ab5e8511) • [@Kjeld Schouten] (2025-11-03)
-- seperate build and push, ensure sticky-tags • [`0e5a970`](https://github.com/trueforge-org/truecharts/commit/0e5a9707377f38bad87154f2b62fff9d39a3d4a2) • [@Kjeld Schouten] (2025-11-03)
-- trigger • [`3600787`](https://github.com/trueforge-org/truecharts/commit/360078779cac0b9041f030133f975ba413af669a) • [@Kjeld Schouten] (2025-11-03)
-- whoops • [`2c53284`](https://github.com/trueforge-org/truecharts/commit/2c532843695732dc2359e7e19f03e28707960969) • [@Kjeld Schouten] (2025-11-03)
-- hmm2 • [`be88cfc`](https://github.com/trueforge-org/truecharts/commit/be88cfc1e9858870a5f9b268fa4cc5e9a5a127ae) • [@Kjeld Schouten] (2025-11-03)
-- link quay to ghcr • [`c37af31`](https://github.com/trueforge-org/truecharts/commit/c37af3181863cb2d933edbc86ed4da6d598d9c54) • [@Kjeld Schouten] (2025-11-03)
-- try simplify • [`abf780c`](https://github.com/trueforge-org/truecharts/commit/abf780c93520451596673527146760cb937024dd) • [@Kjeld Schouten] (2025-11-03)
-- trigger • [`656f6f7`](https://github.com/trueforge-org/truecharts/commit/656f6f754fb255eb420670f01cd4f28153765137) • [@Kjeld Schouten] (2025-11-03)
-- trigger • [`cf066b5`](https://github.com/trueforge-org/truecharts/commit/cf066b502e0aa2ec8f83f8dd3a93d54b3d3dec48) • [@Kjeld Schouten] (2025-11-03)
-- sign and attest • [`4784d1e`](https://github.com/trueforge-org/truecharts/commit/4784d1e0151eeac7a2aa98fa46dc08831262b062) • [@Kjeld Schouten] (2025-11-03)
+- bundle formet • [`9bf3b0f`](https://github.com/trueforge-org/truecharts/commit/9bf3b0fcadc9d4d2aa3ed21a0b3c1df8c654f82f) • [@Kjeld Schouten] (2025-11-04)
+- Improve registry support and sign images/digests. (#76) • [`3f82e8b`](https://github.com/trueforge-org/truecharts/commit/3f82e8b2e3fe753b56c64720f133e3c216367499) • [@Kjeld Schouten] (2025-11-03)
+- TRIGGER2 • [`4e68b25`](https://github.com/trueforge-org/truecharts/commit/4e68b25301837844ffabd8ef76300be78399ba7d) • [@Kjeld Schouten] (2025-11-03)
 - trig • [`dce56f3`](https://github.com/trueforge-org/truecharts/commit/dce56f3d2d894b47ba9886633f5fdd57c88d9717) • [@Kjeld Schouten] (2025-11-03)
 - fix signing validation • [`196ab24`](https://github.com/trueforge-org/truecharts/commit/196ab241523427d68656c1f33d6086d7380d443a) • [@Kjeld Schouten] (2025-11-03)
-- try • [`2f2f68f`](https://github.com/trueforge-org/truecharts/commit/2f2f68f22af90702e3df7942c9f1c071d7c41652) • [@Kjeld Schouten] (2025-11-03)
-- fix mistake • [`0828cfe`](https://github.com/trueforge-org/truecharts/commit/0828cfee233617f505b6c81dfcdfa10af72dab11) • [@Kjeld Schouten] (2025-11-03)
-- try fix parsing error • [`77fb42f`](https://github.com/trueforge-org/truecharts/commit/77fb42fcd43880ca938b97aea0b9772eb7536221) • [@Kjeld Schouten] (2025-11-03)
-- Improve registry support and sign images/digests. (#76) • [`3f82e8b`](https://github.com/trueforge-org/truecharts/commit/3f82e8b2e3fe753b56c64720f133e3c216367499) • [@Kjeld Schouten] (2025-11-03)
-- oops • [`2675ccb`](https://github.com/trueforge-org/truecharts/commit/2675ccbe312c2aea41ff5409b81b96c35278336d) • [@Kjeld Schouten] (2025-11-03)
-- trigger • [`8b7d73e`](https://github.com/trueforge-org/truecharts/commit/8b7d73e658d5650c802757a2541e169528e48ab9) • [@Kjeld Schouten] (2025-11-03)
-- TRIGGER2 • [`4e68b25`](https://github.com/trueforge-org/truecharts/commit/4e68b25301837844ffabd8ef76300be78399ba7d) • [@Kjeld Schouten] (2025-11-03)
-- Update Jackett/Jackett ( v0.24.243 → v0.24.244 ) (#141) • [`478a51b`](https://github.com/trueforge-org/truecharts/commit/478a51bd6c459998d934252eac0fb110b01cbf5b) • [@TrueCharts Bot] (2025-11-03)
 - hmm • [`62d4a65`](https://github.com/trueforge-org/truecharts/commit/62d4a65bc5939937d5b55df7517373badd08c3d6) • [@Kjeld Schouten] (2025-11-03)
-- jsut pull • [`4b7e795`](https://github.com/trueforge-org/truecharts/commit/4b7e7951adaba97ae5098f238c6ba29cd75b4012) • [@Kjeld Schouten] (2025-11-03)
+- trigger • [`3600787`](https://github.com/trueforge-org/truecharts/commit/360078779cac0b9041f030133f975ba413af669a) • [@Kjeld Schouten] (2025-11-03)
+- try fix parsing error • [`77fb42f`](https://github.com/trueforge-org/truecharts/commit/77fb42fcd43880ca938b97aea0b9772eb7536221) • [@Kjeld Schouten] (2025-11-03)
+- oops • [`2675ccb`](https://github.com/trueforge-org/truecharts/commit/2675ccbe312c2aea41ff5409b81b96c35278336d) • [@Kjeld Schouten] (2025-11-03)
+- hmm only use platform on push • [`fd9144b`](https://github.com/trueforge-org/truecharts/commit/fd9144ba479c030d411c5b5ed2b6ed89ab5e8511) • [@Kjeld Schouten] (2025-11-03)
+- try • [`2f2f68f`](https://github.com/trueforge-org/truecharts/commit/2f2f68f22af90702e3df7942c9f1c071d7c41652) • [@Kjeld Schouten] (2025-11-03)
 - no yes&gt; • [`41e7fe1`](https://github.com/trueforge-org/truecharts/commit/41e7fe16ab2d0bbedc45182c4f8a29573897fabe) • [@Kjeld Schouten] (2025-11-03)
+- link quay to ghcr • [`c37af31`](https://github.com/trueforge-org/truecharts/commit/c37af3181863cb2d933edbc86ed4da6d598d9c54) • [@Kjeld Schouten] (2025-11-03)
+- trigger • [`656f6f7`](https://github.com/trueforge-org/truecharts/commit/656f6f754fb255eb420670f01cd4f28153765137) • [@Kjeld Schouten] (2025-11-03)
+- seperate build and push, ensure sticky-tags • [`0e5a970`](https://github.com/trueforge-org/truecharts/commit/0e5a9707377f38bad87154f2b62fff9d39a3d4a2) • [@Kjeld Schouten] (2025-11-03)
+- trigger • [`8b7d73e`](https://github.com/trueforge-org/truecharts/commit/8b7d73e658d5650c802757a2541e169528e48ab9) • [@Kjeld Schouten] (2025-11-03)
+- try simplify • [`abf780c`](https://github.com/trueforge-org/truecharts/commit/abf780c93520451596673527146760cb937024dd) • [@Kjeld Schouten] (2025-11-03)
+- fix mistake • [`0828cfe`](https://github.com/trueforge-org/truecharts/commit/0828cfee233617f505b6c81dfcdfa10af72dab11) • [@Kjeld Schouten] (2025-11-03)
+- trigger • [`cf066b5`](https://github.com/trueforge-org/truecharts/commit/cf066b502e0aa2ec8f83f8dd3a93d54b3d3dec48) • [@Kjeld Schouten] (2025-11-03)
+- jsut pull • [`4b7e795`](https://github.com/trueforge-org/truecharts/commit/4b7e7951adaba97ae5098f238c6ba29cd75b4012) • [@Kjeld Schouten] (2025-11-03)
+- trigger • [`e5e0f29`](https://github.com/trueforge-org/truecharts/commit/e5e0f29c004cb5c8ce56bec70ef79a7297b000dc) • [@Kjeld Schouten] (2025-11-03)
+- sign and attest • [`4784d1e`](https://github.com/trueforge-org/truecharts/commit/4784d1e0151eeac7a2aa98fa46dc08831262b062) • [@Kjeld Schouten] (2025-11-03)
+- whoops • [`2c53284`](https://github.com/trueforge-org/truecharts/commit/2c532843695732dc2359e7e19f03e28707960969) • [@Kjeld Schouten] (2025-11-03)
+- hmm2 • [`be88cfc`](https://github.com/trueforge-org/truecharts/commit/be88cfc1e9858870a5f9b268fa4cc5e9a5a127ae) • [@Kjeld Schouten] (2025-11-03)
+- Update Jackett/Jackett ( v0.24.243 → v0.24.244 ) (#141) • [`478a51b`](https://github.com/trueforge-org/truecharts/commit/478a51bd6c459998d934252eac0fb110b01cbf5b) • [@TrueCharts Bot] (2025-11-03)
 
 ## 0.24.243 • [Train: ]
 
@@ -1376,9 +1374,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 - Some more work on alpine and docker labels • [`a3532dc`](https://github.com/trueforge-org/truecharts/commit/a3532dcdc8a72895ab27fe2eb6ac3cad10eac116) • [@Kjeld Schouten] (2025-09-29)
 - move alpine to our base image • [`e0de4fa`](https://github.com/trueforge-org/truecharts/commit/e0de4fa9e042f6db2bfda5f41f2e2e7c35fde35d) • [@Kjeld Schouten] (2025-09-29)
 - fix(jacket): install as root • [`e66e8e4`](https://github.com/trueforge-org/truecharts/commit/e66e8e4cdb9644750078c88dceb4e221d2f77d2e) • [@Kjeld Schouten] (2025-09-29)
-- Merge pull request #16 from trueforge-org/renovate/jackett-jackett-jackett-0.x • [`759e505`](https://github.com/trueforge-org/truecharts/commit/759e505eb5ca5857c48f46853c94862f0f32f627) • [@Kjeld Schouten] (2025-09-28)
 - release(jackett): update jackett/jackett ( v0.23.71 → v0.23.74 ) • [`1eaa949`](https://github.com/trueforge-org/truecharts/commit/1eaa94908b3c9d6cea02a84184412df2dd9b1b9d) • [@truecharts-admin] (2025-09-28)
 - Change default license and add note about licenses • [`44bc503`](https://github.com/trueforge-org/truecharts/commit/44bc503ecbbd86e59878cd4bd06251f8f64ae5df) • [@Kjeld Schouten] (2025-09-28)
+- Merge pull request #16 from trueforge-org/renovate/jackett-jackett-jackett-0.x • [`759e505`](https://github.com/trueforge-org/truecharts/commit/759e505eb5ca5857c48f46853c94862f0f32f627) • [@Kjeld Schouten] (2025-09-28)
 
 ## 0.23.71 • [Train: ]
 
@@ -1866,8 +1864,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.22.1974 • [Train: ]
 
-- release(jackett): update jackett/jackett ( v0.22.1971 → v0.22.1974 ) (#494) • [`d767ed3`](https://github.com/trueforge-org/truecharts/commit/d767ed3e85117774e609d0738f57bdf276d2ac13) • [@sticky-gecko[bot]] (2025-05-31)
 - feat: upgrade standard alpine base images to 3.22 (#496) • [`ff930f3`](https://github.com/trueforge-org/truecharts/commit/ff930f36e032c51952b8a39ee4c9383f1d91a922) • [@Devin Buhl] (2025-05-31)
+- release(jackett): update jackett/jackett ( v0.22.1971 → v0.22.1974 ) (#494) • [`d767ed3`](https://github.com/trueforge-org/truecharts/commit/d767ed3e85117774e609d0738f57bdf276d2ac13) • [@sticky-gecko[bot]] (2025-05-31)
 
 ## 0.22.1971 • [Train: ]
 
@@ -2102,8 +2100,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.22.1726 • [Train: ]
 
-- fix(github-release): update release jackett/jackett (v0.22.1722 → v0.22.1726) (#307) • [`31fc367`](https://github.com/trueforge-org/truecharts/commit/31fc367763d62eb74e6a06f2bdff9e6d15b5b3b7) • [@sticky-gecko[bot]] (2025-04-04)
 - ci: add SOURCE var in bake files [ci-skip] (#312) • [`6d81fdb`](https://github.com/trueforge-org/truecharts/commit/6d81fdb4307f25d5510c4e63a3e6f20b1e388510) • [@Devin Buhl] (2025-04-04)
+- fix(github-release): update release jackett/jackett (v0.22.1722 → v0.22.1726) (#307) • [`31fc367`](https://github.com/trueforge-org/truecharts/commit/31fc367763d62eb74e6a06f2bdff9e6d15b5b3b7) • [@sticky-gecko[bot]] (2025-04-04)
 
 ## 0.22.1722 • [Train: ]
 
@@ -2120,8 +2118,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.22.1712 • [Train: ]
 
-- chore: update COPY for all apps [ci-skip] (#286) • [`27b352f`](https://github.com/trueforge-org/truecharts/commit/27b352fcecebf2d37b50e7db21293c2d80d8df49) • [@Devin Buhl] (2025-03-31)
 - fix(github-release): update release jackett/jackett (v0.22.1709 → v0.22.1712) (#285) • [`1d4f97a`](https://github.com/trueforge-org/truecharts/commit/1d4f97a5381a5701e889a4f48baeec18aa6f9975) • [@sticky-gecko[bot]] (2025-03-31)
+- chore: update COPY for all apps [ci-skip] (#286) • [`27b352f`](https://github.com/trueforge-org/truecharts/commit/27b352fcecebf2d37b50e7db21293c2d80d8df49) • [@Devin Buhl] (2025-03-31)
 
 ## 0.22.1709 • [Train: ]
 
