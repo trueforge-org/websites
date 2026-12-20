@@ -17,12 +17,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 26.12.1 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update homer-dashboard/homer v26.11.4 → v26.12.1 (#6192) • [`d5f212d`](https://github.com/trueforge-org/truecharts/commit/d5f212d5bd90b18664927f6327f371d256b38645) • [@TrueCharts Bot] (2026-12-12)
 
 ## 26.11.4 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)

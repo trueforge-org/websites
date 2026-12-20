@@ -17,10 +17,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.13.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update haveagitgat/tdarr 3.11.00 → 3.12.00 (#6188) • [`fe4db9e`](https://github.com/trueforge-org/truecharts/commit/fe4db9ebcc5a002847bee27a7e156e9caf7a3d42) • [@TrueCharts Bot] (2026-12-15)
 
 ## 3.11.0 • [Train: ]
 
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(tdarr-node): add tdarr-node image (#5925) • [`5b80485`](https://github.com/trueforge-org/truecharts/commit/5b804851881eb0b0fcc1bc3efca001d886f99482) • [@Kjeld Schouten] (2026-12-11)
