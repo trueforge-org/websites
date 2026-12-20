@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.90.5 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update bayang/jelu v0.89.0 → v0.90.5 (#6114) • [`887b5e6`](https://github.com/trueforge-org/truecharts/commit/887b5e68544fd906d6e82e194a2d2fb0eb6c3289) • [@TrueCharts Bot] (2026-12-14)
 
 ## 0.89.0 • [Train: ]
