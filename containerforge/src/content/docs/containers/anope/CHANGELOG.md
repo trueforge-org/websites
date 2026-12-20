@@ -13,5 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.17 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(anope): add anope image (#6363) • [`8da2d8d`](https://github.com/trueforge-org/truecharts/commit/8da2d8df834e7951b4ad0c2fe13ab5f7e151b14e) • [@Kjeld Schouten] (2026-12-15)

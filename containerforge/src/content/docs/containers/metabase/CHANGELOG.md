@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.66.1 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update metabase/metabase v0.65.10 → v0.66.1 (#6515) • [`2e13f60`](https://github.com/trueforge-org/truecharts/commit/2e13f60c6d5c9f4a8afdb1a91d9e8d5c8dff6d82) • [@TrueCharts Bot] (2026-12-16)
 - fix(metabase): only track open-source v0.x releases (#6131) • [`55eea0c`](https://github.com/trueforge-org/truecharts/commit/55eea0c8e334abc258ccf1c52a71bb3121a77f5e) • [@TrueCharts Bot] (2026-12-16)
 

@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.0.1 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update ShokoAnime/ShokoServer v5.3.3 → v6.0.1 (#6137) • [`3dc92b4`](https://github.com/trueforge-org/truecharts/commit/3dc92b4443d489b8dcc33612237e7ccb0922c421) • [@TrueCharts Bot] (2026-12-16)
 
 ## 5.3.3 • [Train: ]

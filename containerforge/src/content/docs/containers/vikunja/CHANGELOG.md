@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.9.1 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update go-vikunja/vikunja v2.8.0 → v2.9.1 (#6711) • [`c992281`](https://github.com/trueforge-org/truecharts/commit/c99228199aad6f4accb7f316650bd4d3937c0b8a) • [@TrueCharts Bot] (2026-12-18)
 
 ## 2.8.0 • [Train: ]
