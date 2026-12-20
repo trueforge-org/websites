@@ -14,11 +14,12 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.0.2 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/caddy:2.11.9 docker digest digest to 5ae91b6 (#6681) • [`900dd78`](https://github.com/trueforge-org/truecharts/commit/900dd78077cee8f8726e6fe98c4956a08d4f0bd1) • [@TrueCharts Bot] (2026-12-18)
-- fix(deps): update baserow/baserow 3.0.1 → 3.0.2 (#6659) • [`dddfa2e`](https://github.com/trueforge-org/truecharts/commit/dddfa2e52ccde0e9c28dd1ae9813f1ffa310e1c6) • [@TrueCharts Bot] (2026-12-17)
 - chore(deps): update ghcr.io/trueforge-org/caddy:2.11.9 docker digest digest to d22f6aa (#6656) • [`c97444a`](https://github.com/trueforge-org/truecharts/commit/c97444a16b3bca63cf889cf75fc9e9418a2bd578) • [@TrueCharts Bot] (2026-12-17)
+- fix(deps): update baserow/baserow 3.0.1 → 3.0.2 (#6659) • [`dddfa2e`](https://github.com/trueforge-org/truecharts/commit/dddfa2e52ccde0e9c28dd1ae9813f1ffa310e1c6) • [@TrueCharts Bot] (2026-12-17)
 
 ## 3.0.1 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.15 → 0.13.16 (#6511) • [`0ad108d`](https://github.com/trueforge-org/truecharts/commit/0ad108d461417ed9561b87bdaac62953f643bce1) • [@TrueCharts Bot] (2026-12-16)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.16 → 0.13.17 (#6574) • [`9841f1d`](https://github.com/trueforge-org/truecharts/commit/9841f1d34b866d08d54ef0e8a56604434f37f687) • [@TrueCharts Bot] (2026-12-16)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
