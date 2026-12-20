@@ -2,7 +2,7 @@
 title: sonarr
 ---
 
-![Version: 29.2.0](https://img.shields.io/badge/Version-29.2.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.0.0.3119](https://img.shields.io/badge/AppVersion-5.0.0.3119-informational?style=flat-square)
+![Version: 29.2.1](https://img.shields.io/badge/Version-29.2.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.0.0.3190](https://img.shields.io/badge/AppVersion-5.0.0.3190-informational?style=flat-square)
 
 Smart PVR for newsgroup and bittorrent users
 
