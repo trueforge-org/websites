@@ -2,7 +2,7 @@
 title: mediainfo
 ---
 
-![Version: 26.10](https://img.shields.io/badge/Version-26.10-informational?style=flat-square) ![License: BSD--2--Clause](https://img.shields.io/badge/License-BSD--2--Clause-informational?style=flat-square)
+![Version: 26.12](https://img.shields.io/badge/Version-26.12-informational?style=flat-square) ![License: BSD--2--Clause](https://img.shields.io/badge/License-BSD--2--Clause-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **mediainfo**, including upstream
 | Field | Value |
 | --- | --- |
 | App | mediainfo |
-| Version | 26.10 |
+| Version | 26.12 |
 | License | BSD--2--Clause |
 
 ## Source

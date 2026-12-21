@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 26.12.0 • [Train: ]
+
+- feat(deps): update mediaarea/mediainfo v26.10 → v26.12 (#6654) • [`a0f7a74`](https://github.com/trueforge-org/truecharts/commit/a0f7a7413dd49f3e5028fa56f1e7cf7304d9dac6) • [@TrueCharts Bot] (2026-12-21)
+
 ## 26.10.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

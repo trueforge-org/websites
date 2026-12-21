@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 26.12.1 • [Train: ]
 
+- chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 2cde933 (#6640) • [`cf5cac1`](https://github.com/trueforge-org/truecharts/commit/cf5cac170ea120c124979b820cfa76d482e73fbe) • [@TrueCharts Bot] (2026-12-21)
 - feat(deps): update jlesage/docker-jdownloader-2 v26.11.2 → v26.12.1 (#6198) • [`048a0cc`](https://github.com/trueforge-org/truecharts/commit/048a0cc65b3647681c3ac6765f127bad19838a8d) • [@TrueCharts Bot] (2026-12-12)
 
 ## 26.11.2 • [Train: ]
