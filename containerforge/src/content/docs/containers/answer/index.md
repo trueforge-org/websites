@@ -2,7 +2,7 @@
 title: answer
 ---
 
-![Version: 2.0.3](https://img.shields.io/badge/Version-2.0.3-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 2.0.4](https://img.shields.io/badge/Version-2.0.4-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **answer**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | answer |
-| Version | 2.0.3 |
+| Version | 2.0.4 |
 | License | Apache--2.0 |
 
 ## Source

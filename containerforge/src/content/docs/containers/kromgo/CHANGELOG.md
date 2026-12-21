@@ -16,6 +16,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
-- feat(deps): update pnpm to v12.29.0 (#6218) • [`4098bac`](https://github.com/trueforge-org/truecharts/commit/4098bac411689c0fc393d3e045fb36899ccf3b00) • [@TrueCharts Bot] (2026-12-12)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- feat(deps): update pnpm to v12.29.0 (#6218) • [`4098bac`](https://github.com/trueforge-org/truecharts/commit/4098bac411689c0fc393d3e045fb36899ccf3b00) • [@TrueCharts Bot] (2026-12-12)
 - feat(kromgo): add kromgo image (#5661) • [`1972fbf`](https://github.com/trueforge-org/truecharts/commit/1972fbfb68a3efe7468dd9d27c298c18397a46fc) • [@Kjeld Schouten] (2026-12-08)
