@@ -17,12 +17,12 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.107.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update ghostfolio/ghostfolio 3.106.0 → 3.107.0 (#6772) • [`eccf01b`](https://github.com/trueforge-org/truecharts/commit/eccf01bb383ebb5bb1b2711f03828bcdc8a75bd1) • [@TrueCharts Bot] (2026-12-19)
 
 ## 3.106.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update ghostfolio/ghostfolio 3.105.0 → 3.106.0 (#6567) • [`ccacadc`](https://github.com/trueforge-org/truecharts/commit/ccacadc1c67b1882a3ebefdbed9dd6fa189b24c2) • [@TrueCharts Bot] (2026-12-16)
 
 ## 3.105.0 • [Train: ]

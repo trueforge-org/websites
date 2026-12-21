@@ -13,7 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.8.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update tileserver-gl 5.7.0 → 5.8.0 (#6512) • [`05d1428`](https://github.com/trueforge-org/truecharts/commit/05d142814a0b2313fb532d9c722f5bb6c9acd188) • [@TrueCharts Bot] (2026-12-16)
 
 ## 5.7.0 • [Train: ]

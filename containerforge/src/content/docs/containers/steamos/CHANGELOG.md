@@ -13,8 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2025.0.0 • [Train: ]
 
-- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)
-- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 18f6b6d (#6488) • [`ba3644e`](https://github.com/trueforge-org/truecharts/commit/ba3644e8563013b9d4b6b38fbb17c7becbec4ac2) • [@TrueCharts Bot] (2026-12-15)
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)
 - fix(deps): update linuxserver/steamos docker tag 2025-01-19 → 2025-07-12-ls96 (#6489) • [`2d5655e`](https://github.com/trueforge-org/truecharts/commit/2d5655e34ea49b882746decdde7abfa421d8c9ee) • [@TrueCharts Bot] (2026-12-15)
 - feat(steamos): add steamos image (#6423) • [`8739864`](https://github.com/trueforge-org/truecharts/commit/8739864a0bd53d9c6b3cdf7db8f78e9619963f04) • [@Kjeld Schouten] (2026-12-15)
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 18f6b6d (#6488) • [`ba3644e`](https://github.com/trueforge-org/truecharts/commit/ba3644e8563013b9d4b6b38fbb17c7becbec4ac2) • [@TrueCharts Bot] (2026-12-15)
