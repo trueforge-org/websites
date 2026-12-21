@@ -13,6 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.1.2 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update cloudflare/cloudflared to v2026.12.0 (#6168) • [`9d265dd`](https://github.com/trueforge-org/truecharts/commit/9d265ddf2a4ac9c727104950b77f82b8d7e7c2ae) • [@TrueCharts Bot] (2026-12-16)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

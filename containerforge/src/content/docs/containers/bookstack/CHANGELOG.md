@@ -13,12 +13,14 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 26.12.1 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update bookstackapp/bookstack v26.12 → v26.12.1 (#6522) • [`6e18f64`](https://github.com/trueforge-org/truecharts/commit/6e18f64c3637cc22c96f26f3ac2f018018b9f4c9) • [@TrueCharts Bot] (2026-12-16)
 
 ## 26.12.0 • [Train: ]
 
 - feat(deps): update bookstackapp/bookstack v26.09.3 → v26.12 (#6117) • [`2c27d02`](https://github.com/trueforge-org/truecharts/commit/2c27d02d51b4b2d0dd665a15535237bd1f149e62) • [@TrueCharts Bot] (2026-12-12)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 26.9.3 • [Train: ]
 
@@ -43,8 +45,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 26.9.1 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to fbb8b28 (#4108) • [`1c9d0f7`](https://github.com/trueforge-org/truecharts/commit/1c9d0f778988fda9e57b617e4827417564971eb5) • [@TrueCharts Bot] (2026-10-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to b5600d4 (#4095) • [`f80daf7`](https://github.com/trueforge-org/truecharts/commit/f80daf76c6eed693d51f4a8cba4cd0011ed7f7be) • [@TrueCharts Bot] (2026-10-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to fbb8b28 (#4108) • [`1c9d0f7`](https://github.com/trueforge-org/truecharts/commit/1c9d0f778988fda9e57b617e4827417564971eb5) • [@TrueCharts Bot] (2026-10-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ea16b55 (#3878) • [`12758ef`](https://github.com/trueforge-org/truecharts/commit/12758ef0290eecb056d4075a42076cbc4f02e99e) • [@TrueCharts Bot] (2026-10-06)
 - fix(deps): update bookstackapp/bookstack v26.09 → v26.09.1 (#3822) • [`4a0f1fb`](https://github.com/trueforge-org/truecharts/commit/4a0f1fbfc0ae27aaa58f4b32f0143504a56f4801) • [@TrueCharts Bot] (2026-09-29)
 
@@ -91,8 +93,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 26.5.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to c21fcd8 (#2464) • [`20cfabc`](https://github.com/trueforge-org/truecharts/commit/20cfabc16f0cf777e74ef91b282ac0d187db8415) • [@TrueCharts Bot] (2026-06-08)
 - feat(deps): update bookstackapp/bookstack v26.03.5 → v26.05 (#2430) • [`747f5e2`](https://github.com/trueforge-org/truecharts/commit/747f5e2adf1676ef230cfca0b0f33762cc7b7dc5) • [@TrueCharts Bot] (2026-06-08)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to c21fcd8 (#2464) • [`20cfabc`](https://github.com/trueforge-org/truecharts/commit/20cfabc16f0cf777e74ef91b282ac0d187db8415) • [@TrueCharts Bot] (2026-06-08)
 
 ## 26.3.5 • [Train: ]
 

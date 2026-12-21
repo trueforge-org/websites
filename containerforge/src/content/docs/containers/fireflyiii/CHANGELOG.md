@@ -23,6 +23,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 6.7.21 • [Train: ]
 
 - fix(deps): update firefly-iii/firefly-iii v6.7.20 → v6.7.21 (#6590) • [`2323d30`](https://github.com/trueforge-org/truecharts/commit/2323d30fe740d16c46e2985aefa8d2c0f5f663a7) • [@TrueCharts Bot] (2026-12-17)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 
 ## 6.7.20 • [Train: ]
 
