@@ -2,7 +2,7 @@
 title: nzbhydra
 ---
 
-![Version: 32.4.0](https://img.shields.io/badge/Version-32.4.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 9.5.0](https://img.shields.io/badge/AppVersion-9.5.0-informational?style=flat-square)
+![Version: 32.4.1](https://img.shields.io/badge/Version-32.4.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 9.5.0](https://img.shields.io/badge/AppVersion-9.5.0-informational?style=flat-square)
 
 Usenet meta search
 
