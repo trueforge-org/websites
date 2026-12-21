@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.3.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(truecommand): add truecommand image (#6430) • [`43e9be5`](https://github.com/trueforge-org/truecharts/commit/43e9be5b16cd98dbb1c49b8d7e1ccc29ac84ccae) • [@Kjeld Schouten] (2026-12-15)

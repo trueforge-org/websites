@@ -2,7 +2,7 @@
 title: victoriametrics
 ---
 
-![Version: 1.158.0](https://img.shields.io/badge/Version-1.158.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 1.159.0](https://img.shields.io/badge/Version-1.159.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **victoriametrics**, including up
 | Field | Value |
 | --- | --- |
 | App | victoriametrics |
-| Version | 1.158.0 |
+| Version | 1.159.0 |
 | License | Apache--2.0 |
 
 ## Source

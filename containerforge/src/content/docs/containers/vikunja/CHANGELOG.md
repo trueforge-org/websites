@@ -17,4 +17,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.8.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(vikunja): add vikunja image (#5374) • [`1510d95`](https://github.com/trueforge-org/truecharts/commit/1510d956f8afe39d29541bfeb443b8353efde77e) • [@Kjeld Schouten] (2026-12-08)

@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(postscriptum): add postscriptum image (#5464) • [`4674756`](https://github.com/trueforge-org/truecharts/commit/467475621691607bf334b44507bd345625e5d0da) • [@Kjeld Schouten] (2026-12-08)

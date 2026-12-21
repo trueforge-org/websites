@@ -13,11 +13,12 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.134 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update slechev/openwebrxplus-softmbe docker tag 1.2.133 → 1.2.134 (#6715) • [`61bb621`](https://github.com/trueforge-org/truecharts/commit/61bb621fe83097d6c71aac5344e44a670270dd3d) • [@TrueCharts Bot] (2026-12-18)
 
 ## 1.2.133 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update slechev/openwebrxplus-softmbe docker tag 1.2.132 → 1.2.133 (#6093) • [`e2e62bf`](https://github.com/trueforge-org/truecharts/commit/e2e62bfdf2ff58f0abc6e7fd5e1ed1c0761b0e4d) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.2.132 • [Train: ]

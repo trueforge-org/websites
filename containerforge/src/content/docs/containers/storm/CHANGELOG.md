@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.3.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(storm): add storm image (#5480) • [`1d3308f`](https://github.com/trueforge-org/truecharts/commit/1d3308f846e9a88448a0fe54cb8ee37f57281c0a) • [@Kjeld Schouten] (2026-12-08)

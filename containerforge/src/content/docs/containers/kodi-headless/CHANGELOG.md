@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 21.3.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(kodi-headless): add kodi-headless image (#5769) • [`f7956d6`](https://github.com/trueforge-org/truecharts/commit/f7956d69ce89187d7e3b4a825289f27d22723aef) • [@Kjeld Schouten] (2026-12-11)
