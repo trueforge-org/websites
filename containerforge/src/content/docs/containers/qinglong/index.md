@@ -2,7 +2,7 @@
 title: qinglong
 ---
 
-![Version: 2.24.0](https://img.shields.io/badge/Version-2.24.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 2.25.0](https://img.shields.io/badge/Version-2.25.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **qinglong**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | qinglong |
-| Version | 2.24.0 |
+| Version | 2.25.0 |
 | License | Apache--2.0 |
 
 ## Source

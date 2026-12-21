@@ -2,7 +2,7 @@
 title: audiobookshelf
 ---
 
-![Version: 2.39.0](https://img.shields.io/badge/Version-2.39.0-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
+![Version: 3.0.0](https://img.shields.io/badge/Version-3.0.0-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **audiobookshelf**, including ups
 | Field | Value |
 | --- | --- |
 | App | audiobookshelf |
-| Version | 2.39.0 |
+| Version | 3.0.0 |
 | License | GPL--3.0 |
 
 ## Source

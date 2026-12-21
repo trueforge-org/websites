@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.0.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update Reaparr/Reaparr v0.40.0 → v1.0.0 (#6817) • [`5181b97`](https://github.com/trueforge-org/truecharts/commit/5181b97b8e92f33a5a89360d497f25afdfa69f2c) • [@TrueCharts Bot] (2026-12-21)
+
 ## 0.40.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.0 • [Train: ]
+
+- feat(deps): update nocodb/nocodb 2026.06.1 → 2026.12.0 (#6693) • [`2bba32c`](https://github.com/trueforge-org/truecharts/commit/2bba32caceef3f8f77c5fab2bc9227cadf138173) • [@TrueCharts Bot] (2026-12-21)
+
 ## 2026.6.1 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)

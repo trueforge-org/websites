@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.0 • [Train: ]
+
+- feat(deps): update ghcr.io/pi-hole/pihole docker tag 2026.11.0 → 2026.12.0 (#6801) • [`0d02c7f`](https://github.com/trueforge-org/truecharts/commit/0d02c7f9872e9006b7bbd05f198d3df4bae4a4f4) • [@TrueCharts Bot] (2026-12-21)
+
 ## 2026.11.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

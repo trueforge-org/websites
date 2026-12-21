@@ -2,7 +2,7 @@
 title: reaparr
 ---
 
-![Version: 0.40.0](https://img.shields.io/badge/Version-0.40.0-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **reaparr**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | reaparr |
-| Version | 0.40.0 |
+| Version | 1.0.0 |
 | License | GPL--3.0--only |
 
 ## Source

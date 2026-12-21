@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 9.21.0 • [Train: ]
+
+- feat(deps): update kovidgoyal/calibre v9.20.0 → v9.21.0 (#6685) • [`d356f57`](https://github.com/trueforge-org/truecharts/commit/d356f571d30eac89d28cb8d092f8c765541bb002) • [@TrueCharts Bot] (2026-12-21)
+
 ## 9.20.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

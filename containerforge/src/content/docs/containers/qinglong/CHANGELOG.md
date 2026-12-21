@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.25.0 • [Train: ]
+
+- feat(deps): update whyour/qinglong v2.24.0 → v2.25.0 (#6773) • [`3756f29`](https://github.com/trueforge-org/truecharts/commit/3756f29331ba12508346cf2f636ab1e809d305da) • [@TrueCharts Bot] (2026-12-21)
+
 ## 2.24.0 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
