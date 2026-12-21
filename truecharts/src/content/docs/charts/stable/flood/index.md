@@ -2,7 +2,7 @@
 title: flood
 ---
 
-![Version: 19.4.0](https://img.shields.io/badge/Version-19.4.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.18.1](https://img.shields.io/badge/AppVersion-4.18.1-informational?style=flat-square)
+![Version: 19.5.0](https://img.shields.io/badge/Version-19.5.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.20.1](https://img.shields.io/badge/AppVersion-4.20.1-informational?style=flat-square)
 
 Flood is a monitoring service for various torrent clients
 
