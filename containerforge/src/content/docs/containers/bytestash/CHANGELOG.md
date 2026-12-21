@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.6.3 • [Train: ]
+
+- fix(deps): update jordan-dalby/bytestash v1.6.2 → v1.6.3 (#6865) • [`c1ac8c3`](https://github.com/trueforge-org/truecharts/commit/c1ac8c3180eefd7fd2155df2b22e8b05300fe999) • [@TrueCharts Bot] (2026-12-21)
+
 ## 1.6.2 • [Train: ]
 
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)

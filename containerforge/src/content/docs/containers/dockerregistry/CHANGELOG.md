@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.1.5 • [Train: ]
+
+- fix(deps): update distribution/distribution v3.1.4 → v3.1.5 (#6866) • [`70c752d`](https://github.com/trueforge-org/truecharts/commit/70c752d28695da77c7a71356bc1c6dcad3d06064) • [@TrueCharts Bot] (2026-12-21)
+
 ## 3.1.4 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

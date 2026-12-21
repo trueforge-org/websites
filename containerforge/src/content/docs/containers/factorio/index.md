@@ -2,7 +2,7 @@
 title: factorio
 ---
 
-![Version: 2.1.26](https://img.shields.io/badge/Version-2.1.26-informational?style=flat-square) ![License: LicenseRef--Proprietary](https://img.shields.io/badge/License-LicenseRef--Proprietary-informational?style=flat-square)
+![Version: 2.1.28](https://img.shields.io/badge/Version-2.1.28-informational?style=flat-square) ![License: LicenseRef--Proprietary](https://img.shields.io/badge/License-LicenseRef--Proprietary-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **factorio**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | factorio |
-| Version | 2.1.26 |
+| Version | 2.1.28 |
 | License | LicenseRef--Proprietary |
 
 ## Source

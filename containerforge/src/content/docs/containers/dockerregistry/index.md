@@ -2,7 +2,7 @@
 title: dockerregistry
 ---
 
-![Version: v3.1.4](https://img.shields.io/badge/Version-v3.1.4-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: v3.1.5](https://img.shields.io/badge/Version-v3.1.5-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **dockerregistry**, including ups
 | Field | Value |
 | --- | --- |
 | App | dockerregistry |
-| Version | v3.1.4 |
+| Version | v3.1.5 |
 | License | Apache--2.0 |
 
 ## Source

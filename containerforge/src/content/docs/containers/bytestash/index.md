@@ -2,7 +2,7 @@
 title: bytestash
 ---
 
-![Version: v1.6.2](https://img.shields.io/badge/Version-v1.6.2-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
+![Version: v1.6.3](https://img.shields.io/badge/Version-v1.6.3-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **bytestash**, including upstream
 | Field | Value |
 | --- | --- |
 | App | bytestash |
-| Version | v1.6.2 |
+| Version | v1.6.3 |
 | License | GPL--3.0 |
 
 ## Source
