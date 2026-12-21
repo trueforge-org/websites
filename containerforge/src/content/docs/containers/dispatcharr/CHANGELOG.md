@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.35.0 • [Train: ]
+
+- feat(deps): update dispatcharr/dispatcharr v0.34.1 → v0.35.0 (#6826) • [`64bf096`](https://github.com/trueforge-org/truecharts/commit/64bf0962374ee92004ed6109ff293d5b02ecb1d5) • [@TrueCharts Bot] (2026-12-21)
+
 ## 0.34.1 • [Train: ]
 
 - feat(python-dep): update ghcr.io/trueforge-org/python docker tag (#6009) • [`7aa3bd6`](https://github.com/trueforge-org/truecharts/commit/7aa3bd6bf9ea558f61a91896b3157dbbec99c6bd) • [@TrueCharts Bot] (2026-12-16)

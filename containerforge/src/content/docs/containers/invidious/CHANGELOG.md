@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.20261114.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - chore(deps): update 84codes/crystal:1.22.3-alpine docker digest digest to e870d41 (#6784) • [`f4b1337`](https://github.com/trueforge-org/truecharts/commit/f4b13377153ede3a821165cb9916fca807c0b32b) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - chore(deps): update 84codes/crystal:1.22.3-alpine docker digest digest to e23cdd1 (#6741) • [`540c6aa`](https://github.com/trueforge-org/truecharts/commit/540c6aae612ad21cb52e7ec89d2eb5c1eeaa9bb2) • [@TrueCharts Bot] (2026-12-19)
 - chore(deps): update 84codes/crystal:1.22.3-alpine docker digest digest to 6391ecd (#6686) • [`5c096b0`](https://github.com/trueforge-org/truecharts/commit/5c096b03ca852abc2565fe8cec24d3caa1abea3d) • [@TrueCharts Bot] (2026-12-18)
 - chore(deps): update 84codes/crystal:1.22.3-alpine docker digest digest to 5bf9358 (#6593) • [`0d807cf`](https://github.com/trueforge-org/truecharts/commit/0d807cfe039462cbf6ca358cbe70751fd970d904) • [@TrueCharts Bot] (2026-12-17)
