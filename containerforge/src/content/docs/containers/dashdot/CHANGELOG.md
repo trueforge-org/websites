@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 8.0.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update MauriceNino/dashdot v7.0.0 → v8.0.0 (#6814) • [`c234646`](https://github.com/trueforge-org/truecharts/commit/c2346461e4eda58305671eb03fa6f1201c23724a) • [@TrueCharts Bot] (2026-12-21)
+
 ## 7.0.0 • [Train: ]
 
 - BREAKING CHANGE(deps): Update MauriceNino/dashdot v6.3.4 → v7.0.0 (#6608) • [`9f83e21`](https://github.com/trueforge-org/truecharts/commit/9f83e2150d97cdb2024a5ccf033ff3473736187f) • [@TrueCharts Bot] (2026-12-17)
