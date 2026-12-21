@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.11.3 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(nebula-sync): add nebula-sync image (#5452) • [`2f7bb03`](https://github.com/trueforge-org/truecharts/commit/2f7bb03a3cf1e6b529deea6acb9abfab0910a3fd) • [@Kjeld Schouten] (2026-12-08)

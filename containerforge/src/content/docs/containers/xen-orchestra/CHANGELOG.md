@@ -18,3 +18,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 5.215.0 • [Train: ]
 
 - feat(deps): update ronivay/xen-orchestra docker tag 5.214.1 → 5.215.0 (#6281) • [`967016f`](https://github.com/trueforge-org/truecharts/commit/967016f51ccc696217bd95b7d393f9e114686a63) • [@TrueCharts Bot] (2026-12-16)
+
+## 5.214.1 • [Train: ]
+
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)

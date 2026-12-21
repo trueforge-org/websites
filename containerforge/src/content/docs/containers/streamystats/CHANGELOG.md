@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.23.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update oven/bun docker tag 1.4.5 → 1.5.0 (#6728) • [`6083fc5`](https://github.com/trueforge-org/truecharts/commit/6083fc5c9821ee69f260f50255296c9f55115f99) • [@TrueCharts Bot] (2026-12-19)
 - feat(deps): update fredrikburmester/streamystats v2.22.3 → v2.23.0 (#6331) • [`cee51f4`](https://github.com/trueforge-org/truecharts/commit/cee51f466eb79f524aac73668023f671efa0d10b) • [@TrueCharts Bot] (2026-12-14)
 

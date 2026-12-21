@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.16.4 • [Train: ]
 
-- feat(deps): update pnpm 12.29.0 → 12.30.1 (#6698) • [`16bd3e6`](https://github.com/trueforge-org/truecharts/commit/16bd3e6c1287d46a1275f8b706f9f8c3681cbc1e) • [@TrueCharts Bot] (2026-12-21)
 - feat(deps): update pnpm 12.18.0 → 12.30.1 (#6836) • [`3def522`](https://github.com/trueforge-org/truecharts/commit/3def522c804db0967b39050e289d0e948b26a855) • [@TrueCharts Bot] (2026-12-21)
+- feat(deps): update pnpm 12.29.0 → 12.30.1 (#6698) • [`16bd3e6`](https://github.com/trueforge-org/truecharts/commit/16bd3e6c1287d46a1275f8b706f9f8c3681cbc1e) • [@TrueCharts Bot] (2026-12-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - feat(deps): update pnpm to v12.29.0 (#6218) • [`4098bac`](https://github.com/trueforge-org/truecharts/commit/4098bac411689c0fc393d3e045fb36899ccf3b00) • [@TrueCharts Bot] (2026-12-12)

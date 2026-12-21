@@ -13,6 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.0.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - fix(apps): use skip-container-tests instead of requires-kubernetes for non-Kubernetes apps • [`9e9fb53`](https://github.com/trueforge-org/truecharts/commit/9e9fb53ce2cfbfc2a629adff8d59c7498b1c4c5c) • [@Kjeld Schouten] (2026-12-14)
 - feat(dropbox-by-otherguy): add dropbox-by-otherguy image (#5740) • [`f200611`](https://github.com/trueforge-org/truecharts/commit/f200611f82140d6cd0b7fe8b4a031b1db3285e0f) • [@Kjeld Schouten] (2026-12-11)

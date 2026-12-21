@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.3 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update mcr.microsoft.com/dotnet/sdk Docker tag (#6129) • [`0453a9d`](https://github.com/trueforge-org/truecharts/commit/0453a9d08eba4ff8bd4359eb78df1deefc0dbfe4) • [@TrueCharts Bot] (2026-12-16)
 - chore(deps): update mcr.microsoft.com/dotnet/sdk:10.0 docker digest digest to 8e275ae (#6495) • [`0338272`](https://github.com/trueforge-org/truecharts/commit/0338272ebcf28318a34c57cc2d04c76fcc6b20e1) • [@TrueCharts Bot] (2026-12-15)
