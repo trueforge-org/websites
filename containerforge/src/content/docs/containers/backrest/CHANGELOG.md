@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.15.1 • [Train: ]
 
-- feat(deps): update garethgeorge/backrest v1.14.1 → v1.15.1 (#6180) • [`9efc176`](https://github.com/trueforge-org/truecharts/commit/9efc176f33a925ad62fa65da3dfc10fc3e38569f) • [@TrueCharts Bot] (2026-12-12)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- feat(deps): update garethgeorge/backrest v1.14.1 → v1.15.1 (#6180) • [`9efc176`](https://github.com/trueforge-org/truecharts/commit/9efc176f33a925ad62fa65da3dfc10fc3e38569f) • [@TrueCharts Bot] (2026-12-12)
 
 ## 1.14.1 • [Train: ]
 
