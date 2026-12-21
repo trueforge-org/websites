@@ -2,7 +2,7 @@
 title: healthchecks
 ---
 
-![Version: 22.3.0](https://img.shields.io/badge/Version-22.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.1.20261215](https://img.shields.io/badge/AppVersion-5.1.20261215-informational?style=flat-square)
+![Version: 22.3.1](https://img.shields.io/badge/Version-22.3.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.1.20261221](https://img.shields.io/badge/AppVersion-5.1.20261221-informational?style=flat-square)
 
 Healthchecks is a cron job monitoring service. It listens for HTTP requests and email messages ("pings") from your cron jobs and scheduled tasks ("checks"). When a ping does not arrive on time, Healthchecks sends out alerts.
 
