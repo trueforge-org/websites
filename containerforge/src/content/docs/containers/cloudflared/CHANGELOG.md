@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.1 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update cloudflare/cloudflared 2026.12.0 → 2026.12.1 (#6571) • [`341f55a`](https://github.com/trueforge-org/truecharts/commit/341f55acc22a0637c08b3c098791507fb4b2ba92) • [@TrueCharts Bot] (2026-12-16)
 
 ## 2026.12.0 • [Train: ]

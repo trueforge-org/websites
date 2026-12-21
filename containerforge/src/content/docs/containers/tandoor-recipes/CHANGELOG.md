@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.7.11 • [Train: ]
+
+- fix(deps): update tandoorrecipes/recipes 2.7.10 → 2.7.11 (#6859) • [`9ee897c`](https://github.com/trueforge-org/truecharts/commit/9ee897c72253ffc80d588318cd0ec34bf4a64a5d) • [@TrueCharts Bot] (2026-12-21)
+
 ## 2.7.10 • [Train: ]
 
 - fix(deps): update tandoorrecipes/recipes 2.7.9 → 2.7.10 (#6744) • [`51bb303`](https://github.com/trueforge-org/truecharts/commit/51bb303a3ad09719513bbac9fb1a373c07de7da2) • [@TrueCharts Bot] (2026-12-19)

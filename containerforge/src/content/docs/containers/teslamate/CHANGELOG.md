@@ -14,5 +14,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 4.5.0 • [Train: ]
 
 - chore(deps): update elixir:1.20.5-otp-29 docker digest digest to 031c0f8 (#6750) • [`9b5d927`](https://github.com/trueforge-org/truecharts/commit/9b5d9270e7af7d0265763da751dbf0153c3e3110) • [@TrueCharts Bot] (2026-12-19)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - chore(deps): update elixir:1.20.5-otp-29 docker digest digest to d1bb8fd (#5987) • [`e8fa1a2`](https://github.com/trueforge-org/truecharts/commit/e8fa1a2b9181925ee1075334f8821f1806fa6997) • [@TrueCharts Bot] (2026-12-11)

@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 20261122.0.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update tphakala/birdnet-go 20261031 → 20261122 (#6139) • [`8c2f716`](https://github.com/trueforge-org/truecharts/commit/8c2f7163feb669261d2a4dc9409cca01679bd052) • [@TrueCharts Bot] (2026-12-14)
 
 ## 20261031.0.0 • [Train: ]
