@@ -13,7 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.100.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update oliver006/redis_exporter v1.99.0 → v1.100.0 (#6291) • [`f86a46e`](https://github.com/trueforge-org/truecharts/commit/f86a46e0b517fa1bfb6a06772d50ca15401b94ac) • [@TrueCharts Bot] (2026-12-13)
 
 ## 1.99.0 • [Train: ]
@@ -24,8 +25,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.98.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 19cb2ce (#4872) • [`b777097`](https://github.com/trueforge-org/truecharts/commit/b77709774204ee14085400cfa242644ecdf7f5ce) • [@TrueCharts Bot] (2026-11-21)
 - feat(deps): update oliver006/redis_exporter v1.97.0 → v1.98.0 (#4863) • [`78e228d`](https://github.com/trueforge-org/truecharts/commit/78e228d2fa405554672f2ba547d3bd1268cae089) • [@TrueCharts Bot] (2026-11-21)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 19cb2ce (#4872) • [`b777097`](https://github.com/trueforge-org/truecharts/commit/b77709774204ee14085400cfa242644ecdf7f5ce) • [@TrueCharts Bot] (2026-11-21)
 
 ## 1.97.0 • [Train: ]
 

@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.18.1 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update luanti-org/luanti 5.18.0 → 5.18.1 (#5295) • [`e18889c`](https://github.com/trueforge-org/truecharts/commit/e18889cde224fce30a73e63b099ecc6117960554) • [@TrueCharts Bot] (2026-12-01)
 
 ## 5.18.0 • [Train: ]

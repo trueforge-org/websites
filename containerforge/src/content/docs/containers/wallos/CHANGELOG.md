@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.2.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update ellite/wallos v6.1.1 → v6.2.0 (#6506) • [`37aad54`](https://github.com/trueforge-org/truecharts/commit/37aad5492db608dadb32245a6303c32be8ea871d) • [@TrueCharts Bot] (2026-12-16)
 
 ## 6.1.1 • [Train: ]

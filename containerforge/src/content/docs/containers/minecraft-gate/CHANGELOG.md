@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.84.17 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update minekube/gate v0.84.16 → v0.84.17 (#6800) • [`735314e`](https://github.com/trueforge-org/truecharts/commit/735314e61c2c72c389ed736d206d14ad614ee346) • [@TrueCharts Bot] (2026-12-20)
 
 ## 0.84.16 • [Train: ]
@@ -25,7 +26,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.84.14 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update minekube/gate v0.84.13 → v0.84.14 (#6461) • [`6f78f31`](https://github.com/trueforge-org/truecharts/commit/6f78f31f28227d6bc8a94cae48f1bfc9ec22608a) • [@TrueCharts Bot] (2026-12-15)
 
 ## 0.84.13 • [Train: ]

@@ -13,8 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update symfony packages 7.4.24 → 8.2.0 (#6260) • [`1e3a196`](https://github.com/trueforge-org/truecharts/commit/1e3a196b537b1fc2d4f7eb09eed6fd2cba01f43e) • [@TrueCharts Bot] (2026-12-14)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(pixapop): add pixapop image (#5384) • [`4233561`](https://github.com/trueforge-org/truecharts/commit/423356123edebc1e1fd18535727108a1140289a6) • [@Kjeld Schouten] (2026-12-11)

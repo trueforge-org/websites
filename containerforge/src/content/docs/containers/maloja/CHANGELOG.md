@@ -14,4 +14,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.2.12 • [Train: ]
 
 - chore(deps): update python:3.12 docker digest digest to 0801466 (#6740) • [`5e4ba47`](https://github.com/trueforge-org/truecharts/commit/5e4ba478b0f95d2d0de9674558079cfe5888adfe) • [@TrueCharts Bot] (2026-12-21)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)

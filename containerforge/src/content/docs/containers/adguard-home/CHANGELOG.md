@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.0.2 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update adguardteam/adguardhome v1.0.0 → v1.0.2 (#6011) • [`a15ab48`](https://github.com/trueforge-org/truecharts/commit/a15ab48308b490445a7d743677e5bbef6bfb383f) • [@TrueCharts Bot] (2026-12-11)
 
 ## 1.0.0 • [Train: ]

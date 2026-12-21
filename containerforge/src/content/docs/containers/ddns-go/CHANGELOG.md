@@ -17,6 +17,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.18.2 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update jeessy2/ddns-go v6.18.0 → v6.18.2 (#6053) • [`1fb8209`](https://github.com/trueforge-org/truecharts/commit/1fb8209eb169f3db0810ca7cd0545a6f80630aaa) • [@TrueCharts Bot] (2026-12-15)
 
 ## 6.18.0 • [Train: ]
