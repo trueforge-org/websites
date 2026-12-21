@@ -2,7 +2,7 @@
 title: victoriametrics
 ---
 
-![Version: 7.3.0](https://img.shields.io/badge/Version-7.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.158.0](https://img.shields.io/badge/AppVersion-1.158.0-informational?style=flat-square)
+![Version: 7.4.0](https://img.shields.io/badge/Version-7.4.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.159.0](https://img.shields.io/badge/AppVersion-1.159.0-informational?style=flat-square)
 
 Fast, cost-effective monitoring solution and time series database
 
