@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.2.1 • [Train: ]
+
+- fix(deps): update shlinkio/shlink v5.2.0 → v5.2.1 (#6762) • [`0639e5e`](https://github.com/trueforge-org/truecharts/commit/0639e5e9cc0da2fcde49ab4885cfa713e6a087c9) • [@TrueCharts Bot] (2026-12-21)
+
 ## 5.2.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
