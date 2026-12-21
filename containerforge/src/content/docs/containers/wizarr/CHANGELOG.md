@@ -22,6 +22,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.16 → 0.13.17 (#6574) • [`9841f1d`](https://github.com/trueforge-org/truecharts/commit/9841f1d34b866d08d54ef0e8a56604434f37f687) • [@TrueCharts Bot] (2026-12-16)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.15 → 0.13.16 (#6511) • [`0ad108d`](https://github.com/trueforge-org/truecharts/commit/0ad108d461417ed9561b87bdaac62953f643bce1) • [@TrueCharts Bot] (2026-12-16)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)

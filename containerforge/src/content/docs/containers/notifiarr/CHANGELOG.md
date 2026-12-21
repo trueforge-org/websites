@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.10.1 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update notifiarr/notifiarr v0.10.0 → v0.10.1 (#6319) • [`def84ff`](https://github.com/trueforge-org/truecharts/commit/def84ff1add6f84d2c88c604bcff9e0d6f9c5e84) • [@TrueCharts Bot] (2026-12-16)
 
 ## 0.10.0 • [Train: ]

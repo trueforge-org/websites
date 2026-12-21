@@ -14,19 +14,19 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.71.4 • [Train: ]
 
 - fix(deps): update playwright 1.66.0 → 1.66.1 (#6712) • [`2ba28e5`](https://github.com/trueforge-org/truecharts/commit/2ba28e51b119ee67a9b393ccd70909c2aec4b648) • [@TrueCharts Bot] (2026-12-18)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update dgtlmoon/changedetection.io 0.71.3 → 0.71.4 (#6598) • [`ac3da49`](https://github.com/trueforge-org/truecharts/commit/ac3da49bf4989ebd8cec6c7a79fe7d30cc34b159) • [@TrueCharts Bot] (2026-12-17)
 
 ## 0.71.3 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update playwright 1.65.3 → 1.66.0 (#6216) • [`6cbf099`](https://github.com/trueforge-org/truecharts/commit/6cbf099f0ec262bffc48d8c20b7a9833a61517fc) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update dgtlmoon/changedetection.io 0.71.1 → 0.71.3 (#6023) • [`cf620eb`](https://github.com/trueforge-org/truecharts/commit/cf620eba873b515f81e5b478ff12515bef569891) • [@TrueCharts Bot] (2026-12-12)
 
 ## 0.71.1 • [Train: ]
 
 - fix(deps): update playwright 1.65.2 → 1.65.3 (#5960) • [`c654fcc`](https://github.com/trueforge-org/truecharts/commit/c654fcc2d91e4db8ad3cbc8196d120f02df1c64f) • [@TrueCharts Bot] (2026-12-02)
-- feat(deps): update dgtlmoon/changedetection.io 0.70.4 → 0.71.1 (#5228) • [`5f86a15`](https://github.com/trueforge-org/truecharts/commit/5f86a15761c202aece2c4f114ba95b933a7054aa) • [@TrueCharts Bot] (2026-11-30)
 - fix more • [`c4509ec`](https://github.com/trueforge-org/truecharts/commit/c4509ecd5204796dde8398d23a6e8a694626e55a) • [@Kjeld Schouten] (2026-11-30)
+- feat(deps): update dgtlmoon/changedetection.io 0.70.4 → 0.71.1 (#5228) • [`5f86a15`](https://github.com/trueforge-org/truecharts/commit/5f86a15761c202aece2c4f114ba95b933a7054aa) • [@TrueCharts Bot] (2026-11-30)
 
 ## 0.70.4 • [Train: ]
 
@@ -36,8 +36,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - fix(deps): update playwright 1.65.1 → 1.65.2 (#4704) • [`579a696`](https://github.com/trueforge-org/truecharts/commit/579a6965fcae33a03bb4b7bb1c8d4dfa8e0c8d2b) • [@TrueCharts Bot] (2026-11-14)
 - fix(deps): update playwright 1.65.0 → 1.65.1 (#4653) • [`73584b6`](https://github.com/trueforge-org/truecharts/commit/73584b6ee7d7113191c10b0e02190c72a0e3f8f4) • [@TrueCharts Bot] (2026-11-12)
-- feat(deps): update playwright 1.64.1 → 1.65.0 (#4603) • [`6d081a1`](https://github.com/trueforge-org/truecharts/commit/6d081a10fd47d42de9abe3af4dc0cc2896124ea0) • [@TrueCharts Bot] (2026-11-09)
 - fix(deps): update dgtlmoon/changedetection.io 0.70.2 → 0.70.3 (#4595) • [`0aa6105`](https://github.com/trueforge-org/truecharts/commit/0aa6105186d16e036ad3463d3a403442c4ed4112) • [@TrueCharts Bot] (2026-11-09)
+- feat(deps): update playwright 1.64.1 → 1.65.0 (#4603) • [`6d081a1`](https://github.com/trueforge-org/truecharts/commit/6d081a10fd47d42de9abe3af4dc0cc2896124ea0) • [@TrueCharts Bot] (2026-11-09)
 
 ## 0.70.2 • [Train: ]
 

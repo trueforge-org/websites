@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.15.2 • [Train: ]
+
+- fix(deps): update etesync/server v0.15.1 → v0.15.2 (#6874) • [`52d9c7e`](https://github.com/trueforge-org/truecharts/commit/52d9c7ee70de7f5ac16d8a52e0c91defa53423b0) • [@TrueCharts Bot] (2026-12-21)
+
 ## 0.15.1 • [Train: ]
 
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6578) • [`5e27260`](https://github.com/trueforge-org/truecharts/commit/5e2726020061baca110913c57c2eb5abc5722351) • [@TrueCharts Bot] (2026-12-17)
