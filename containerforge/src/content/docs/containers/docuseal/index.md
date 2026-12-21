@@ -2,7 +2,7 @@
 title: docuseal
 ---
 
-![Version: 3.4.3](https://img.shields.io/badge/Version-3.4.3-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 3.4.4](https://img.shields.io/badge/Version-3.4.4-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **docuseal**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | docuseal |
-| Version | 3.4.3 |
+| Version | 3.4.4 |
 | License | AGPL--3.0--only |
 
 ## Source

@@ -2,7 +2,7 @@
 title: tasmocompiler
 ---
 
-![Version: 14.0.3](https://img.shields.io/badge/Version-14.0.3-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 14.1.0](https://img.shields.io/badge/Version-14.1.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tasmocompiler**, including upst
 | Field | Value |
 | --- | --- |
 | App | tasmocompiler |
-| Version | 14.0.3 |
+| Version | 14.1.0 |
 | License | MIT |
 
 ## Source
