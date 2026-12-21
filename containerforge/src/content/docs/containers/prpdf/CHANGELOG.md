@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.0.2 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(prpdf): add prpdf image (#5575) • [`988742b`](https://github.com/trueforge-org/truecharts/commit/988742bf46b0c5ac4ecfc7421e8cb599b7d0030d) • [@Kjeld Schouten] (2026-12-08)

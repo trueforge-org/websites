@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 35.0.4 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update public.ecr.aws/docker/library/nextcloud docker tag 35.0.3-fpm → 35.0.4-fpm (#6078) • [`044b53a`](https://github.com/trueforge-org/truecharts/commit/044b53a55c9326a0f2661b3215f5c8d82f0a73f0) • [@TrueCharts Bot] (2026-12-12)
 
 ## 35.0.3 • [Train: ]
@@ -64,11 +65,11 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 33.0.2 • [Train: ]
 
+- move settings schema to forgetool • [`90d1387`](https://github.com/trueforge-org/truecharts/commit/90d13871348e2629a401d53a27b6e3dc9590aa44) • [@Kjeld Schouten] (2026-04-24)
 - add dependencies settings key • [`f86db16`](https://github.com/trueforge-org/truecharts/commit/f86db166f69bb102f6a54714d7387cd393322ceb) • [@Kjeld Schouten] (2026-04-24)
 - fix dependencies and opt_dependencies • [`4d1f4a3`](https://github.com/trueforge-org/truecharts/commit/4d1f4a39e60cd0239cb0fdfaa59b97180553dd90) • [@Kjeld Schouten] (2026-04-24)
 - refactor(settings): audit env/ports/volumes across all apps (#2090) • [`6249d10`](https://github.com/trueforge-org/truecharts/commit/6249d10f99fc4515d01a965daf511ca00eb2b3ba) • [@Copilot] (2026-04-24)
 - tweak dependency system and allow for opt_dependencies • [`7d92bb5`](https://github.com/trueforge-org/truecharts/commit/7d92bb52cab800671d00900ec0109a0cff8b9fbe) • [@Kjeld Schouten] (2026-04-24)
-- move settings schema to forgetool • [`90d1387`](https://github.com/trueforge-org/truecharts/commit/90d13871348e2629a401d53a27b6e3dc9590aa44) • [@Kjeld Schouten] (2026-04-24)
 - improve settings.yaml quality • [`ba4f7a3`](https://github.com/trueforge-org/truecharts/commit/ba4f7a37bc156ef1ac9823442e179284fa5af871) • [@Kjeld Schouten] (2026-04-23)
 - fix(ubuntu): fix yaml and update ubuntu tests (#1902) • [`91b5362`](https://github.com/trueforge-org/truecharts/commit/91b5362fc0dacdd7d544f9457e5826f99a70c16f) • [@Alfred Göppel] (2026-04-19)
 - fix(deps): update public.ecr.aws/docker/library/nextcloud docker tag 33.0.1-fpm → 33.0.2-fpm (#1719) • [`da2fbf0`](https://github.com/trueforge-org/truecharts/commit/da2fbf0b9466e4abbb462fc9fdd10dbbe8731bae) • [@TrueCharts Bot] (2026-04-11)
@@ -123,10 +124,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 31.0.9 • [Train: ]
 
-- More tests (#48) • [`fa56996`](https://github.com/trueforge-org/truecharts/commit/fa569962f22ea864ec71870bcef047610f19da59) • [@Kjeld Schouten] (2025-10-03)
 - Migrate to new Testing backend (#47) • [`4eb3d6f`](https://github.com/trueforge-org/truecharts/commit/4eb3d6ff2cfac84140972f9fdfd726f444b9d270) • [@Kjeld Schouten] (2025-10-03)
+- More tests (#48) • [`fa56996`](https://github.com/trueforge-org/truecharts/commit/fa569962f22ea864ec71870bcef047610f19da59) • [@Kjeld Schouten] (2025-10-03)
 - nextcloud readme update • [`63a0e7d`](https://github.com/trueforge-org/truecharts/commit/63a0e7de2cec28eb2d6926b41e5322c486151680) • [@Kjeld Schouten] (2025-10-01)
 - add empty test files where needed • [`8625972`](https://github.com/trueforge-org/truecharts/commit/862597210eded9c4ec153a08f54cf22060aa58b6) • [@Kjeld Schouten] (2025-10-01)
+- fix arm build for nextcloud-fpm • [`935a73f`](https://github.com/trueforge-org/truecharts/commit/935a73f889cfe0625886e90ab9dbe58178ee8e64) • [@Kjeld Schouten] (2025-09-30)
 - whoops fix • [`9d1ce6a`](https://github.com/trueforge-org/truecharts/commit/9d1ce6ad69086229943b8f916e281c04a09aac9d) • [@Kjeld Schouten] (2025-09-30)
 - rerun nextcloud fpm • [`a2f57c8`](https://github.com/trueforge-org/truecharts/commit/a2f57c8a45188daf00aaae8f9fe09e4c00a36372) • [@Kjeld Schouten] (2025-09-30)
-- fix arm build for nextcloud-fpm • [`935a73f`](https://github.com/trueforge-org/truecharts/commit/935a73f889cfe0625886e90ab9dbe58178ee8e64) • [@Kjeld Schouten] (2025-09-30)

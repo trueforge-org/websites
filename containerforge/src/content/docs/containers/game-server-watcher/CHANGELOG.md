@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.1.27 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update a-sync/game-server-watcher v3.1.26 → v3.1.27 (#6010) • [`675510a`](https://github.com/trueforge-org/truecharts/commit/675510a42b83b5dbbe891b8ba08bab208d02391d) • [@TrueCharts Bot] (2026-12-11)
 
 ## 3.1.26 • [Train: ]
