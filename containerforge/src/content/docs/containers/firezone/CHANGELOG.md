@@ -13,5 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.7.36 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)

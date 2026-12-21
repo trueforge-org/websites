@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.1.0 • [Train: ]
 
+- chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 3ec6ae9 (#6649) • [`e5aabdb`](https://github.com/trueforge-org/truecharts/commit/e5aabdba68ad5654a829907c99571c43ee0c8c32) • [@TrueCharts Bot] (2026-12-21)
 - feat(alienswarm-reactivedrop): add alienswarm-reactivedrop image (#6366) • [`001f66a`](https://github.com/trueforge-org/truecharts/commit/001f66a515ba1dbfc28622818786ed89a3f33198) • [@Kjeld Schouten] (2026-12-15)

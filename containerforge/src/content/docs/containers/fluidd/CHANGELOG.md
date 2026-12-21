@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.38.2 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update fluidd-core/fluidd v1.38.1 → v1.38.2 (#6157) • [`09a6d5d`](https://github.com/trueforge-org/truecharts/commit/09a6d5db3755e613e9c1165cb57f9d79b334547d) • [@TrueCharts Bot] (2026-12-14)
 
 ## 1.38.1 • [Train: ]

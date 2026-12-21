@@ -2,7 +2,7 @@
 title: appdaemon
 ---
 
-![Version: 4.5.16](https://img.shields.io/badge/Version-4.5.16-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 4.6.0](https://img.shields.io/badge/Version-4.6.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **appdaemon**, including upstream
 | Field | Value |
 | --- | --- |
 | App | appdaemon |
-| Version | 4.5.16 |
+| Version | 4.6.0 |
 | License | Apache--2.0 |
 
 ## Source

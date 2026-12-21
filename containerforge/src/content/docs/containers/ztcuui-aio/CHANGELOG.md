@@ -13,10 +13,12 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2025.8.11 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update kmahyyg/ztncui-aio v2024.5.3-rc1 → v2025.08.11-rc1 (#6127) • [`2e0f695`](https://github.com/trueforge-org/truecharts/commit/2e0f69509f9c0a95524173d2c68cbeb8019fdada) • [@TrueCharts Bot] (2026-12-14)
 
 ## 2024.5.3 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(ztcuui-aio): add ztcuui-aio image (#5938) • [`601c15c`](https://github.com/trueforge-org/truecharts/commit/601c15ce47ead35d486194ff7ea66ac14e3821ec) • [@Kjeld Schouten] (2026-12-11)
