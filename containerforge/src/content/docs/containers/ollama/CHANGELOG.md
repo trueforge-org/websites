@@ -21,7 +21,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.40.23 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update ollama/ollama v0.40.22 → v0.40.23 (#6587) • [`53103c6`](https://github.com/trueforge-org/truecharts/commit/53103c6520fec043e5e6262a68e11b6fdadc9a7b) • [@TrueCharts Bot] (2026-12-17)
 
 ## 0.40.22 • [Train: ]

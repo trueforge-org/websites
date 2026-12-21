@@ -13,13 +13,13 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.2.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update roadrunner-server/roadrunner v3.4.0 → v3.5.0 (#6481) • [`45b8162`](https://github.com/trueforge-org/truecharts/commit/45b8162d272730e54733ba5273b866471475c069) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update shlinkio/shlink v5.1.9 → v5.2.0 (#6248) • [`d28130c`](https://github.com/trueforge-org/truecharts/commit/d28130cfe728f7572c853746adfe082e4942590d) • [@TrueCharts Bot] (2026-12-14)
 
 ## 5.1.9 • [Train: ]
 
-- feat(deps): update roadrunner-server/roadrunner v3.0.1 → v3.4.0 (#6221) • [`5399e8c`](https://github.com/trueforge-org/truecharts/commit/5399e8c025b9f36509ec451bd552cf3c044fc2fa) • [@TrueCharts Bot] (2026-12-14)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- feat(deps): update roadrunner-server/roadrunner v3.0.1 → v3.4.0 (#6221) • [`5399e8c`](https://github.com/trueforge-org/truecharts/commit/5399e8c025b9f36509ec451bd552cf3c044fc2fa) • [@TrueCharts Bot] (2026-12-14)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
 - feat(shlink): add shlink image (#5914) • [`b1655e9`](https://github.com/trueforge-org/truecharts/commit/b1655e962673a4759068da2b19e332a71d14756f) • [@Kjeld Schouten] (2026-12-02)

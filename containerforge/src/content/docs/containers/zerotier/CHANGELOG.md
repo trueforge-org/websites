@@ -13,6 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.16.2 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#6008) • [`0285113`](https://github.com/trueforge-org/truecharts/commit/0285113d8252172dd9c8464abb7d96d06e13a40a) • [@TrueCharts Bot] (2026-12-11)
 - feat(zerotier): add zerotier image (#5837) • [`4f9d226`](https://github.com/trueforge-org/truecharts/commit/4f9d2260c4597e29f1a8a92c982045eb40ad8941) • [@Kjeld Schouten] (2026-12-08)

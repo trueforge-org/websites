@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.8.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update drakkan/sftpgo v2.7.6 → v2.8.0 (#6177) • [`4078783`](https://github.com/trueforge-org/truecharts/commit/40787836def4be85cb4c599ea4e7ae70befe18ab) • [@TrueCharts Bot] (2026-12-12)

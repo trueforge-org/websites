@@ -17,12 +17,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.106.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update ghostfolio/ghostfolio 3.105.0 → 3.106.0 (#6567) • [`ccacadc`](https://github.com/trueforge-org/truecharts/commit/ccacadc1c67b1882a3ebefdbed9dd6fa189b24c2) • [@TrueCharts Bot] (2026-12-16)
 
 ## 3.105.0 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update ghostfolio/ghostfolio 3.104.0 → 3.105.0 (#6279) • [`eff3d47`](https://github.com/trueforge-org/truecharts/commit/eff3d477118795f913b13201842124f4e0bc92b8) • [@TrueCharts Bot] (2026-12-12)
 
 ## 3.104.0 • [Train: ]

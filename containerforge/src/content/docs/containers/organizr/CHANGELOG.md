@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.601.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(organizr): add organizr image (#5955) • [`0f47d0c`](https://github.com/trueforge-org/truecharts/commit/0f47d0c4efbbbb898063ef97f34b36b5ebb4262c) • [@Kjeld Schouten] (2026-12-08)
