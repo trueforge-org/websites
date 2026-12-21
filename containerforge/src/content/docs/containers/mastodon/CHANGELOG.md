@@ -13,9 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.0.2 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - BREAKING CHANGE(deps): Update mastodon/mastodon v4.7.9 → v5.0.2 (#6256) • [`b6e8b64`](https://github.com/trueforge-org/truecharts/commit/b6e8b641f53e103081c07d63a4d5ce6a4be804c7) • [@TrueCharts Bot] (2026-12-16)
 
 ## 4.7.9 • [Train: ]
@@ -121,6 +119,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.1 • [Train: ]
 
-- fix(node-dep): update node.js 22.22.0 → 22.22.1 (#2149) • [`a30e9dd`](https://github.com/trueforge-org/truecharts/commit/a30e9dd10645deae0ecf21fe30a5e566a79f2127) • [@TrueCharts Bot] (2026-04-27)
 - chore(node-dep): pin node.js digest to 57a4a36 (#2139) • [`6119199`](https://github.com/trueforge-org/truecharts/commit/6119199ff879a826ea91f89456a2424121a876e8) • [@TrueCharts Bot] (2026-04-27)
 - Promote 18 verified-green containers from porting/queues/passing/ to apps/ &#43; fix failing containers (#2124) • [`6bfac98`](https://github.com/trueforge-org/truecharts/commit/6bfac988abc9dd6f7d1b84bc670f36b1f19e9233) • [@Copilot] (2026-04-27)
+- fix(node-dep): update node.js 22.22.0 → 22.22.1 (#2149) • [`a30e9dd`](https://github.com/trueforge-org/truecharts/commit/a30e9dd10645deae0ecf21fe30a5e566a79f2127) • [@TrueCharts Bot] (2026-04-27)
