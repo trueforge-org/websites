@@ -2,7 +2,7 @@
 title: n8n
 ---
 
-![Version: 25.5.4](https://img.shields.io/badge/Version-25.5.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.7.4](https://img.shields.io/badge/AppVersion-3.7.4-informational?style=flat-square)
+![Version: 25.6.0](https://img.shields.io/badge/Version-25.6.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 3.8.0](https://img.shields.io/badge/AppVersion-3.8.0-informational?style=flat-square)
 
 n8n is an extendable workflow automation tool.
 
