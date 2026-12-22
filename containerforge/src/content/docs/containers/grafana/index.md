@@ -2,7 +2,7 @@
 title: grafana
 ---
 
-![Version: 13.4.0](https://img.shields.io/badge/Version-13.4.0-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 13.4.1](https://img.shields.io/badge/Version-13.4.1-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **grafana**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | grafana |
-| Version | 13.4.0 |
+| Version | 13.4.1 |
 | License | AGPL--3.0--only |
 
 ## Source

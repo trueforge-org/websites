@@ -13,8 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.2.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update ellite/wallos v6.1.1 → v6.2.0 (#6506) • [`37aad54`](https://github.com/trueforge-org/truecharts/commit/37aad5492db608dadb32245a6303c32be8ea871d) • [@TrueCharts Bot] (2026-12-16)
 
 ## 6.1.1 • [Train: ]
