@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.13.4 • [Train: ]
+
+- feat(deps): update unpoller/unpoller v5.12.0 → v5.13.4 (#6928) • [`3ccde74`](https://github.com/trueforge-org/truecharts/commit/3ccde746617d734fe80364585a6322c48b174f50) • [@TrueCharts Bot] (2026-12-22)
+
 ## 5.12.0 • [Train: ]
 
 - feat(deps): update unpoller/unpoller v5.10.2 → v5.12.0 (#6232) • [`5542373`](https://github.com/trueforge-org/truecharts/commit/55423730527841c47df47380d28d6701713736d8) • [@TrueCharts Bot] (2026-12-12)
