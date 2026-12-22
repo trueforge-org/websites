@@ -2,7 +2,7 @@
 title: autobrr
 ---
 
-![Version: 1.93.0](https://img.shields.io/badge/Version-1.93.0-informational?style=flat-square) ![License: GPL--2.0](https://img.shields.io/badge/License-GPL--2.0-informational?style=flat-square)
+![Version: 1.94.0](https://img.shields.io/badge/Version-1.94.0-informational?style=flat-square) ![License: GPL--2.0](https://img.shields.io/badge/License-GPL--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **autobrr**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | autobrr |
-| Version | 1.93.0 |
+| Version | 1.94.0 |
 | License | GPL--2.0 |
 
 ## Source
