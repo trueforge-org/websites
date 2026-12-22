@@ -2,7 +2,7 @@
 title: radicale
 ---
 
-![Version: 3.9.3](https://img.shields.io/badge/Version-3.9.3-informational?style=flat-square) ![License: GPL--3.0--or--later](https://img.shields.io/badge/License-GPL--3.0--or--later-informational?style=flat-square)
+![Version: 3.9.4](https://img.shields.io/badge/Version-3.9.4-informational?style=flat-square) ![License: GPL--3.0--or--later](https://img.shields.io/badge/License-GPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **radicale**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | radicale |
-| Version | 3.9.3 |
+| Version | 3.9.4 |
 | License | GPL--3.0--or--later |
 
 ## Source
