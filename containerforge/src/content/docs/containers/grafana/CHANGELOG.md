@@ -17,6 +17,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 13.4.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update grafana/grafana v13.3.2 → v13.4.0 (#6186) • [`332ea9d`](https://github.com/trueforge-org/truecharts/commit/332ea9ddd34e13ad3827a0822b3f0508920fdd37) • [@TrueCharts Bot] (2026-12-16)
 
 ## 13.3.2 • [Train: ]
