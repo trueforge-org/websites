@@ -17,9 +17,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.0.2 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update mastodon/mastodon v4.7.9 → v5.0.2 (#6256) • [`b6e8b64`](https://github.com/trueforge-org/truecharts/commit/b6e8b641f53e103081c07d63a4d5ce6a4be804c7) • [@TrueCharts Bot] (2026-12-16)
 
 ## 4.7.9 • [Train: ]
@@ -29,7 +27,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 4.7.8 • [Train: ]
 
 - fix(deps): update mastodon/mastodon v4.7.6 → v4.7.8 (#6062) • [`0529c6e`](https://github.com/trueforge-org/truecharts/commit/0529c6ede3d24f7fdc3a513ef524f4230d3bfe66) • [@TrueCharts Bot] (2026-12-12)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 4.7.6 • [Train: ]
 
@@ -39,8 +36,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to f01a429 (#4975) • [`9f5521d`](https://github.com/trueforge-org/truecharts/commit/9f5521d99bfd5e41f83d7c866b065da1325cb3aa) • [@TrueCharts Bot] (2026-11-26)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 19cb2ce (#4871) • [`bdc199d`](https://github.com/trueforge-org/truecharts/commit/bdc199d5b5177b4821fa79f9fc142afcdbba9336) • [@TrueCharts Bot] (2026-11-21)
 - fix: verify all apps against the Phase A tests and fix breakage (#4870) • [`12b6e60`](https://github.com/trueforge-org/truecharts/commit/12b6e603188cf3af30cddf785edb37de700fa2a1) • [@Kjeld Schouten] (2026-11-21)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 19cb2ce (#4871) • [`bdc199d`](https://github.com/trueforge-org/truecharts/commit/bdc199d5b5177b4821fa79f9fc142afcdbba9336) • [@TrueCharts Bot] (2026-11-21)
 - node and golang containers -&gt; ubuntu • [`ea93691`](https://github.com/trueforge-org/truecharts/commit/ea93691be9d25807ad8f54c7a3d62c6d64147cc6) • [@Kjeld Schouten] (2026-11-18)
 - fix(deps): update mastodon/mastodon v4.7.4 → v4.7.5 (#4493) • [`a5e1cbb`](https://github.com/trueforge-org/truecharts/commit/a5e1cbb44ab84a069ffef279ba3fae1030c23515) • [@TrueCharts Bot] (2026-11-03)
 
@@ -126,6 +123,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.1 • [Train: ]
 
-- Promote 18 verified-green containers from porting/queues/passing/ to apps/ &#43; fix failing containers (#2124) • [`6bfac98`](https://github.com/trueforge-org/truecharts/commit/6bfac988abc9dd6f7d1b84bc670f36b1f19e9233) • [@Copilot] (2026-04-27)
 - fix(node-dep): update node.js 22.22.0 → 22.22.1 (#2149) • [`a30e9dd`](https://github.com/trueforge-org/truecharts/commit/a30e9dd10645deae0ecf21fe30a5e566a79f2127) • [@TrueCharts Bot] (2026-04-27)
 - chore(node-dep): pin node.js digest to 57a4a36 (#2139) • [`6119199`](https://github.com/trueforge-org/truecharts/commit/6119199ff879a826ea91f89456a2424121a876e8) • [@TrueCharts Bot] (2026-04-27)
+- Promote 18 verified-green containers from porting/queues/passing/ to apps/ &#43; fix failing containers (#2124) • [`6bfac98`](https://github.com/trueforge-org/truecharts/commit/6bfac988abc9dd6f7d1b84bc670f36b1f19e9233) • [@Copilot] (2026-04-27)

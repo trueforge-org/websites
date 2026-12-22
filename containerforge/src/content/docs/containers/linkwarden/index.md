@@ -2,7 +2,7 @@
 title: linkwarden
 ---
 
-![Version: 2.17.0](https://img.shields.io/badge/Version-2.17.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
+![Version: 2.18.0](https://img.shields.io/badge/Version-2.18.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **linkwarden**, including upstrea
 | Field | Value |
 | --- | --- |
 | App | linkwarden |
-| Version | 2.17.0 |
+| Version | 2.18.0 |
 | License | AGPL--3.0 |
 
 ## Source
