@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.36.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(quake3): add quake3 image (#6413) • [`64d857e`](https://github.com/trueforge-org/truecharts/commit/64d857e4dc74e067766b254b6561cd52245554c8) • [@Kjeld Schouten] (2026-12-15)
