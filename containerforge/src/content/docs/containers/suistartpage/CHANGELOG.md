@@ -11,6 +11,18 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
-## 2026.12.22 • [Train: ]
+## 2026.12.17 • [Train: ]
+
+- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)
+
+## 2026.12.16 • [Train: ]
+
+- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)
+
+## 2026.12.15 • [Train: ]
+
+- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)
+
+## 2026.12.14 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)
