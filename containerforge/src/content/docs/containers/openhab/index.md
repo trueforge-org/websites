@@ -2,7 +2,7 @@
 title: openhab
 ---
 
-![Version: 5.2.5](https://img.shields.io/badge/Version-5.2.5-informational?style=flat-square) ![License: EPL--2.0](https://img.shields.io/badge/License-EPL--2.0-informational?style=flat-square)
+![Version: 5.3.0](https://img.shields.io/badge/Version-5.3.0-informational?style=flat-square) ![License: EPL--2.0](https://img.shields.io/badge/License-EPL--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **openhab**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | openhab |
-| Version | 5.2.5 |
+| Version | 5.3.0 |
 | License | EPL--2.0 |
 
 ## Source
