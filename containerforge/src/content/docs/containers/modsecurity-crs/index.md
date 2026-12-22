@@ -2,7 +2,7 @@
 title: modsecurity-crs
 ---
 
-![Version: 4.31.0](https://img.shields.io/badge/Version-4.31.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 4.32.0](https://img.shields.io/badge/Version-4.32.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **modsecurity-crs**, including up
 | Field | Value |
 | --- | --- |
 | App | modsecurity-crs |
-| Version | 4.31.0 |
+| Version | 4.32.0 |
 | License | Apache--2.0 |
 
 ## Source
