@@ -2,15 +2,15 @@
 title: octoprint
 ---
 
-![Version: 21.0.0](https://img.shields.io/badge/Version-21.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.0.2](https://img.shields.io/badge/AppVersion-2.0.2-informational?style=flat-square)
+![Version: 21.0.0](https://img.shields.io/badge/Version-21.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.0.3](https://img.shields.io/badge/AppVersion-2.0.3-informational?style=flat-square)
 
 OctoPrint is the snappy web interface for your 3D printer
 
 ## Chart Sources
 
 - https://github.com/OctoPrint/OctoPrint
-- https://github.com/trueforge-org/truecharts/tree/master/charts/stable/octoprint
 - https://github.com/trueforge-org/containers/tree/main/apps/octoprint
+- https://github.com/trueforge-org/truecharts/tree/master/charts/stable/octoprint
 
 ## Available Documentation
 
