@@ -2,7 +2,7 @@
 title: browserless-chrome
 ---
 
-![Version: 2.66.1](https://img.shields.io/badge/Version-2.66.1-informational?style=flat-square) ![License: SSPL--1.0](https://img.shields.io/badge/License-SSPL--1.0-informational?style=flat-square)
+![Version: 2.67.0](https://img.shields.io/badge/Version-2.67.0-informational?style=flat-square) ![License: SSPL--1.0](https://img.shields.io/badge/License-SSPL--1.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **browserless-chrome**, including
 | Field | Value |
 | --- | --- |
 | App | browserless-chrome |
-| Version | 2.66.1 |
+| Version | 2.67.0 |
 | License | SSPL--1.0 |
 
 ## Source
