@@ -13,10 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.5.3 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- fix(freetube): drop seeding of the unused openbox autostart path (#6540) • [`54f29f9`](https://github.com/trueforge-org/truecharts/commit/54f29f9b00d214c8ecd8d54bdc19004024f787a7) • [@TrueForge Maintainer] (2026-12-16)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)
-- fix(freetube): drop seeding of the unused openbox autostart path (#6540) • [`54f29f9`](https://github.com/trueforge-org/truecharts/commit/54f29f9b00d214c8ecd8d54bdc19004024f787a7) • [@TrueForge Maintainer] (2026-12-16)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 18f6b6d (#5990) • [`f13605b`](https://github.com/trueforge-org/truecharts/commit/f13605b3c664c4c42dc18a33f36bd634ec8d4088) • [@TrueCharts Bot] (2026-12-15)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

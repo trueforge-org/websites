@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.93.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update autobrr/autobrr v1.92.0 → v1.93.0 (#6524) • [`d5d191e`](https://github.com/trueforge-org/truecharts/commit/d5d191e7bf9098f6c6e9a273e65119c245662c15) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.92.0 • [Train: ]
