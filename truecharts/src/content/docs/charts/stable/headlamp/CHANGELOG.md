@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.3.0 • [Train: stable]
+
+- feat(headlamp): update image ghcr.io/headlamp-k8s/headlamp v0.46.0 → v0.47.0 (#57112) • [`0cc867d`](https://github.com/trueforge-org/truecharts/commit/0cc867d395c2f334d1bd2fc2d6329bac6288bf50) • [@TrueCharts Bot] (2026-12-22)
+
 ## 3.2.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.12.1 → 32.15.0 (#56663) • [`b7d5197`](https://github.com/trueforge-org/truecharts/commit/b7d519794b9646cbdc8507a3562d2faf8e00092b) • [@TrueCharts Bot] (2026-12-13)
