@@ -17,6 +17,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.72.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update fclairamb/solidping v0.71.0 → v0.72.0 (#6727) • [`dc5c094`](https://github.com/trueforge-org/truecharts/commit/dc5c0943232ec28e805630b2607e762a326704e2) • [@TrueCharts Bot] (2026-12-20)
 
 ## 0.71.0 • [Train: ]
@@ -34,5 +35,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.61.0 • [Train: ]
 
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
