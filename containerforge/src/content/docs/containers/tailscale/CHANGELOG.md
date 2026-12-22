@@ -32,8 +32,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 5b73e70 (#4782) • [`ab4f13b`](https://github.com/trueforge-org/truecharts/commit/ab4f13b62466f4bce1153d74c5eed143244fb9e1) • [@TrueCharts Bot] (2026-11-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 6694765 (#4733) • [`b03961d`](https://github.com/trueforge-org/truecharts/commit/b03961d5f27ee624523b635f1229f31261c6e0dc) • [@TrueCharts Bot] (2026-11-16)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to cdc35c1 (#4714) • [`f7c8f8b`](https://github.com/trueforge-org/truecharts/commit/f7c8f8bfdc184f75520f24827be39f856021e396) • [@TrueCharts Bot] (2026-11-15)
-- fix(deps): update tailscale/tailscale docker tag v1.104.4 → v1.104.7 (#4684) • [`2b48250`](https://github.com/trueforge-org/truecharts/commit/2b482503c8d678dc539093cb38072d7a3e53da1a) • [@TrueCharts Bot] (2026-11-13)
 - fix(deps): update docker.io/tailscale/tailscale docker tag v1.104.4 → v1.104.7 (#4683) • [`38d5e5f`](https://github.com/trueforge-org/truecharts/commit/38d5e5f7c24629704ff4b6583746c9e39f6d0003) • [@TrueCharts Bot] (2026-11-13)
+- fix(deps): update tailscale/tailscale docker tag v1.104.4 → v1.104.7 (#4684) • [`2b48250`](https://github.com/trueforge-org/truecharts/commit/2b482503c8d678dc539093cb38072d7a3e53da1a) • [@TrueCharts Bot] (2026-11-13)
 
 ## 1.104.4 • [Train: ]
 
@@ -54,8 +54,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 - fix(deps): update tailscale/tailscale docker tag v1.104.1 → v1.104.2 (#4176) • [`737e471`](https://github.com/trueforge-org/truecharts/commit/737e4715af5ae4e67247ac817cc0592186c09118) • [@TrueCharts Bot] (2026-10-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to b5600d4 (#4095) • [`f80daf7`](https://github.com/trueforge-org/truecharts/commit/f80daf76c6eed693d51f4a8cba4cd0011ed7f7be) • [@TrueCharts Bot] (2026-10-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to fbb8b28 (#4108) • [`1c9d0f7`](https://github.com/trueforge-org/truecharts/commit/1c9d0f778988fda9e57b617e4827417564971eb5) • [@TrueCharts Bot] (2026-10-17)
-- feat(deps): update docker.io/tailscale/tailscale docker tag v1.102.5 → v1.104.1 (#4039) • [`c4abb2c`](https://github.com/trueforge-org/truecharts/commit/c4abb2c979c921b99c0cd471dc03984f85e83507) • [@TrueCharts Bot] (2026-10-13)
 - feat(deps): update tailscale/tailscale docker tag v1.102.5 → v1.104.1 (#4040) • [`adc533a`](https://github.com/trueforge-org/truecharts/commit/adc533a50be71e39624bd9b772d72f482457677e) • [@TrueCharts Bot] (2026-10-13)
+- feat(deps): update docker.io/tailscale/tailscale docker tag v1.102.5 → v1.104.1 (#4039) • [`c4abb2c`](https://github.com/trueforge-org/truecharts/commit/c4abb2c979c921b99c0cd471dc03984f85e83507) • [@TrueCharts Bot] (2026-10-13)
 
 ## 1.102.5 • [Train: ]
 
@@ -85,8 +85,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 - fix(deps): update tailscale/tailscale docker tag v1.102.2 → v1.102.3 (#3248) • [`b70cd13`](https://github.com/trueforge-org/truecharts/commit/b70cd13a848cb2b41c4b3b0489bc98a4964b0723) • [@TrueCharts Bot] (2026-08-20)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to b38871f (#3201) • [`e1ec714`](https://github.com/trueforge-org/truecharts/commit/e1ec714f9d4a03d0ffdb783c2dea679a3c1b048c) • [@TrueCharts Bot] (2026-08-19)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to a1011d7 (#3210) • [`fd375c8`](https://github.com/trueforge-org/truecharts/commit/fd375c899a1e3858e3fd0139b1309a321ed7ddcd) • [@TrueCharts Bot] (2026-08-19)
-- feat(deps): update tailscale/tailscale docker tag v1.98.10 → v1.102.2 (#3096) • [`4c51067`](https://github.com/trueforge-org/truecharts/commit/4c510678e2668e4ee4876d4ef3c0a2cc8dde0c8f) • [@TrueCharts Bot] (2026-08-07)
 - feat(deps): update docker.io/tailscale/tailscale docker tag v1.98.10 → v1.102.2 (#3095) • [`795a4e4`](https://github.com/trueforge-org/truecharts/commit/795a4e4134169f428b5255adbbdfab8d1690b359) • [@TrueCharts Bot] (2026-08-07)
+- feat(deps): update tailscale/tailscale docker tag v1.98.10 → v1.102.2 (#3096) • [`4c51067`](https://github.com/trueforge-org/truecharts/commit/4c510678e2668e4ee4876d4ef3c0a2cc8dde0c8f) • [@TrueCharts Bot] (2026-08-07)
 
 ## 1.98.10 • [Train: ]
 
@@ -97,23 +97,23 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 1.98.9 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 2b0e3e5 (#2871) • [`af989e3`](https://github.com/trueforge-org/truecharts/commit/af989e37ab15235dc1c742e6f9b21838ec8bbac6) • [@TrueCharts Bot] (2026-07-21)
+- fix(deps): update tailscale/tailscale docker tag v1.98.8 → v1.98.9 (#2826) • [`f898dfa`](https://github.com/trueforge-org/truecharts/commit/f898dfa71f54f0c6e41f9817aa7c1e7ea1ef7f5a) • [@TrueCharts Bot] (2026-07-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to c17d482 (#2827) • [`9fa7995`](https://github.com/trueforge-org/truecharts/commit/9fa799526c7c9d3b95b4a001dda7fe1fd3a95473) • [@TrueCharts Bot] (2026-07-17)
 - fix(deps): update docker.io/tailscale/tailscale docker tag v1.98.8 → v1.98.9 (#2824) • [`e023250`](https://github.com/trueforge-org/truecharts/commit/e0232506dee146cf4181073ca57cc67cd7d53fcf) • [@TrueCharts Bot] (2026-07-17)
-- fix(deps): update tailscale/tailscale docker tag v1.98.8 → v1.98.9 (#2826) • [`f898dfa`](https://github.com/trueforge-org/truecharts/commit/f898dfa71f54f0c6e41f9817aa7c1e7ea1ef7f5a) • [@TrueCharts Bot] (2026-07-17)
 
 ## 1.98.8 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 68e4815 (#2803) • [`a42791b`](https://github.com/trueforge-org/truecharts/commit/a42791ba8da1db1878f5ca327538ba30837cc4a9) • [@TrueCharts Bot] (2026-07-16)
-- fix(deps): update docker.io/tailscale/tailscale docker tag v1.98.4 → v1.98.8 (#2700) • [`9d3a4bb`](https://github.com/trueforge-org/truecharts/commit/9d3a4bbbc33af8b0258211e7fdeec87b1928a9f4) • [@TrueCharts Bot] (2026-07-07)
 - fix(deps): update tailscale/tailscale docker tag v1.98.4 → v1.98.8 (#2702) • [`7382b6e`](https://github.com/trueforge-org/truecharts/commit/7382b6ed163ec9f843713c7c2246b825e9e324d5) • [@TrueCharts Bot] (2026-07-07)
+- fix(deps): update docker.io/tailscale/tailscale docker tag v1.98.4 → v1.98.8 (#2700) • [`9d3a4bb`](https://github.com/trueforge-org/truecharts/commit/9d3a4bbbc33af8b0258211e7fdeec87b1928a9f4) • [@TrueCharts Bot] (2026-07-07)
 
 ## 1.98.4 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to a79e218 (#2654) • [`14128ad`](https://github.com/trueforge-org/truecharts/commit/14128adf023faac3f2783f4cbe6c5800bb2969c7) • [@TrueCharts Bot] (2026-07-02)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to e566b6c (#2578) • [`699b1a8`](https://github.com/trueforge-org/truecharts/commit/699b1a887a97f5ea3d60396382655b32f1489928) • [@TrueCharts Bot] (2026-06-26)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 5cb91be (#2540) • [`1066942`](https://github.com/trueforge-org/truecharts/commit/1066942d16d1205097ba555d52015cc17884d60f) • [@TrueCharts Bot] (2026-06-22)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to c21fcd8 (#2464) • [`20cfabc`](https://github.com/trueforge-org/truecharts/commit/20cfabc16f0cf777e74ef91b282ac0d187db8415) • [@TrueCharts Bot] (2026-06-08)
 - feat(deps): update docker.io/tailscale/tailscale docker tag v1.96.5 → v1.98.4 (#2435) • [`40e8a37`](https://github.com/trueforge-org/truecharts/commit/40e8a37d47887f59ec4f5673ed74b38ef1f26dc0) • [@TrueCharts Bot] (2026-06-08)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to c21fcd8 (#2464) • [`20cfabc`](https://github.com/trueforge-org/truecharts/commit/20cfabc16f0cf777e74ef91b282ac0d187db8415) • [@TrueCharts Bot] (2026-06-08)
 
 ## 1.96.5 • [Train: ]
 
@@ -140,25 +140,25 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to cc82810 (#1730) • [`fba0e4c`](https://github.com/trueforge-org/truecharts/commit/fba0e4cb9838b3e432a4dc6854905fb7c09c36b0) • [@TrueCharts Bot] (2026-04-07)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to 1685c0f (#1696) • [`64d05ad`](https://github.com/trueforge-org/truecharts/commit/64d05ad1bb1da5beb109e92fc7aece41925f51ed) • [@TrueCharts Bot] (2026-03-29)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.04 docker digest digest to 8f6de6a (#1685) • [`321716c`](https://github.com/trueforge-org/truecharts/commit/321716c160d4572147dcda1c8ae42f23a25ee2a5) • [@TrueCharts Bot] (2026-03-29)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to e550737 (#1480) • [`d8ea9e3`](https://github.com/trueforge-org/truecharts/commit/d8ea9e3403e31b7602a787361a314c7d0cee81c8) • [@TrueCharts Bot] (2026-02-21)
+- chore: test tests (#1467) • [`6d9a63e`](https://github.com/trueforge-org/truecharts/commit/6d9a63e332da940dc8d94fb29cbd1118840cf077) • [@Kjeld Schouten] (2026-02-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 654a659 (#1496) • [`fbfbee6`](https://github.com/trueforge-org/truecharts/commit/fbfbee6dae22b93890f78a384abcc16c1ddb5138) • [@TrueCharts Bot] (2026-02-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 63879ad (#1481) • [`b49359f`](https://github.com/trueforge-org/truecharts/commit/b49359f2585ed49985b911ab9e60950a0be221ea) • [@TrueCharts Bot] (2026-02-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 1c87476 (#1511) • [`0556001`](https://github.com/trueforge-org/truecharts/commit/0556001d37198a73ecdf76d3e7e61153479a1635) • [@TrueCharts Bot] (2026-02-21)
-- chore: test tests (#1467) • [`6d9a63e`](https://github.com/trueforge-org/truecharts/commit/6d9a63e332da940dc8d94fb29cbd1118840cf077) • [@Kjeld Schouten] (2026-02-21)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to e550737 (#1480) • [`d8ea9e3`](https://github.com/trueforge-org/truecharts/commit/d8ea9e3403e31b7602a787361a314c7d0cee81c8) • [@TrueCharts Bot] (2026-02-21)
 - feat: move to new trueforge backed container tests (#1466) • [`540a92f`](https://github.com/trueforge-org/truecharts/commit/540a92f30e737b59381922e88d19ceec21e98408) • [@Kjeld Schouten] (2026-02-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 36c48bc (#1429) • [`9986831`](https://github.com/trueforge-org/truecharts/commit/9986831fce5097b2010855f49d79c7d6a8f3f435) • [@TrueCharts Bot] (2026-02-19)
 - Ensure all app images include `container-test.yaml` at `/container-test.yaml` (#1409) • [`b73ea3e`](https://github.com/trueforge-org/truecharts/commit/b73ea3e55512041b09597b4ab20afc48e0e39945) • [@Copilot] (2026-02-19)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 36c48bc (#1429) • [`9986831`](https://github.com/trueforge-org/truecharts/commit/9986831fce5097b2010855f49d79c7d6a8f3f435) • [@TrueCharts Bot] (2026-02-19)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 3209530 (#1412) • [`35d202d`](https://github.com/trueforge-org/truecharts/commit/35d202ded32a6d7d3c2db09712c5564fe20ff7ee) • [@TrueCharts Bot] (2026-02-19)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to a42a7b2 (#1376) • [`2464753`](https://github.com/trueforge-org/truecharts/commit/2464753c722199f968787e129c59f88f237b30e1) • [@TrueCharts Bot] (2026-02-18)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 6064d5a (#1362) • [`a9c2bb2`](https://github.com/trueforge-org/truecharts/commit/a9c2bb27f78d8ff466edd48a4cab5b9b24f9e9eb) • [@TrueCharts Bot] (2026-02-18)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to a42a7b2 (#1376) • [`2464753`](https://github.com/trueforge-org/truecharts/commit/2464753c722199f968787e129c59f88f237b30e1) • [@TrueCharts Bot] (2026-02-18)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to e964996 (#1347) • [`a206058`](https://github.com/trueforge-org/truecharts/commit/a206058dcea4f053707f1f60a5f2a1c70029b45d) • [@TrueCharts Bot] (2026-02-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 7f4b4df (#1331) • [`a24ad5e`](https://github.com/trueforge-org/truecharts/commit/a24ad5e7a9bed1984d82cd9eff3b54985a3c09c9) • [@TrueCharts Bot] (2026-02-17)
-- feat: python update and test fix (#1231) • [`6726e6e`](https://github.com/trueforge-org/truecharts/commit/6726e6e27dd2429860696d81844654f9f6e88611) • [@Kjeld Schouten] (2026-02-16)
 - fix(ci): correct ubuntu:24.4.0 digest to 5348eb7 (#1272) • [`94a3bb3`](https://github.com/trueforge-org/truecharts/commit/94a3bb35723fda2de6261bf3aee87bde79b4cec5) • [@Copilot] (2026-02-16)
+- feat: python update and test fix (#1231) • [`6726e6e`](https://github.com/trueforge-org/truecharts/commit/6726e6e27dd2429860696d81844654f9f6e88611) • [@Kjeld Schouten] (2026-02-16)
+- feat: move go testing to runtime instead of go test -v (#1235) • [`3c9d92a`](https://github.com/trueforge-org/truecharts/commit/3c9d92a388d6c3271d4da542f236e8fdbe5de3a5) • [@Kjeld Schouten] (2026-02-16)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 5d05227 (#1251) • [`94b1945`](https://github.com/trueforge-org/truecharts/commit/94b1945d051c20186c519345781fac62acc476d0) • [@TrueCharts Bot] (2026-02-16)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:24.4.0 docker digest digest to 9a693d4 (#1212) • [`2d0d19e`](https://github.com/trueforge-org/truecharts/commit/2d0d19e64e0529573d339654efe15a834c20e9f4) • [@TrueCharts Bot] (2026-02-16)
-- feat: move go testing to runtime instead of go test -v (#1235) • [`3c9d92a`](https://github.com/trueforge-org/truecharts/commit/3c9d92a388d6c3271d4da542f236e8fdbe5de3a5) • [@Kjeld Schouten] (2026-02-16)
-- update test yaml files • [`c449680`](https://github.com/trueforge-org/truecharts/commit/c4496802f6497d5444cc9a164d6d96b0a3955df7) • [@Kjeld Schouten] (2026-02-15)
-- fix(tailscale): scope PR to tailscale app and pin upstream binary source version (#1174) • [`5f120ea`](https://github.com/trueforge-org/truecharts/commit/5f120ea9d6e50798514c90109bceb32ac37ce6ef) • [@Copilot] (2026-02-15)
 - setup initial work on container-test.yaml files • [`7cabf85`](https://github.com/trueforge-org/truecharts/commit/7cabf85c2d9de84a2525cf303d3a5aef62b21309) • [@Kjeld Schouten] (2026-02-15)
+- update test yaml files • [`c449680`](https://github.com/trueforge-org/truecharts/commit/c4496802f6497d5444cc9a164d6d96b0a3955df7) • [@Kjeld Schouten] (2026-02-15)
 - test: standardize all container tests on shared image helper pattern (#1184) • [`a0ed683`](https://github.com/trueforge-org/truecharts/commit/a0ed68388c83990e063b6ec632f181272f1cdf27) • [@Copilot] (2026-02-15)
+- fix(tailscale): scope PR to tailscale app and pin upstream binary source version (#1174) • [`5f120ea`](https://github.com/trueforge-org/truecharts/commit/5f120ea9d6e50798514c90109bceb32ac37ce6ef) • [@Copilot] (2026-02-15)
