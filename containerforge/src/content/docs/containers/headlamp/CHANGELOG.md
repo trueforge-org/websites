@@ -11,6 +11,11 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.47.0 • [Train: ]
+
+- feat(deps): update headlamp-k8s/headlamp v0.46.0 → v0.47.0 (#6883) • [`a6f2906`](https://github.com/trueforge-org/truecharts/commit/a6f29068dd9550e1c9e6d83c1991424c2a4e046c) • [@TrueCharts Bot] (2026-12-22)
+
 ## 0.46.0 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)

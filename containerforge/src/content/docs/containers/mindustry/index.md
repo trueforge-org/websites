@@ -2,7 +2,7 @@
 title: mindustry
 ---
 
-![Version: 160.8](https://img.shields.io/badge/Version-160.8-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: 160.9](https://img.shields.io/badge/Version-160.9-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **mindustry**, including upstream
 | Field | Value |
 | --- | --- |
 | App | mindustry |
-| Version | 160.8 |
+| Version | 160.9 |
 | License | GPL--3.0--only |
 
 ## Source

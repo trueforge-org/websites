@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 160.9.0 • [Train: ]
+
+- feat(deps): update anuken/mindustry v160.8 → v160.9 (#6882) • [`2a3cfd0`](https://github.com/trueforge-org/truecharts/commit/2a3cfd058fbe44a40b57a4bd1dec8a4ab6d09680) • [@TrueCharts Bot] (2026-12-22)
+
 ## 160.8.0 • [Train: ]
 
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 2cde933 (#6640) • [`cf5cac1`](https://github.com/trueforge-org/truecharts/commit/cf5cac170ea120c124979b820cfa76d482e73fbe) • [@TrueCharts Bot] (2026-12-21)
