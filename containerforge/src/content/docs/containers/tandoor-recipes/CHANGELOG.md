@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.7.12 • [Train: ]
+
+- fix(deps): update tandoorrecipes/recipes 2.7.11 → 2.7.12 (#6962) • [`219f3e9`](https://github.com/trueforge-org/truecharts/commit/219f3e97cf38a3efd2ef8e24cfbaa423e84dd1de) • [@TrueCharts Bot] (2026-12-23)
+
 ## 2.7.11 • [Train: ]
 
 - fix(deps): update tandoorrecipes/recipes 2.7.10 → 2.7.11 (#6859) • [`9ee897c`](https://github.com/trueforge-org/truecharts/commit/9ee897c72253ffc80d588318cd0ec34bf4a64a5d) • [@TrueCharts Bot] (2026-12-21)
@@ -21,6 +25,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.7.9 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(tandoor-recipes): add tandoor-recipes image (#6425) • [`ab34fd1`](https://github.com/trueforge-org/truecharts/commit/ab34fd1e59636a1bcea0f32b772c9106e65f627c) • [@Kjeld Schouten] (2026-12-15)

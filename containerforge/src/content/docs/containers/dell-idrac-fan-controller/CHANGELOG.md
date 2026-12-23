@@ -13,14 +13,11 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.116.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update tigerblue77/dell_idrac_fan_controller_docker v1.115 → v1.116 (#6702) • [`28f1fe3`](https://github.com/trueforge-org/truecharts/commit/28f1fe3e865b204f66e375d018ffd386a62858f3) • [@TrueCharts Bot] (2026-12-18)
 
 ## 1.115.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update tigerblue77/dell_idrac_fan_controller_docker v1.114 → v1.115 (#6601) • [`d51a6fb`](https://github.com/trueforge-org/truecharts/commit/d51a6fba271cc3c9b9c8782eb8f9fd4cbd22ac6c) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 
 ## 1.114.0 • [Train: ]
 
