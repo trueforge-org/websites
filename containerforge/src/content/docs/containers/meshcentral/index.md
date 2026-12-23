@@ -2,7 +2,7 @@
 title: meshcentral
 ---
 
-![Version: 1.3.2](https://img.shields.io/badge/Version-1.3.2-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 1.3.3](https://img.shields.io/badge/Version-1.3.3-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **meshcentral**, including upstre
 | Field | Value |
 | --- | --- |
 | App | meshcentral |
-| Version | 1.3.2 |
+| Version | 1.3.3 |
 | License | Apache--2.0 |
 
 ## Source

@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2024.8.7 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(remotely): add remotely image (#6416) • [`08007aa`](https://github.com/trueforge-org/truecharts/commit/08007aae91bf938f83f0cb2b7d502cf95db17d76) • [@Kjeld Schouten] (2026-12-15)
