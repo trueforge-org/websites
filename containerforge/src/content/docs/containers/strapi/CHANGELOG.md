@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.67.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update @strapi/strapi 5.66.0 → 5.67.0 (#6529) • [`1fc6297`](https://github.com/trueforge-org/truecharts/commit/1fc629750ef96f9ebdea26ec0fcb983b935b740f) • [@TrueCharts Bot] (2026-12-16)
 
 ## 5.66.0 • [Train: ]
