@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.19.0 • [Train: stable]
+
+- feat(solidping): update image ghcr.io/fclairamb/solidping 0.76.0 → 0.77.0 (#57179) • [`43458b4`](https://github.com/trueforge-org/truecharts/commit/43458b406dae3ab3737b09dac26366a09cd4a603) • [@TrueCharts Bot] (2026-12-23)
+
 ## 2.18.0 • [Train: stable]
 
 - feat(solidping): update image ghcr.io/fclairamb/solidping 0.75.0 → 0.76.0 (#57156) • [`5b67569`](https://github.com/trueforge-org/truecharts/commit/5b6756998002aceb5d33a136fea5498c253b9b81) • [@TrueCharts Bot] (2026-12-22)
@@ -213,8 +217,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.2.2 • [Train: stable]
 
-- fix(solidping): update image ghcr.io/fclairamb/solidping 0.40.0 → 0.40.1 (#53741) • [`cf8b2c5`](https://github.com/trueforge-org/truecharts/commit/cf8b2c550f90b059213cef2d4aac84e9d0776ddc) • [@TrueCharts Bot] (2026-10-19)
 - fix(helm-deps): update chart common 30.2.2 → 30.2.4 (#53735) • [`7bf2ad2`](https://github.com/trueforge-org/truecharts/commit/7bf2ad201e0ecfaa048f44693161c7ef95aeb9f0) • [@TrueCharts Bot] (2026-10-19)
+- fix(solidping): update image ghcr.io/fclairamb/solidping 0.40.0 → 0.40.1 (#53741) • [`cf8b2c5`](https://github.com/trueforge-org/truecharts/commit/cf8b2c550f90b059213cef2d4aac84e9d0776ddc) • [@TrueCharts Bot] (2026-10-19)
 
 ## 1.2.1 • [Train: stable]
 
