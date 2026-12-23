@@ -9,6 +9,8 @@ tags:
   - "clustertool"
 ---
 
+# 🎄 A Christmas gift for your homelab
+
 Just in time for Christmas, **ClusterTool v5.2.0** is here! 🎄
 
 We're excited to bring you support for **Talos v1.15.0** and **Kubernetes v1.38.0**,
