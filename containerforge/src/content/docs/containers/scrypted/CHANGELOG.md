@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.150.0 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update @scrypted/server 0.147.0 → 0.150.0 (#6105) • [`eab0646`](https://github.com/trueforge-org/truecharts/commit/eab0646b4aa361012c58e01d08bd4253fbae5922) • [@TrueCharts Bot] (2026-12-12)
