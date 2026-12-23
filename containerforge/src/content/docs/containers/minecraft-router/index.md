@@ -2,7 +2,7 @@
 title: minecraft-router
 ---
 
-![Version: 1.58.2](https://img.shields.io/badge/Version-1.58.2-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 1.58.3](https://img.shields.io/badge/Version-1.58.3-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **minecraft-router**, including u
 | Field | Value |
 | --- | --- |
 | App | minecraft-router |
-| Version | 1.58.2 |
+| Version | 1.58.3 |
 | License | MIT |
 
 ## Source

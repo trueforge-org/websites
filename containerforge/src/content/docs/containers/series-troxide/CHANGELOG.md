@@ -13,9 +13,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.5.1 • [Train: ]
 
-- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)
 - BREAKING CHANGE(ubuntu-dep): Update ghcr.io/trueforge-org/ubuntu Docker tag 24.04 → 26.04 (#6262) • [`cf37b0c`](https://github.com/trueforge-org/truecharts/commit/cf37b0ccde0923f62ea672cc442367d4b8989525) • [@TrueCharts Bot] (2026-12-16)
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)
+- chore(deps): pin dependencies (#6439) • [`68c0110`](https://github.com/trueforge-org/truecharts/commit/68c0110b75dd4c5ed3e2536bc2a4f573b7fa3497) • [@TrueCharts Bot] (2026-12-15)
 - chore(ubuntu-dep): pin ghcr.io/trueforge-org/ubuntu docker tag digest to fdcc4e2 (#6440) • [`4451a0d`](https://github.com/trueforge-org/truecharts/commit/4451a0d15201dbcbf2107c49f0ffe0f97b14d52d) • [@TrueCharts Bot] (2026-12-15)
 - feat(series-troxide): add series-troxide image (#6418) • [`451612f`](https://github.com/trueforge-org/truecharts/commit/451612fa1b9374c22d36c084730b83481679477d) • [@Kjeld Schouten] (2026-12-15)
-- chore(deps): pin dependencies (#6439) • [`68c0110`](https://github.com/trueforge-org/truecharts/commit/68c0110b75dd4c5ed3e2536bc2a4f573b7fa3497) • [@TrueCharts Bot] (2026-12-15)
