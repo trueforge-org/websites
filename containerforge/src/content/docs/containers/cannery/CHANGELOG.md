@@ -21,6 +21,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.5.17 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update shibaobun/cannery 1.5.16 → 1.5.17 (#6575) • [`00c19fc`](https://github.com/trueforge-org/truecharts/commit/00c19fcb32c5c41d01857f36e4515c5b97326214) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.5.16 • [Train: ]
