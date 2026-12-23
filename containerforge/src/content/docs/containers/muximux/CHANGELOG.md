@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.7.7 • [Train: ]
+
+- fix(deps): update mescon/muximux v3.7.6 → v3.7.7 (#6987) • [`6619848`](https://github.com/trueforge-org/truecharts/commit/6619848d2373d3174a32f81991a1289272592864) • [@TrueCharts Bot] (2026-12-23)
+
 ## 3.7.6 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

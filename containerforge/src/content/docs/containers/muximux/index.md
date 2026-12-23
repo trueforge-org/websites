@@ -2,7 +2,7 @@
 title: muximux
 ---
 
-![Version: v3.7.6](https://img.shields.io/badge/Version-v3.7.6-informational?style=flat-square) ![License: GPL--2.0](https://img.shields.io/badge/License-GPL--2.0-informational?style=flat-square)
+![Version: v3.7.7](https://img.shields.io/badge/Version-v3.7.7-informational?style=flat-square) ![License: GPL--2.0](https://img.shields.io/badge/License-GPL--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **muximux**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | muximux |
-| Version | v3.7.6 |
+| Version | v3.7.7 |
 | License | GPL--2.0 |
 
 ## Source

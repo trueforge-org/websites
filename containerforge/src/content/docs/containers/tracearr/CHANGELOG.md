@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.4.0 • [Train: ]
+
+- feat(deps): update connorgallopo/tracearr v3.3.3 → v3.4.0 (#6984) • [`aaf358b`](https://github.com/trueforge-org/truecharts/commit/aaf358b4f27bbf210b7e391f1541a2b493e3b584) • [@TrueCharts Bot] (2026-12-23)
+
 ## 3.3.3 • [Train: ]
 
 - feat(deps): update pnpm 12.29.0 → 12.30.1 (#6698) • [`16bd3e6`](https://github.com/trueforge-org/truecharts/commit/16bd3e6c1287d46a1275f8b706f9f8c3681cbc1e) • [@TrueCharts Bot] (2026-12-21)
@@ -18,8 +22,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.3.2 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update connorgallopo/tracearr v3.3.1 → v3.3.2 (#6450) • [`ffaec3d`](https://github.com/trueforge-org/truecharts/commit/ffaec3d7f82265d00257913d782cd128ac741104) • [@TrueCharts Bot] (2026-12-15)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 
 ## 3.3.1 • [Train: ]
 
