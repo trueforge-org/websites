@@ -14,8 +14,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 28.5.0 • [Train: ]
 
 - feat(deps): update go-gitea/gitea v28.4.0 → v28.5.0 (#6668) • [`cefff02`](https://github.com/trueforge-org/truecharts/commit/cefff025d1b74e2b378442266b7837c05c4f87b0) • [@TrueCharts Bot] (2026-12-21)
-
-## 28.4.0 • [Train: ]
-
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
