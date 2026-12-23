@@ -2,7 +2,7 @@
 title: openobserve
 ---
 
-![Version: v1.2.0](https://img.shields.io/badge/Version-v1.2.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
+![Version: v1.3.0](https://img.shields.io/badge/Version-v1.3.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **openobserve**, including upstre
 | Field | Value |
 | --- | --- |
 | App | openobserve |
-| Version | v1.2.0 |
+| Version | v1.3.0 |
 | License | AGPL--3.0 |
 
 ## Source

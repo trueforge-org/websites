@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.3.0 • [Train: ]
+
+- feat(deps): update openobserve/openobserve v1.2.0 → v1.3.0 (#6952) • [`743aad9`](https://github.com/trueforge-org/truecharts/commit/743aad984878ff5311ad247b049d8200726d8c1a) • [@TrueCharts Bot] (2026-12-23)
+
 ## 1.2.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)

@@ -18,8 +18,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 5.0.2 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update mastodon/mastodon v4.7.9 → v5.0.2 (#6256) • [`b6e8b64`](https://github.com/trueforge-org/truecharts/commit/b6e8b641f53e103081c07d63a4d5ce6a4be804c7) • [@TrueCharts Bot] (2026-12-16)
 
 ## 4.7.9 • [Train: ]
@@ -28,8 +28,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.7.8 • [Train: ]
 
-- fix(deps): update mastodon/mastodon v4.7.6 → v4.7.8 (#6062) • [`0529c6e`](https://github.com/trueforge-org/truecharts/commit/0529c6ede3d24f7fdc3a513ef524f4230d3bfe66) • [@TrueCharts Bot] (2026-12-12)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update mastodon/mastodon v4.7.6 → v4.7.8 (#6062) • [`0529c6e`](https://github.com/trueforge-org/truecharts/commit/0529c6ede3d24f7fdc3a513ef524f4230d3bfe66) • [@TrueCharts Bot] (2026-12-12)
 
 ## 4.7.6 • [Train: ]
 
@@ -77,8 +77,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - feat(node-dep): update node.js 24.19.0 → 24.20.0 (#3348) • [`a81c557`](https://github.com/trueforge-org/truecharts/commit/a81c557c62eb1e838d8214a4b99a790a971a2bf0) • [@TrueCharts Bot] (2026-08-27)
 - chore(node-dep): update node.js digest to 9bb5ae1 (#3281) • [`46b37b2`](https://github.com/trueforge-org/truecharts/commit/46b37b2b6f2858ae936fbbed46421a2c871e5397) • [@TrueCharts Bot] (2026-08-21)
-- chore(node-dep): update node.js digest to e4a650b (#3204) • [`57a9a3c`](https://github.com/trueforge-org/truecharts/commit/57a9a3c17b9e2f0866f9a1b91b7790ba4d54fd70) • [@TrueCharts Bot] (2026-08-20)
 - feat(deps): update mastodon/mastodon v4.6.6 → v4.7.0 (#3250) • [`0a3151a`](https://github.com/trueforge-org/truecharts/commit/0a3151a722606311d3dc1342568749180a30679f) • [@TrueCharts Bot] (2026-08-20)
+- chore(node-dep): update node.js digest to e4a650b (#3204) • [`57a9a3c`](https://github.com/trueforge-org/truecharts/commit/57a9a3c17b9e2f0866f9a1b91b7790ba4d54fd70) • [@TrueCharts Bot] (2026-08-20)
 
 ## 4.6.6 • [Train: ]
 
