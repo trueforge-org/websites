@@ -37,8 +37,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.16.5 • [Train: ]
 
-- fix(deps): update jesec/flood v4.16.4 → v4.16.5 (#6054) • [`b820c7e`](https://github.com/trueforge-org/truecharts/commit/b820c7e8de468396a1741ab4c58d7911c21780d1) • [@TrueCharts Bot] (2026-12-12)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update jesec/flood v4.16.4 → v4.16.5 (#6054) • [`b820c7e`](https://github.com/trueforge-org/truecharts/commit/b820c7e8de468396a1741ab4c58d7911c21780d1) • [@TrueCharts Bot] (2026-12-12)
 
 ## 4.16.4 • [Train: ]
 

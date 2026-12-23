@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.0.0 • [Train: ]
 
+- feat(deps): update lexiforest/curl-impersonate v2.4.2 → v2.5.0 (#6978) • [`10eccdf`](https://github.com/trueforge-org/truecharts/commit/10eccdf1cf1d343e2e8a50aa3267b1f6a27b919f) • [@TrueCharts Bot] (2026-12-23)
 - BREAKING CHANGE(deps): Update RSS-Bridge/rss-bridge 2025-08-05 → 2026-12-19 (#6818) • [`33905bf`](https://github.com/trueforge-org/truecharts/commit/33905bf0ead0591179ca8a7660f60eefc197482a) • [@TrueCharts Bot] (2026-12-21)
 
 ## 2025.0.0 • [Train: ]
