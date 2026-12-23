@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.0.1 • [Train: ]
+
+- fix(deps): update advplyr/audiobookshelf v3.0.0 → v3.0.1 (#6938) • [`c318c37`](https://github.com/trueforge-org/truecharts/commit/c318c37a7338883aab47917251080ee2a1d5f419) • [@TrueCharts Bot] (2026-12-23)
+
 ## 3.0.0 • [Train: ]
 
 - BREAKING CHANGE(deps): Update advplyr/audiobookshelf v2.39.0 → v3.0.0 (#6811) • [`bdc3fc2`](https://github.com/trueforge-org/truecharts/commit/bdc3fc28aea6028d1da231bd16c65fe05db3e520) • [@TrueCharts Bot] (2026-12-21)
