@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.15.4 • [Train: ]
+
+- fix(deps): update etesync/server v0.15.3 → v0.15.4 (#6982) • [`6b417d9`](https://github.com/trueforge-org/truecharts/commit/6b417d9434624d41bb1f03e08b9ed5b52385c05c) • [@TrueCharts Bot] (2026-12-23)
+
 ## 0.15.3 • [Train: ]
 
 - fix(deps): update etesync/server v0.15.2 → v0.15.3 (#6923) • [`ab6d2c7`](https://github.com/trueforge-org/truecharts/commit/ab6d2c7de829867b5d0500f4c244e9f85166d96c) • [@TrueCharts Bot] (2026-12-22)
