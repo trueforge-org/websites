@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 14.5.9 • [Train: stable]
+
+- fix(stirling-pdf): update image ghcr.io/stirling-tools/s-pdf 3.6.2 → 3.6.3 (#57271) • [`334d5f4`](https://github.com/trueforge-org/truecharts/commit/334d5f4f720092edb8a1e759ac4ca39c33e0435a) • [@TrueCharts Bot] (2026-12-24)
+
 ## 14.5.6 • [Train: stable]
 
 - fix(stirling-pdf): update image ghcr.io/stirling-tools/s-pdf 3.6.1 → 3.6.2 (#56912) • [`e0e6822`](https://github.com/trueforge-org/truecharts/commit/e0e6822aa5d7a5831f5ddff9bdc95633a4fa503a) • [@TrueCharts Bot] (2026-12-18)
