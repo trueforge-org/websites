@@ -2,7 +2,7 @@
 title: filebrowser
 ---
 
-![Version: 16.1.0](https://img.shields.io/badge/Version-16.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.63.23](https://img.shields.io/badge/AppVersion-2.63.23-informational?style=flat-square)
+![Version: 16.1.1](https://img.shields.io/badge/Version-16.1.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.63.23](https://img.shields.io/badge/AppVersion-2.63.23-informational?style=flat-square)
 
 FileBrowser Quantum provides a file managing interface within a specified directory
 
