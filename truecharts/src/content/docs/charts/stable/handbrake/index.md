@@ -2,7 +2,7 @@
 title: handbrake
 ---
 
-![Version: 29.4.1](https://img.shields.io/badge/Version-29.4.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 26.12.2](https://img.shields.io/badge/AppVersion-26.12.2-informational?style=flat-square)
+![Version: 29.4.2](https://img.shields.io/badge/Version-29.4.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 26.12.3](https://img.shields.io/badge/AppVersion-26.12.3-informational?style=flat-square)
 
 HandBrake is a tool for converting video from nearly any format to a selection of modern, widely supported codecs.
 

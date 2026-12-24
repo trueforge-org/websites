@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.4.1 • [Train: stable]
+
+- fix(dispatcharr): update image ghcr.io/dispatcharr/dispatcharr 0.35.0 → 0.35.1 (#57211) • [`e5be34f`](https://github.com/trueforge-org/truecharts/commit/e5be34ffdc1a1686e37c6947c5b73f8c9dfa6c23) • [@TrueCharts Bot] (2026-12-24)
+
 ## 4.4.0 • [Train: stable]
 
 - feat(dispatcharr): update image ghcr.io/dispatcharr/dispatcharr 0.34.1 → 0.35.0 (#57064) • [`47a91e9`](https://github.com/trueforge-org/truecharts/commit/47a91e91819d9022f230b44df8f426954736b7cc) • [@TrueCharts Bot] (2026-12-21)

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.1.1 • [Train: incubator]
+
+- fix(forgejo): update image codeberg.org/forgejo/forgejo 17.0.4 → 17.0.5 (#57214) • [`b770cc5`](https://github.com/trueforge-org/truecharts/commit/b770cc5fa2fb59da3b3b3211d1dab3d0ba619260) • [@TrueCharts Bot] (2026-12-24)
+
 ## 0.1.0 • [Train: incubator]
 
 - Commit daily changes • [`3941be9`](https://github.com/trueforge-org/truecharts/commit/3941be9aa794bf47b2099abe41a5e1e4855eb636) • [@TrueCharts-Bot] (2026-12-23)
