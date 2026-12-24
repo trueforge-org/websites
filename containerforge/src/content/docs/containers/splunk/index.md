@@ -2,7 +2,7 @@
 title: splunk
 ---
 
-![Version: 10.6.2](https://img.shields.io/badge/Version-10.6.2-informational?style=flat-square) ![License: LicenseRef--Splunk--General--Terms](https://img.shields.io/badge/License-LicenseRef--Splunk--General--Terms-informational?style=flat-square)
+![Version: 10.9.0](https://img.shields.io/badge/Version-10.9.0-informational?style=flat-square) ![License: LicenseRef--Splunk--General--Terms](https://img.shields.io/badge/License-LicenseRef--Splunk--General--Terms-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **splunk**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | splunk |
-| Version | 10.6.2 |
+| Version | 10.9.0 |
 | License | LicenseRef--Splunk--General--Terms |
 
 ## Source
