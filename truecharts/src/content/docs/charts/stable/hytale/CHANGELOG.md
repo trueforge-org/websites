@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.2.2 • [Train: stable]
+
+- chore(hytale): update image oci.trueforge.org/containerforge/hytale digest to f3a1074 (#57227) • [`eec7d32`](https://github.com/trueforge-org/truecharts/commit/eec7d32bccc250e272ed1c7894f4e4c108547d7c) • [@TrueCharts Bot] (2026-12-24)
+
 ## 4.2.1 • [Train: stable]
 
 - chore(hytale): update image oci.trueforge.org/containerforge/hytale digest to e93e8b0 (#56865) • [`1299834`](https://github.com/trueforge-org/truecharts/commit/1299834a4d7f3c34274d2b36f1c585aedc1d420a) • [@TrueCharts Bot] (2026-12-17)

@@ -2,7 +2,7 @@
 title: requestrr
 ---
 
-![Version: 16.2.1](https://img.shields.io/badge/Version-16.2.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.1.12](https://img.shields.io/badge/AppVersion-2.1.12-informational?style=flat-square)
+![Version: 16.2.2](https://img.shields.io/badge/Version-16.2.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.1.13](https://img.shields.io/badge/AppVersion-2.1.13-informational?style=flat-square)
 
 Requestrr is a chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat.
 
