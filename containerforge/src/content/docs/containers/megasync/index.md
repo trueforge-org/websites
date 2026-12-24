@@ -2,7 +2,7 @@
 title: megasync
 ---
 
-![Version: 6.7.1-1.1](https://img.shields.io/badge/Version-6.7.1-1.1-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
+![Version: 7.0.1-1.1](https://img.shields.io/badge/Version-7.0.1-1.1-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **megasync**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | megasync |
-| Version | 6.7.1-1.1 |
+| Version | 7.0.1-1.1 |
 | License | UNVERIFIED |
 
 ## Source

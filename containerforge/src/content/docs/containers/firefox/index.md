@@ -2,7 +2,7 @@
 title: firefox
 ---
 
-![Version: 161.0](https://img.shields.io/badge/Version-161.0-informational?style=flat-square) ![License: MPL--2.0](https://img.shields.io/badge/License-MPL--2.0-informational?style=flat-square)
+![Version: 162.0.2](https://img.shields.io/badge/Version-162.0.2-informational?style=flat-square) ![License: MPL--2.0](https://img.shields.io/badge/License-MPL--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **firefox**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | firefox |
-| Version | 161.0 |
+| Version | 162.0.2 |
 | License | MPL--2.0 |
 
 ## Source

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 7.0.1 • [Train: ]
+
+- BREAKING CHANGE(deps): Update megasync 6.7.1-1.1 → 7.0.1-1.1 (#7074) • [`622c8c5`](https://github.com/trueforge-org/truecharts/commit/622c8c54e89cc72e87bdd42cf4e58a68eb31968b) • [@TrueCharts Bot] (2026-12-24)
+
 ## 6.7.1 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

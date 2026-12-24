@@ -13,5 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.6.4 • [Train: ]
 
+- fix(containers): repair ten apps that fail on Python 3.15 or Node 26 (#7075) • [`60ccd5a`](https://github.com/trueforge-org/truecharts/commit/60ccd5ab285752b58fb515a22757f002918e21a3) • [@TrueForge Maintainer] (2026-12-24)
 - feat(python-dep): update ghcr.io/trueforge-org/python docker tag (#6009) • [`7aa3bd6`](https://github.com/trueforge-org/truecharts/commit/7aa3bd6bf9ea558f61a91896b3157dbbec99c6bd) • [@TrueCharts Bot] (2026-12-16)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
