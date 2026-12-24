@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.6.0 • [Train: ]
+
+- feat(deps): update libredb/libredb-studio 2.5.0 → 2.6.0 (#7001) • [`9e1c788`](https://github.com/trueforge-org/truecharts/commit/9e1c788a40a66a6f8cc7fcfe6dda2b73f738fb8c) • [@TrueCharts Bot] (2026-12-24)
+
 ## 2.5.0 • [Train: ]
 
 - feat(deps): update libredb/libredb-studio 2.4.0 → 2.5.0 (#6796) • [`fce5e85`](https://github.com/trueforge-org/truecharts/commit/fce5e8540a87b666b3c144cc5a578e790641314e) • [@TrueCharts Bot] (2026-12-20)

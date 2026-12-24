@@ -2,7 +2,7 @@
 title: miniflux
 ---
 
-![Version: 2.3.6](https://img.shields.io/badge/Version-2.3.6-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 2.3.7](https://img.shields.io/badge/Version-2.3.7-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **miniflux**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | miniflux |
-| Version | 2.3.6 |
+| Version | 2.3.7 |
 | License | Apache--2.0 |
 
 ## Source

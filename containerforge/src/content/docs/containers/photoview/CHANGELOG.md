@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.4.0 • [Train: ]
 
+- chore(deps): update photoview/dependencies:trixie docker digest digest to eedfd57 (#6998) • [`736409f`](https://github.com/trueforge-org/truecharts/commit/736409fddf33ab8618f8f486adc05cee76ee691c) • [@TrueCharts Bot] (2026-12-24)
 - chore(deps): update photoview/dependencies:trixie docker digest digest to 21074db (#6757) • [`11c98f9`](https://github.com/trueforge-org/truecharts/commit/11c98f950f2872cddceab697a4be54b8e3c49ef9) • [@TrueCharts Bot] (2026-12-19)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - chore(deps): update photoview/dependencies:trixie docker digest digest to a671e90 (#6581) • [`1697e8f`](https://github.com/trueforge-org/truecharts/commit/1697e8fd537306c8bf5eeaf9687dbe41da2ce4e1) • [@TrueCharts Bot] (2026-12-17)
