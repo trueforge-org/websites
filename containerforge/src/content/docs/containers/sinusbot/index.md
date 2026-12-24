@@ -2,7 +2,7 @@
 title: sinusbot
 ---
 
-![Version: 1.1f](https://img.shields.io/badge/Version-1.1f-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
+![Version: 1.1h](https://img.shields.io/badge/Version-1.1h-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **sinusbot**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | sinusbot |
-| Version | 1.1f |
+| Version | 1.1h |
 | License | UNVERIFIED |
 
 ## Source

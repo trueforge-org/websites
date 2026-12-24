@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.1.0 • [Train: ]
 
+- fix(containers): repair nine apps that fail to build or start (#7058) • [`c53db38`](https://github.com/trueforge-org/truecharts/commit/c53db3884d2c5cef7e63a099dfda9a1d213e6fb1) • [@TrueForge Maintainer] (2026-12-24)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

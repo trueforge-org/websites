@@ -2,7 +2,7 @@
 title: flexget
 ---
 
-![Version: 3.22.24](https://img.shields.io/badge/Version-3.22.24-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 3.22.25](https://img.shields.io/badge/Version-3.22.25-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **flexget**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | flexget |
-| Version | 3.22.24 |
+| Version | 3.22.25 |
 | License | AGPL--3.0--or--later |
 
 ## Source
