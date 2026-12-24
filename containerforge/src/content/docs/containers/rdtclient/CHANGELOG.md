@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.149 • [Train: ]
+
+- fix(deps): update rogerfar/rdt-client v2.0.147 → v2.0.149 (#7042) • [`b90de17`](https://github.com/trueforge-org/truecharts/commit/b90de176f59d11d74ee7407113115d62006687e8) • [@TrueCharts Bot] (2026-12-24)
+
 ## 2.0.147 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

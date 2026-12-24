@@ -2,7 +2,7 @@
 title: pocket-id
 ---
 
-![Version: 3.3.0](https://img.shields.io/badge/Version-3.3.0-informational?style=flat-square) ![License: BSD--2--Clause](https://img.shields.io/badge/License-BSD--2--Clause-informational?style=flat-square)
+![Version: 3.4.0](https://img.shields.io/badge/Version-3.4.0-informational?style=flat-square) ![License: BSD--2--Clause](https://img.shields.io/badge/License-BSD--2--Clause-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **pocket-id**, including upstream
 | Field | Value |
 | --- | --- |
 | App | pocket-id |
-| Version | 3.3.0 |
+| Version | 3.4.0 |
 | License | BSD--2--Clause |
 
 ## Source

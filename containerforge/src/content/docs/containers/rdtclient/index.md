@@ -2,7 +2,7 @@
 title: rdtclient
 ---
 
-![Version: 2.0.147](https://img.shields.io/badge/Version-2.0.147-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 2.0.149](https://img.shields.io/badge/Version-2.0.149-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **rdtclient**, including upstream
 | Field | Value |
 | --- | --- |
 | App | rdtclient |
-| Version | 2.0.147 |
+| Version | 2.0.149 |
 | License | MIT |
 
 ## Source
