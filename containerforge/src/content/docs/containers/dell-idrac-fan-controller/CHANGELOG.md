@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.117.0 • [Train: ]
+
+- feat(deps): update tigerblue77/dell_idrac_fan_controller_docker v1.116 → v1.117 (#7028) • [`df0de3b`](https://github.com/trueforge-org/truecharts/commit/df0de3bc2f5121f567ad56f1eee12451806f75a5) • [@TrueCharts Bot] (2026-12-24)
+
 ## 1.116.0 • [Train: ]
 
 - feat(deps): update tigerblue77/dell_idrac_fan_controller_docker v1.115 → v1.116 (#6702) • [`28f1fe3`](https://github.com/trueforge-org/truecharts/commit/28f1fe3e865b204f66e375d018ffd386a62858f3) • [@TrueCharts Bot] (2026-12-18)

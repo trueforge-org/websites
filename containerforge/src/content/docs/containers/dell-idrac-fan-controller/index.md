@@ -2,7 +2,7 @@
 title: dell-idrac-fan-controller
 ---
 
-![Version: 1.116](https://img.shields.io/badge/Version-1.116-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 1.117](https://img.shields.io/badge/Version-1.117-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **dell-idrac-fan-controller**, in
 | Field | Value |
 | --- | --- |
 | App | dell-idrac-fan-controller |
-| Version | 1.116 |
+| Version | 1.117 |
 | License | AGPL--3.0--only |
 
 ## Source
