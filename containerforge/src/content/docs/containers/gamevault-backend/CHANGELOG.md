@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 17.2.0 • [Train: ]
 
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(gamevault-backend): add gamevault-backend image (#5649) • [`aa01606`](https://github.com/trueforge-org/truecharts/commit/aa01606ac52d2b0add33f2e0c20bcc0a0d543cef) • [@Kjeld Schouten] (2026-12-08)
