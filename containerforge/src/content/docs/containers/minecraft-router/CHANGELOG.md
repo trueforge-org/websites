@@ -33,7 +33,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.57.4 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update itzg/mc-router v1.57.2 → v1.57.4 (#6050) • [`8c69931`](https://github.com/trueforge-org/truecharts/commit/8c69931fcbc65ebf1d0d04608ab3f7b2ace6c79c) • [@TrueCharts Bot] (2026-12-12)
 
 ## 1.57.2 • [Train: ]
