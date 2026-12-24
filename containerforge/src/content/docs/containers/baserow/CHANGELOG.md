@@ -13,11 +13,11 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.0.2 • [Train: ]
 
-- feat(deps): update ghcr.io/astral-sh/uv docker tag 0.13.17 → 0.14.0 (#6667) • [`e746a37`](https://github.com/trueforge-org/truecharts/commit/e746a37267ebce3f1296eb5c37cb547c5627834e) • [@TrueCharts Bot] (2026-12-21)
 - chore(deps): update ghcr.io/trueforge-org/caddy:2.11.9 docker digest digest to d5fdf1f (#6821) • [`ac1d686`](https://github.com/trueforge-org/truecharts/commit/ac1d68663cc46573b8b1318a82140c1577c99aa4) • [@TrueCharts Bot] (2026-12-21)
+- feat(deps): update ghcr.io/astral-sh/uv docker tag 0.13.17 → 0.14.0 (#6667) • [`e746a37`](https://github.com/trueforge-org/truecharts/commit/e746a37267ebce3f1296eb5c37cb547c5627834e) • [@TrueCharts Bot] (2026-12-21)
 - chore(deps): update ghcr.io/trueforge-org/caddy:2.11.9 docker digest digest to 5ae91b6 (#6681) • [`900dd78`](https://github.com/trueforge-org/truecharts/commit/900dd78077cee8f8726e6fe98c4956a08d4f0bd1) • [@TrueCharts Bot] (2026-12-18)
-- fix(deps): update baserow/baserow 3.0.1 → 3.0.2 (#6659) • [`dddfa2e`](https://github.com/trueforge-org/truecharts/commit/dddfa2e52ccde0e9c28dd1ae9813f1ffa310e1c6) • [@TrueCharts Bot] (2026-12-17)
 - chore(deps): update ghcr.io/trueforge-org/caddy:2.11.9 docker digest digest to d22f6aa (#6656) • [`c97444a`](https://github.com/trueforge-org/truecharts/commit/c97444a16b3bca63cf889cf75fc9e9418a2bd578) • [@TrueCharts Bot] (2026-12-17)
+- fix(deps): update baserow/baserow 3.0.1 → 3.0.2 (#6659) • [`dddfa2e`](https://github.com/trueforge-org/truecharts/commit/dddfa2e52ccde0e9c28dd1ae9813f1ffa310e1c6) • [@TrueCharts Bot] (2026-12-17)
 
 ## 3.0.1 • [Train: ]
 
