@@ -2,7 +2,7 @@
 title: tasmobackup
 ---
 
-![Version: 1.08.01](https://img.shields.io/badge/Version-1.08.01-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 1.09.00](https://img.shields.io/badge/Version-1.09.00-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tasmobackup**, including upstre
 | Field | Value |
 | --- | --- |
 | App | tasmobackup |
-| Version | 1.08.01 |
+| Version | 1.09.00 |
 | License | MIT |
 
 ## Source

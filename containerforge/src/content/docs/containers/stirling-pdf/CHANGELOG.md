@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.6.3 • [Train: ]
+
+- fix(deps): update stirling-tools/stirling-pdf v3.6.2 → v3.6.3 (#7050) • [`bbac985`](https://github.com/trueforge-org/truecharts/commit/bbac985932aa5c7db3fce6e1a28bd2899d51e622) • [@TrueCharts Bot] (2026-12-24)
+
 ## 3.6.2 • [Train: ]
 
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to b9fa363 (#6641) • [`0abe3ea`](https://github.com/trueforge-org/truecharts/commit/0abe3eada5e65e74515370c23de6ee465674a19f) • [@TrueCharts Bot] (2026-12-21)

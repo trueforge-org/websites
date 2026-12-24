@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 7.8.1 • [Train: ]
+
+- fix(deps): update timothepoznanski/poznote 7.8.0 → 7.8.1 (#7051) • [`342b8f1`](https://github.com/trueforge-org/truecharts/commit/342b8f152111630c2a89e42d82f2dfbd576cfcf9) • [@TrueCharts Bot] (2026-12-24)
+
 ## 7.8.0 • [Train: ]
 
 - feat(deps): update timothepoznanski/poznote 7.7.2 → 7.8.0 (#7020) • [`c1ae0b3`](https://github.com/trueforge-org/truecharts/commit/c1ae0b3f3c28ef04fc0dba8425410f5f8926b1dc) • [@TrueCharts Bot] (2026-12-24)

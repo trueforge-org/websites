@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.2.1 • [Train: ]
+
+- feat(deps): update pinry/pinry v2.1.16 → v2.2.1 (#6966) • [`7575ad1`](https://github.com/trueforge-org/truecharts/commit/7575ad1d352c224f0b33af93c9888652995deae6) • [@TrueCharts Bot] (2026-12-24)
+
 ## 2.1.16 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)

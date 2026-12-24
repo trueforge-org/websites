@@ -2,7 +2,7 @@
 title: pinry
 ---
 
-![Version: 2.1.16](https://img.shields.io/badge/Version-2.1.16-informational?style=flat-square) ![License: BSD--2--Clause](https://img.shields.io/badge/License-BSD--2--Clause-informational?style=flat-square)
+![Version: 2.2.1](https://img.shields.io/badge/Version-2.2.1-informational?style=flat-square) ![License: BSD--2--Clause](https://img.shields.io/badge/License-BSD--2--Clause-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **pinry**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | pinry |
-| Version | 2.1.16 |
+| Version | 2.2.1 |
 | License | BSD--2--Clause |
 
 ## Source

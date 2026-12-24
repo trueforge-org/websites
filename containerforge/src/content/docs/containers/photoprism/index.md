@@ -2,7 +2,7 @@
 title: photoprism
 ---
 
-![Version: 261029-963b58c50](https://img.shields.io/badge/Version-261029-963b58c50-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 261223-0b3d1d45a](https://img.shields.io/badge/Version-261223-0b3d1d45a-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **photoprism**, including upstrea
 | Field | Value |
 | --- | --- |
 | App | photoprism |
-| Version | 261029-963b58c50 |
+| Version | 261223-0b3d1d45a |
 | License | AGPL--3.0--only |
 
 ## Source

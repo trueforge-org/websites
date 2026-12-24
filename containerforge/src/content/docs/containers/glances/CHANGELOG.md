@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.0.1 • [Train: ]
+
+- fix(deps): update glances 5.0.0 → 5.0.1 (#7049) • [`38dedeb`](https://github.com/trueforge-org/truecharts/commit/38dedeb996ce123d5bcecce24eb556b64f438c24) • [@TrueCharts Bot] (2026-12-24)
+
 ## 5.0.0 • [Train: ]
 
 - BREAKING CHANGE(deps): Update glances 4.5.10 → 5.0.0 (#6253) • [`a5cc983`](https://github.com/trueforge-org/truecharts/commit/a5cc983656caa4ad20209a5ffcee5aa0017c4cbf) • [@TrueCharts Bot] (2026-12-16)
