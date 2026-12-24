@@ -2,7 +2,7 @@
 title: tubesync
 ---
 
-![Version: 0.20.0](https://img.shields.io/badge/Version-0.20.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
+![Version: 0.20.1](https://img.shields.io/badge/Version-0.20.1-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tubesync**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | tubesync |
-| Version | 0.20.0 |
+| Version | 0.20.1 |
 | License | AGPL--3.0 |
 
 ## Source
