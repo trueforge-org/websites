@@ -22,10 +22,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.12.1 • [Train: ]
 
-- release(volsync): update docker.io/library/golang ( 1.24 → 1.25 ) • [`a4c0c4c`](https://github.com/trueforge-org/truecharts/commit/a4c0c4c55fb038117478fc7c5ab30e936bc65bf3) • [@truecharts-admin] (2025-09-30)
-- release(volsync): update ghcr.io/rclone/rclone ( 1.69.2 → 1.71.1 ) • [`d604a64`](https://github.com/trueforge-org/truecharts/commit/d604a647f6548bf15e8bfe76aa2bd932d51b00fb) • [@truecharts-admin] (2025-09-30)
 - Merge pull request #22 from trueforge-org/renovate/volsync-docker.io-library-golang-1.x • [`db8a2e3`](https://github.com/trueforge-org/truecharts/commit/db8a2e32ccbc77169fb0ccb157a9851e12a531d2) • [@Kjeld Schouten] (2025-09-30)
 - Merge pull request #23 from trueforge-org/renovate/volsync-ghcr.io-rclone-rclone-1.x • [`f2eb66f`](https://github.com/trueforge-org/truecharts/commit/f2eb66f0300c42b8b6655cb1ab1278891e2b3c83) • [@Kjeld Schouten] (2025-09-30)
+- release(volsync): update docker.io/library/golang ( 1.24 → 1.25 ) • [`a4c0c4c`](https://github.com/trueforge-org/truecharts/commit/a4c0c4c55fb038117478fc7c5ab30e936bc65bf3) • [@truecharts-admin] (2025-09-30)
+- release(volsync): update ghcr.io/rclone/rclone ( 1.69.2 → 1.71.1 ) • [`d604a64`](https://github.com/trueforge-org/truecharts/commit/d604a647f6548bf15e8bfe76aa2bd932d51b00fb) • [@truecharts-admin] (2025-09-30)
 - some more work on standardising default packages • [`87b71b5`](https://github.com/trueforge-org/truecharts/commit/87b71b55f422e1dc67eb7eeca000a2eba876d30f) • [@Kjeld Schouten] (2025-09-29)
 - move alpine to our base image • [`e0de4fa`](https://github.com/trueforge-org/truecharts/commit/e0de4fa9e042f6db2bfda5f41f2e2e7c35fde35d) • [@Kjeld Schouten] (2025-09-29)
 - fix whisparr and volsync • [`84d115a`](https://github.com/trueforge-org/truecharts/commit/84d115a91cd979f657e22a48ca172d1af2001524) • [@Kjeld Schouten] (2025-09-29)
