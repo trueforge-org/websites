@@ -14,8 +14,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 1.0.0 • [Train: ]
 
 - chore(deps): update mcr.microsoft.com/dotnet/sdk:11.0 docker digest digest to d50f6bd (#6880) • [`1bb135d`](https://github.com/trueforge-org/truecharts/commit/1bb135d6dc2c9c1916c21209b964735cff16a87e) • [@TrueCharts Bot] (2026-12-22)
-- BREAKING CHANGE(deps): Update Reaparr/Reaparr v0.40.0 → v1.0.0 (#6817) • [`5181b97`](https://github.com/trueforge-org/truecharts/commit/5181b97b8e92f33a5a89360d497f25afdfa69f2c) • [@TrueCharts Bot] (2026-12-21)
 - chore(deps): update mcr.microsoft.com/dotnet/aspnet:11.0 docker digest digest to 7307feb (#6877) • [`8a61cb0`](https://github.com/trueforge-org/truecharts/commit/8a61cb0035d3a50bf45b88f99fd3a8061ce87c83) • [@TrueCharts Bot] (2026-12-21)
+- BREAKING CHANGE(deps): Update Reaparr/Reaparr v0.40.0 → v1.0.0 (#6817) • [`5181b97`](https://github.com/trueforge-org/truecharts/commit/5181b97b8e92f33a5a89360d497f25afdfa69f2c) • [@TrueCharts Bot] (2026-12-21)
 
 ## 0.40.0 • [Train: ]
 

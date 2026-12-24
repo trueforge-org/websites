@@ -2,7 +2,7 @@
 title: gaseous-server
 ---
 
-![Version: v1.7.14](https://img.shields.io/badge/Version-v1.7.14-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
+![Version: v2.0.0](https://img.shields.io/badge/Version-v2.0.0-informational?style=flat-square) ![License: AGPL--3.0](https://img.shields.io/badge/License-AGPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **gaseous-server**, including ups
 | Field | Value |
 | --- | --- |
 | App | gaseous-server |
-| Version | v1.7.14 |
+| Version | v2.0.0 |
 | License | AGPL--3.0 |
 
 ## Source
