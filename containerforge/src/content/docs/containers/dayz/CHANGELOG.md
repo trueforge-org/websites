@@ -14,6 +14,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 20180105.0.0 • [Train: ]
 
 - chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 3ec6ae9 (#6649) • [`e5aabdb`](https://github.com/trueforge-org/truecharts/commit/e5aabdba68ad5654a829907c99571c43ee0c8c32) • [@TrueCharts Bot] (2026-12-21)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(steamcmd-dep): pin ghcr.io/trueforge-org/steamcmd docker tag digest to cc4726c (#5983) • [`c53ba01`](https://github.com/trueforge-org/truecharts/commit/c53ba01b22dc168d44eed1dc31c3efd036fab88e) • [@TrueCharts Bot] (2026-12-12)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)

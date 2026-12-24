@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.1.0 • [Train: ]
 
+- fix(tests): drop hardcoded versions from ci tests (#7053) • [`5796fa0`](https://github.com/trueforge-org/truecharts/commit/5796fa0144563ffa7b4ea51eb9137df7a7f17f55) • [@TrueForge Maintainer] (2026-12-24)
 - feat(deps): update fritz-exporter 4.0.3 → 4.1.0 (#6497) • [`5e4bbc9`](https://github.com/trueforge-org/truecharts/commit/5e4bbc9a4bd9d3c36750b880e4bb8173cab079a4) • [@TrueCharts Bot] (2026-12-16)
 
 ## 4.0.3 • [Train: ]

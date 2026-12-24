@@ -2,7 +2,7 @@
 title: factorioservermanager
 ---
 
-![Version: 0.11.0](https://img.shields.io/badge/Version-0.11.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 0.11.1](https://img.shields.io/badge/Version-0.11.1-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **factorioservermanager**, includ
 | Field | Value |
 | --- | --- |
 | App | factorioservermanager |
-| Version | 0.11.0 |
+| Version | 0.11.1 |
 | License | MIT |
 
 ## Source

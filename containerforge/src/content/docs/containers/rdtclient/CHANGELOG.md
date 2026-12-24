@@ -17,6 +17,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.147 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update rogerfar/rdt-client v2.0.145 → v2.0.147 (#6808) • [`8d8167a`](https://github.com/trueforge-org/truecharts/commit/8d8167a1e002db8dc328100f7ed17175754bd922) • [@TrueCharts Bot] (2026-12-20)
 
 ## 2.0.145 • [Train: ]
@@ -30,4 +31,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.143 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(rdtclient): add rdtclient image (#5904) • [`bdc9370`](https://github.com/trueforge-org/truecharts/commit/bdc9370cf3e7b7d1c5c5bb7bc9e093419198f657) • [@Kjeld Schouten] (2026-12-08)
