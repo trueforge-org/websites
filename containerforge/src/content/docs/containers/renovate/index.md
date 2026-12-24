@@ -2,7 +2,7 @@
 title: renovate
 ---
 
-![Version: 45.49.13](https://img.shields.io/badge/Version-45.49.13-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 45.50.1](https://img.shields.io/badge/Version-45.50.1-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **renovate**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | renovate |
-| Version | 45.49.13 |
+| Version | 45.50.1 |
 | License | AGPL--3.0--or--later |
 
 ## Source

@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 6.4.0 • [Train: ]
 
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 2cde933 (#6640) • [`cf5cac1`](https://github.com/trueforge-org/truecharts/commit/cf5cac170ea120c124979b820cfa76d482e73fbe) • [@TrueCharts Bot] (2026-12-21)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update mbentley/omada-controller docker tag 6.3.0.112 → 6.4.0.53 (#6530) • [`01d60e0`](https://github.com/trueforge-org/truecharts/commit/01d60e0b05466c1e4feff44f24f17ac386ba37d0) • [@TrueCharts Bot] (2026-12-16)
 
 ## 6.3.0 • [Train: ]

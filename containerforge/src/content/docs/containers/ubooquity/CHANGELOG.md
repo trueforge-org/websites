@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.1.0 • [Train: ]
 
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 2cde933 (#6640) • [`cf5cac1`](https://github.com/trueforge-org/truecharts/commit/cf5cac170ea120c124979b820cfa76d482e73fbe) • [@TrueCharts Bot] (2026-12-21)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 7c99cf3 (#5974) • [`b969d7e`](https://github.com/trueforge-org/truecharts/commit/b969d7e6a238cd3dc273ceae00702c512300e473) • [@TrueCharts Bot] (2026-12-12)
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17 docker digest digest to efdc903 (#4977) • [`cfff58f`](https://github.com/trueforge-org/truecharts/commit/cfff58ff1e526720780f5f03ed8ace7bec93cf0d) • [@TrueCharts Bot] (2026-11-26)
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17 docker digest digest to 74b8136 (#4878) • [`c4803cc`](https://github.com/trueforge-org/truecharts/commit/c4803cc94c40127bb7a077538ed0f6fc5fe16149) • [@TrueCharts Bot] (2026-11-21)
