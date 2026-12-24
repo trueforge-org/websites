@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.12.5040 • [Train: ]
 
+- fix(renovate): repair the version lookups of six apps (#7057) • [`3b40c59`](https://github.com/trueforge-org/truecharts/commit/3b40c592c4ae40850b4b267504b073bafb3a19eb) • [@TrueForge Maintainer] (2026-12-24)
 - feat(sourcegraph): add sourcegraph image (#6422) • [`080a57e`](https://github.com/trueforge-org/truecharts/commit/080a57ea9b48003974c80791e6c1ac80f46bb3a1) • [@Kjeld Schouten] (2026-12-15)

@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
+- fix(renovate): repair the version lookups of six apps (#7057) • [`3b40c59`](https://github.com/trueforge-org/truecharts/commit/3b40c592c4ae40850b4b267504b073bafb3a19eb) • [@TrueForge Maintainer] (2026-12-24)
 - feat(lastoasis): add lastoasis image (#5440) • [`602c849`](https://github.com/trueforge-org/truecharts/commit/602c849adb48ac961767ce64921259abe80e5b79) • [@Kjeld Schouten] (2026-12-08)

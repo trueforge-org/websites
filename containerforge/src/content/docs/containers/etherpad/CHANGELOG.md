@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.3.31 • [Train: ]
+
+- fix(deps): update ether/etherpad v3.3.30 → v3.3.31 (#7061) • [`9a9d041`](https://github.com/trueforge-org/truecharts/commit/9a9d04152010710e46a76ff30566157113913fb4) • [@TrueCharts Bot] (2026-12-24)
+
 ## 3.3.30 • [Train: ]
 
 - fix(deps): update ether/etherpad v3.3.29 → v3.3.30 (#6767) • [`06a12cb`](https://github.com/trueforge-org/truecharts/commit/06a12cb6cc8c50f41bd69998fb8f6f088abfaa84) • [@TrueCharts Bot] (2026-12-19)
