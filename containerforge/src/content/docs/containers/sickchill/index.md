@@ -2,7 +2,7 @@
 title: sickchill
 ---
 
-![Version: 2026.12.12](https://img.shields.io/badge/Version-2026.12.12-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 2026.12.24](https://img.shields.io/badge/Version-2026.12.24-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **sickchill**, including upstream
 | Field | Value |
 | --- | --- |
 | App | sickchill |
-| Version | 2026.12.12 |
+| Version | 2026.12.24 |
 | License | AGPL--3.0--or--later |
 
 ## Source
