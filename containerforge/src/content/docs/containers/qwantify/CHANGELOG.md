@@ -13,5 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.1.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(qwantify): add qwantify image (#6415) • [`ef200ec`](https://github.com/trueforge-org/truecharts/commit/ef200ece22ffad52cf882e87004bfcb1bd8256b9) • [@Kjeld Schouten] (2026-12-15)

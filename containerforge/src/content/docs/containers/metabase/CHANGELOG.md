@@ -14,14 +14,13 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.66.1 • [Train: ]
 
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to b9fa363 (#6641) • [`0abe3ea`](https://github.com/trueforge-org/truecharts/commit/0abe3eada5e65e74515370c23de6ee465674a19f) • [@TrueCharts Bot] (2026-12-21)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(deps): update metabase/metabase v0.65.10 → v0.66.1 (#6515) • [`2e13f60`](https://github.com/trueforge-org/truecharts/commit/2e13f60c6d5c9f4a8afdb1a91d9e8d5c8dff6d82) • [@TrueCharts Bot] (2026-12-16)
 - fix(metabase): only track open-source v0.x releases (#6131) • [`55eea0c`](https://github.com/trueforge-org/truecharts/commit/55eea0c8e334abc258ccf1c52a71bb3121a77f5e) • [@TrueCharts Bot] (2026-12-16)
 
 ## 0.65.10 • [Train: ]
 
-- fix(deps): update metabase/metabase v0.65.9 → v0.65.10 (#6449) • [`cdbada7`](https://github.com/trueforge-org/truecharts/commit/cdbada7546f7339151b4b09eb8fd9888af33784c) • [@TrueCharts Bot] (2026-12-15)
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to e02c02a (#6007) • [`d5d3a2d`](https://github.com/trueforge-org/truecharts/commit/d5d3a2d74801f85ff85eb7e0524e2570379db51e) • [@TrueCharts Bot] (2026-12-15)
+- fix(deps): update metabase/metabase v0.65.9 → v0.65.10 (#6449) • [`cdbada7`](https://github.com/trueforge-org/truecharts/commit/cdbada7546f7339151b4b09eb8fd9888af33784c) • [@TrueCharts Bot] (2026-12-15)
 
 ## 0.65.9 • [Train: ]
 

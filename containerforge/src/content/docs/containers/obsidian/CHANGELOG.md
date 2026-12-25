@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 1.16.2 • [Train: ]
 
 - feat(deps): update obsidianmd/obsidian-releases v1.15.1 → v1.16.2 (#6937) • [`c787804`](https://github.com/trueforge-org/truecharts/commit/c7878041805c686bf0ee37661fba61c142ebff83) • [@TrueCharts Bot] (2026-12-22)
+
+## 1.15.1 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)

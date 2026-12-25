@@ -41,4 +41,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.108.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(dell-idrac-fan-controller): add dell-idrac-fan-controller image (#5423) • [`4baa5b9`](https://github.com/trueforge-org/truecharts/commit/4baa5b98894e34009805162bbecf56cb13b4cd37) • [@Kjeld Schouten] (2026-12-08)

@@ -14,7 +14,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.20.0 • [Train: ]
 
 - feat(deps): update docker.io/oven/bun docker tag 1.4.5 → 1.5.0 (#6722) • [`efb6ebb`](https://github.com/trueforge-org/truecharts/commit/efb6ebb3cdfacc01a46af53d15fa180e4e627289) • [@TrueCharts Bot] (2026-12-18)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update visioncortex/vtracer 0.6.4 → 1.0.0 (#6141) • [`0428713`](https://github.com/trueforge-org/truecharts/commit/04287134885bd67aa5297ac24b12516edfeb1582) • [@TrueCharts Bot] (2026-12-14)
 - fix(deps): update docker.io/oven/bun docker tag 1.4.4 → 1.4.5 (#6030) • [`1453b82`](https://github.com/trueforge-org/truecharts/commit/1453b82567d77c25efca7c74a1cff3792db03c70) • [@TrueCharts Bot] (2026-12-12)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)

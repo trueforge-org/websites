@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.33.2 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(deconz): add deconz image (#6378) • [`05f27c0`](https://github.com/trueforge-org/truecharts/commit/05f27c0afda060ad4bbb2c2e4adf6fec9961eabd) • [@Kjeld Schouten] (2026-12-15)

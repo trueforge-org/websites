@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.66.0 • [Train: ]
 
 - feat(deps): update navidrome/navidrome v0.65.0 → v0.66.0 (#6936) • [`9b3bb54`](https://github.com/trueforge-org/truecharts/commit/9b3bb54b991ee65858dc75a2a4c07d204c38dd47) • [@TrueCharts Bot] (2026-12-22)
+
+## 0.65.0 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)

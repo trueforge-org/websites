@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.40.26 • [Train: ]
+
+- fix(deps): update ollama/ollama v0.40.25 → v0.40.26 (#7085) • [`dcb86e4`](https://github.com/trueforge-org/truecharts/commit/dcb86e49d8bc050fde7fc32e73ddd79b0c7b09b9) • [@TrueCharts Bot] (2026-12-25)
+
 ## 0.40.25 • [Train: ]
 
 - fix(deps): update ollama/ollama v0.40.24 → v0.40.25 (#6779) • [`971d733`](https://github.com/trueforge-org/truecharts/commit/971d7337be5445fe3c8837605f78744598eb41b3) • [@TrueCharts Bot] (2026-12-20)
@@ -21,6 +25,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.40.23 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update ollama/ollama v0.40.22 → v0.40.23 (#6587) • [`53103c6`](https://github.com/trueforge-org/truecharts/commit/53103c6520fec043e5e6262a68e11b6fdadc9a7b) • [@TrueCharts Bot] (2026-12-17)
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 
