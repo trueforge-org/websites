@@ -17,7 +17,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.93.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update autobrr/autobrr v1.92.0 → v1.93.0 (#6524) • [`d5d191e`](https://github.com/trueforge-org/truecharts/commit/d5d191e7bf9098f6c6e9a273e65119c245662c15) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.92.0 • [Train: ]

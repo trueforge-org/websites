@@ -14,5 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 4.5.3 • [Train: ]
 
 - chore(deps): update mcr.microsoft.com/dotnet/sdk:11.0 docker digest digest to d50f6bd (#6880) • [`1bb135d`](https://github.com/trueforge-org/truecharts/commit/1bb135d6dc2c9c1916c21209b964735cff16a87e) • [@TrueCharts Bot] (2026-12-22)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - BREAKING CHANGE(deps): Update mcr.microsoft.com/dotnet/sdk Docker tag (#6129) • [`0453a9d`](https://github.com/trueforge-org/truecharts/commit/0453a9d08eba4ff8bd4359eb78df1deefc0dbfe4) • [@TrueCharts Bot] (2026-12-16)
 - chore(deps): update mcr.microsoft.com/dotnet/sdk:10.0 docker digest digest to 8e275ae (#6495) • [`0338272`](https://github.com/trueforge-org/truecharts/commit/0338272ebcf28318a34c57cc2d04c76fcc6b20e1) • [@TrueCharts Bot] (2026-12-15)

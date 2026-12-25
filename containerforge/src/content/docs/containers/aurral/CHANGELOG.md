@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.5.2 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update lklynet/aurral v3.5.1 → v3.5.2 (#6927) • [`b79db09`](https://github.com/trueforge-org/truecharts/commit/b79db09b9519dffcb4ad813522670c6d61dc419d) • [@TrueCharts Bot] (2026-12-22)
 
 ## 3.5.1 • [Train: ]

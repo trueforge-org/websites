@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.0.1 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update glances 5.0.0 → 5.0.1 (#7049) • [`38dedeb`](https://github.com/trueforge-org/truecharts/commit/38dedeb996ce123d5bcecce24eb556b64f438c24) • [@TrueCharts Bot] (2026-12-24)
 
 ## 5.0.0 • [Train: ]
@@ -21,7 +22,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.10 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update glances 4.5.9 → 4.5.10 (#6036) • [`e56b39d`](https://github.com/trueforge-org/truecharts/commit/e56b39d80f431ed74280d7f8096f8e5c4345b33a) • [@TrueCharts Bot] (2026-12-12)
 
 ## 4.5.9 • [Train: ]

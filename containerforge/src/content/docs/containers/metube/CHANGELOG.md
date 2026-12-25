@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.25 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update alexta69/metube 2026.12.24 → 2026.12.25 (#7115) • [`f80fca0`](https://github.com/trueforge-org/truecharts/commit/f80fca08fc83bdecf65ac7ffa172167a7a07db68) • [@TrueCharts Bot] (2026-12-25)
 
 ## 2026.12.24 • [Train: ]
@@ -22,7 +21,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.17 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update alexta69/metube 2026.12.14 → 2026.12.17 (#6658) • [`d661f89`](https://github.com/trueforge-org/truecharts/commit/d661f8918bcf96ffc8e8335e9530108a4a55dd63) • [@TrueCharts Bot] (2026-12-17)
 
 ## 2026.12.14 • [Train: ]

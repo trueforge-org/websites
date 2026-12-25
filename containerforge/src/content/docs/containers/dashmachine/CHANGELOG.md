@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.5.0 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(dashmachine): add dashmachine image (#5508) • [`a72125b`](https://github.com/trueforge-org/truecharts/commit/a72125bd9caffdcc5f6241cf6fc98f3f7c71db93) • [@Kjeld Schouten] (2026-12-08)

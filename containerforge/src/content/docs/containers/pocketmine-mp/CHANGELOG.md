@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.44.3 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(pocketmine-mp): add pocketmine-mp image (#5679) • [`1c6e221`](https://github.com/trueforge-org/truecharts/commit/1c6e221e5130177f9bfecc827d0c14b38f1379ac) • [@Kjeld Schouten] (2026-12-11)

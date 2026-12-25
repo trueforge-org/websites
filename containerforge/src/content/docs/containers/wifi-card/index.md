@@ -2,7 +2,7 @@
 title: wifi-card
 ---
 
-![Version: 7a990dd2411f6c8758ad696bf737b509f9672953](https://img.shields.io/badge/Version-7a990dd2411f6c8758ad696bf737b509f9672953-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **wifi-card**, including upstream
 | Field | Value |
 | --- | --- |
 | App | wifi-card |
-| Version | 7a990dd2411f6c8758ad696bf737b509f9672953 |
+| Version | 1.0.0 |
 | License | MIT |
 
 ## Source

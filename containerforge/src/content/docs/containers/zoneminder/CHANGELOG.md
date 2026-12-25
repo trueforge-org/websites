@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.38.6 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(zoneminder): add zoneminder image (#5839) • [`4d42dc1`](https://github.com/trueforge-org/truecharts/commit/4d42dc1dea02f235f67bd57f9ac2bb1bae2b5889) • [@Kjeld Schouten] (2026-12-08)

@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 63.0.0 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(emby-sync): add emby-sync image (#5511) • [`f9b8d23`](https://github.com/trueforge-org/truecharts/commit/f9b8d23820bf1b1fb0eeadd27e4e664e56ade529) • [@Kjeld Schouten] (2026-12-11)

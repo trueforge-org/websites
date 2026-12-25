@@ -13,4 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.25 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- fix(renovate): repair the version tracking of four commit-pinned apps (#7123) • [`fdaf7a1`](https://github.com/trueforge-org/truecharts/commit/fdaf7a179d698743ae6db8a6d152c3c94ff70dc4) • [@TrueForge Maintainer] (2026-12-25)

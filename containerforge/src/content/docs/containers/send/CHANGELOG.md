@@ -13,4 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 28669473202.0.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
+
+## 3.5.1 • [Train: ]
+
+- fix(renovate): repair the version tracking of four commit-pinned apps (#7123) • [`fdaf7a1`](https://github.com/trueforge-org/truecharts/commit/fdaf7a179d698743ae6db8a6d152c3c94ff70dc4) • [@TrueForge Maintainer] (2026-12-25)

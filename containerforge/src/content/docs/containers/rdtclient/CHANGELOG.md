@@ -18,7 +18,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.0.147 • [Train: ]
 
 - fix(deps): update rogerfar/rdt-client v2.0.145 → v2.0.147 (#6808) • [`8d8167a`](https://github.com/trueforge-org/truecharts/commit/8d8167a1e002db8dc328100f7ed17175754bd922) • [@TrueCharts Bot] (2026-12-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 
 ## 2.0.145 • [Train: ]
 
@@ -26,6 +25,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.144 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update rogerfar/rdt-client v2.0.143 → v2.0.144 (#6086) • [`9575eee`](https://github.com/trueforge-org/truecharts/commit/9575eee46c680de91c5294791b8981c14cf1bac5) • [@TrueCharts Bot] (2026-12-16)
 
 ## 2.0.143 • [Train: ]

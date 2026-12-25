@@ -13,5 +13,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.3.0 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(nntp2nntp): add nntp2nntp image (#5383) • [`318b2c7`](https://github.com/trueforge-org/truecharts/commit/318b2c77fa5c8162ecc8fa1e323af1e8509cb4a8) • [@Kjeld Schouten] (2026-12-08)

@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.0.1 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update advplyr/audiobookshelf v3.0.0 → v3.0.1 (#6938) • [`c318c37`](https://github.com/trueforge-org/truecharts/commit/c318c37a7338883aab47917251080ee2a1d5f419) • [@TrueCharts Bot] (2026-12-23)
 
 ## 3.0.0 • [Train: ]

@@ -15,7 +15,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - feat(deps): update visioncortex/vtracer 1.0.0 → 1.1.0 (#7109) • [`3a215c6`](https://github.com/trueforge-org/truecharts/commit/3a215c610c2c4aed295e8112f3864da0d0741553) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update docker.io/oven/bun docker tag 1.4.5 → 1.5.0 (#6722) • [`efb6ebb`](https://github.com/trueforge-org/truecharts/commit/efb6ebb3cdfacc01a46af53d15fa180e4e627289) • [@TrueCharts Bot] (2026-12-18)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - BREAKING CHANGE(deps): Update visioncortex/vtracer 0.6.4 → 1.0.0 (#6141) • [`0428713`](https://github.com/trueforge-org/truecharts/commit/04287134885bd67aa5297ac24b12516edfeb1582) • [@TrueCharts Bot] (2026-12-14)
 - fix(deps): update docker.io/oven/bun docker tag 1.4.4 → 1.4.5 (#6030) • [`1453b82`](https://github.com/trueforge-org/truecharts/commit/1453b82567d77c25efca7c74a1cff3792db03c70) • [@TrueCharts Bot] (2026-12-12)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)
