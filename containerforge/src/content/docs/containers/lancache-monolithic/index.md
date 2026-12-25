@@ -2,7 +2,7 @@
 title: lancache-monolithic
 ---
 
-![Version: 3f43cc7](https://img.shields.io/badge/Version-3f43cc7-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: a68ad4bf07e2ea0c41c181df8cac2ab1bf41f404](https://img.shields.io/badge/Version-a68ad4bf07e2ea0c41c181df8cac2ab1bf41f404-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **lancache-monolithic**, includin
 | Field | Value |
 | --- | --- |
 | App | lancache-monolithic |
-| Version | 3f43cc7 |
+| Version | a68ad4bf07e2ea0c41c181df8cac2ab1bf41f404 |
 | License | MIT |
 
 ## Source

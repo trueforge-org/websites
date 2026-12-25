@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.14.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update haveagitgat/tdarr 3.13.00 → 3.14.00 (#6684) • [`8a2ea4e`](https://github.com/trueforge-org/truecharts/commit/8a2ea4ebb1d8970eef07a5f505ba6354881dd7e3) • [@TrueCharts Bot] (2026-12-18)
 
 ## 3.13.0 • [Train: ]
