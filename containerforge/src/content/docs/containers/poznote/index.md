@@ -2,7 +2,7 @@
 title: poznote
 ---
 
-![Version: 7.8.2](https://img.shields.io/badge/Version-7.8.2-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 7.8.3](https://img.shields.io/badge/Version-7.8.3-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **poznote**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | poznote |
-| Version | 7.8.2 |
+| Version | 7.8.3 |
 | License | MIT |
 
 ## Source
