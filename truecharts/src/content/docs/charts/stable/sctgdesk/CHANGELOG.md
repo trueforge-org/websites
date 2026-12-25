@@ -11,6 +11,14 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.2.2 • [Train: stable]
+
+- fix(charts): use full names for Docker Hub images (#57335) • [`4790b84`](https://github.com/trueforge-org/truecharts/commit/4790b848af19bf06d1b633fc6674bc411f2e8d54) • [@TrueForge Maintainer] (2026-12-25)
+
+## 1.2.1 • [Train: stable]
+
+- fix(sctgdesk): update image sctg/sctgdesk-server sctg-v1.1.16-sctg.11 → sctg-v1.1.16-sctg.15 (#57325) • [`deae846`](https://github.com/trueforge-org/truecharts/commit/deae846b05d923c5ab68183ccac49d434bff1613) • [@TrueCharts Bot] (2026-12-25)
+
 ## 1.2.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.12.1 → 32.15.0 (#56663) • [`b7d5197`](https://github.com/trueforge-org/truecharts/commit/b7d519794b9646cbdc8507a3562d2faf8e00092b) • [@TrueCharts Bot] (2026-12-13)

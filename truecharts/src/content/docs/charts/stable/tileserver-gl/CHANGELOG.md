@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.3.1 • [Train: stable]
+
+- fix(charts): use full names for Docker Hub images (#57335) • [`4790b84`](https://github.com/trueforge-org/truecharts/commit/4790b848af19bf06d1b633fc6674bc411f2e8d54) • [@TrueForge Maintainer] (2026-12-25)
+
 ## 3.3.0 • [Train: stable]
 
 - feat(tileserver-gl): update image maptiler/tileserver-gl v5.7.0 → v5.8.0 (#56894) • [`6de74a9`](https://github.com/trueforge-org/truecharts/commit/6de74a9436dca048ed8a44966b16ad060212f568) • [@TrueCharts Bot] (2026-12-17)
