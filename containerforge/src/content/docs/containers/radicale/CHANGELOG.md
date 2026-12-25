@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.9.4 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update radicale 3.9.3 → 3.9.4 (#6899) • [`5284987`](https://github.com/trueforge-org/truecharts/commit/5284987095146f25a5402c5c5f8275aba5d242b0) • [@TrueCharts Bot] (2026-12-22)
 
 ## 3.9.3 • [Train: ]
