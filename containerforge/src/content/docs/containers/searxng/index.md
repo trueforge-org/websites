@@ -2,7 +2,7 @@
 title: searxng
 ---
 
-![Version: 2026.12.23-65d37f292](https://img.shields.io/badge/Version-2026.12.23-65d37f292-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 2026.12.25-f37dc91c1](https://img.shields.io/badge/Version-2026.12.25-f37dc91c1-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **searxng**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | searxng |
-| Version | 2026.12.23-65d37f292 |
+| Version | 2026.12.25-f37dc91c1 |
 | License | AGPL--3.0--or--later |
 
 ## Source

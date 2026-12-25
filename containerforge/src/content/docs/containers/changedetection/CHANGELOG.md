@@ -40,8 +40,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - fix(deps): update playwright 1.65.1 → 1.65.2 (#4704) • [`579a696`](https://github.com/trueforge-org/truecharts/commit/579a6965fcae33a03bb4b7bb1c8d4dfa8e0c8d2b) • [@TrueCharts Bot] (2026-11-14)
 - fix(deps): update playwright 1.65.0 → 1.65.1 (#4653) • [`73584b6`](https://github.com/trueforge-org/truecharts/commit/73584b6ee7d7113191c10b0e02190c72a0e3f8f4) • [@TrueCharts Bot] (2026-11-12)
-- fix(deps): update dgtlmoon/changedetection.io 0.70.2 → 0.70.3 (#4595) • [`0aa6105`](https://github.com/trueforge-org/truecharts/commit/0aa6105186d16e036ad3463d3a403442c4ed4112) • [@TrueCharts Bot] (2026-11-09)
 - feat(deps): update playwright 1.64.1 → 1.65.0 (#4603) • [`6d081a1`](https://github.com/trueforge-org/truecharts/commit/6d081a10fd47d42de9abe3af4dc0cc2896124ea0) • [@TrueCharts Bot] (2026-11-09)
+- fix(deps): update dgtlmoon/changedetection.io 0.70.2 → 0.70.3 (#4595) • [`0aa6105`](https://github.com/trueforge-org/truecharts/commit/0aa6105186d16e036ad3463d3a403442c4ed4112) • [@TrueCharts Bot] (2026-11-09)
 
 ## 0.70.2 • [Train: ]
 
