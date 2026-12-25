@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.8.0 • [Train: stable]
+
+- feat(libredb-studio): update image ghcr.io/libredb/libredb-studio 2.6.0 → 2.7.0 (#57299) • [`05d33f3`](https://github.com/trueforge-org/truecharts/commit/05d33f3845d3a1db7e4942a61a2a8ac85168dd2c) • [@TrueCharts Bot] (2026-12-25)
+
 ## 5.7.0 • [Train: stable]
 
 - feat(libredb-studio): update image ghcr.io/libredb/libredb-studio 2.5.0 → 2.6.0 (#57218) • [`f3f8274`](https://github.com/trueforge-org/truecharts/commit/f3f82747c1c507d565f4250a6099824f690267ff) • [@TrueCharts Bot] (2026-12-24)
@@ -142,5 +146,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.1.0 • [Train: incubator]
 
-- Commit daily changes • [`5323d87`](https://github.com/trueforge-org/truecharts/commit/5323d87f277dcf42231ef7709f379ebb7c0a403c) • [@TrueCharts-Bot] (2026-09-16)
 - feat(libredb-studio): add new chart (#52403) • [`8b60074`](https://github.com/trueforge-org/truecharts/commit/8b60074f66505b6894028def3742d7ba3fdadff8) • [@Yusuf Gündoğdu] (2026-09-16)
+- Commit daily changes • [`5323d87`](https://github.com/trueforge-org/truecharts/commit/5323d87f277dcf42231ef7709f379ebb7c0a403c) • [@TrueCharts-Bot] (2026-09-16)
