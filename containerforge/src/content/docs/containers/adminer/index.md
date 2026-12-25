@@ -2,7 +2,7 @@
 title: adminer
 ---
 
-![Version: 6.3.3](https://img.shields.io/badge/Version-6.3.3-informational?style=flat-square) ![License: Apache--2.0 OR GPL--2.0--only](https://img.shields.io/badge/License-Apache--2.0 OR GPL--2.0--only-informational?style=flat-square)
+![Version: 6.3.4](https://img.shields.io/badge/Version-6.3.4-informational?style=flat-square) ![License: Apache--2.0 OR GPL--2.0--only](https://img.shields.io/badge/License-Apache--2.0 OR GPL--2.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **adminer**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | adminer |
-| Version | 6.3.3 |
+| Version | 6.3.4 |
 | License | Apache--2.0 OR GPL--2.0--only |
 
 ## Source
