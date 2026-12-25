@@ -2,7 +2,7 @@
 title: genea
 ---
 
-![Version: main](https://img.shields.io/badge/Version-main-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 6544e682b2a9cd9cf304680515b8f8b65a7cc649](https://img.shields.io/badge/Version-6544e682b2a9cd9cf304680515b8f8b65a7cc649-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **genea**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | genea |
-| Version | main |
+| Version | 6544e682b2a9cd9cf304680515b8f8b65a7cc649 |
 | License | MIT |
 
 ## Source

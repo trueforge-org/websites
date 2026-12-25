@@ -2,7 +2,7 @@
 title: jbops
 ---
 
-![Version: master](https://img.shields.io/badge/Version-master-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 76a0636a34797ad1a10b230a6827eb1b395cf508](https://img.shields.io/badge/Version-76a0636a34797ad1a10b230a6827eb1b395cf508-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **jbops**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | jbops |
-| Version | master |
+| Version | 76a0636a34797ad1a10b230a6827eb1b395cf508 |
 | License | AGPL--3.0--or--later |
 
 ## Source

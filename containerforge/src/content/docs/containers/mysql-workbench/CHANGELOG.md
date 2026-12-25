@@ -13,6 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 8.0.47 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - BREAKING CHANGE(ubuntu-dep): Update ghcr.io/trueforge-org/ubuntu Docker tag 24.04 → 26.04 (#6262) • [`cf37b0c`](https://github.com/trueforge-org/truecharts/commit/cf37b0ccde0923f62ea672cc442367d4b8989525) • [@TrueCharts Bot] (2026-12-16)
 - feat(mysql-workbench): add mysql-workbench image (#5849) • [`43b7d77`](https://github.com/trueforge-org/truecharts/commit/43b7d779326a407a92bf46beb3be9502473be7ae) • [@Kjeld Schouten] (2026-12-11)
