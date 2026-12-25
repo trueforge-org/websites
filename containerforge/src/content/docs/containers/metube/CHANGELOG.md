@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.25 • [Train: ]
+
+- fix(deps): update alexta69/metube 2026.12.24 → 2026.12.25 (#7115) • [`f80fca0`](https://github.com/trueforge-org/truecharts/commit/f80fca08fc83bdecf65ac7ffa172167a7a07db68) • [@TrueCharts Bot] (2026-12-25)
+
 ## 2026.12.24 • [Train: ]
 
 - fix(deps): update alexta69/metube 2026.12.17 → 2026.12.24 (#7021) • [`03a647f`](https://github.com/trueforge-org/truecharts/commit/03a647fd57918ee254c720186a1bd6007c0caeb9) • [@TrueCharts Bot] (2026-12-24)
