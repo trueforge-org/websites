@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.18.0 • [Train: ]
 
 - feat(deps): update linkwarden/linkwarden v2.17.0 → v2.18.0 (#6921) • [`7e83ef9`](https://github.com/trueforge-org/truecharts/commit/7e83ef9d5e4ceec79ea12d9ea962c486883ea610) • [@TrueCharts Bot] (2026-12-22)
+
+## 2.17.0 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
