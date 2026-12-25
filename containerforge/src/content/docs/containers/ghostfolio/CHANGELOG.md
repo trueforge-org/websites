@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.109.0 • [Train: ]
+
+- feat(deps): update ghostfolio/ghostfolio 3.108.0 → 3.109.0 (#7119) • [`e66af19`](https://github.com/trueforge-org/truecharts/commit/e66af195ae5f980fb5f2ceeafaf13de69cb98643) • [@TrueCharts Bot] (2026-12-25)
+
 ## 3.108.0 • [Train: ]
 
 - feat(deps): update ghostfolio/ghostfolio 3.107.0 → 3.108.0 (#6870) • [`088c054`](https://github.com/trueforge-org/truecharts/commit/088c0545708fbd9c458a501314f907df1127ce43) • [@TrueCharts Bot] (2026-12-21)
