@@ -13,5 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
+- fix(renovate): repair the version lookups of the remaining apps (#7125) • [`4339e47`](https://github.com/trueforge-org/truecharts/commit/4339e47269ac84fb6e6203692ee375a7dddd1217) • [@TrueForge Maintainer] (2026-12-25)
 - chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 3ec6ae9 (#6649) • [`e5aabdb`](https://github.com/trueforge-org/truecharts/commit/e5aabdba68ad5654a829907c99571c43ee0c8c32) • [@TrueCharts Bot] (2026-12-21)
 - feat(fistfuloffrags): add fistfuloffrags image (#5425) • [`0ec0571`](https://github.com/trueforge-org/truecharts/commit/0ec0571e118bcba32492d7db091a3ea4902ed057) • [@Kjeld Schouten] (2026-12-11)

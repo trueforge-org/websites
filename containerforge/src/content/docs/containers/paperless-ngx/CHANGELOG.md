@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.6.2 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update paperless-ngx/paperless-ngx v3.6.1 → v3.6.2 (#6596) • [`9b87549`](https://github.com/trueforge-org/truecharts/commit/9b875499f129e367c99b09f2e40b5bb6535d11fa) • [@TrueCharts Bot] (2026-12-17)
 
 ## 3.6.1 • [Train: ]

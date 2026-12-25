@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.4.0 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update ether/etherpad v3.3.31 → v3.4.0 (#7120) • [`98f2d35`](https://github.com/trueforge-org/truecharts/commit/98f2d35aadd1d87601aa78d5aefd7b87a8fa583b) • [@TrueCharts Bot] (2026-12-25)
 
 ## 3.3.31 • [Train: ]
@@ -34,7 +33,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.3.27 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update ether/etherpad v3.3.22 → v3.3.26 (#6152) • [`0a72f52`](https://github.com/trueforge-org/truecharts/commit/0a72f52211471d8b1a32c790136e0742cc8d235e) • [@TrueCharts Bot] (2026-12-15)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 
 ## 3.3.22 • [Train: ]
 
