@@ -14,8 +14,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 5.3.2 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/qbittorrent:5.3.2 docker digest digest to 51c0b31 (#7137) • [`e354267`](https://github.com/trueforge-org/truecharts/commit/e35426758cc2cd96a7878cbf47972246c1b417c7) • [@TrueCharts Bot] (2026-12-26)
-- fix(deps): update qbittorrent 5.3.1 → 5.3.2 (#7081) • [`e04c605`](https://github.com/trueforge-org/truecharts/commit/e04c6057199fbe40402d7a70bc5c8c30c5b33785) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update ghcr.io/trueforge-org/qbittorrent docker tag 5.3.1 → 5.3.2 (#7084) • [`a5ed345`](https://github.com/trueforge-org/truecharts/commit/a5ed345720c8debd83edf10c53408ac7f8b2e591) • [@TrueCharts Bot] (2026-12-25)
+- fix(deps): update qbittorrent 5.3.1 → 5.3.2 (#7081) • [`e04c605`](https://github.com/trueforge-org/truecharts/commit/e04c6057199fbe40402d7a70bc5c8c30c5b33785) • [@TrueCharts Bot] (2026-12-25)
 
 ## 5.3.1 • [Train: ]
 

@@ -2,7 +2,7 @@
 title: tasmoadmin
 ---
 
-![Version: 5.1.2](https://img.shields.io/badge/Version-5.1.2-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
+![Version: 5.1.3](https://img.shields.io/badge/Version-5.1.3-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tasmoadmin**, including upstrea
 | Field | Value |
 | --- | --- |
 | App | tasmoadmin |
-| Version | 5.1.2 |
+| Version | 5.1.3 |
 | License | GPL--3.0 |
 
 ## Source
