@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.6.4 • [Train: ]
 
+- fix: repair ten images that failed to release (#7292) • [`c7b0b22`](https://github.com/trueforge-org/truecharts/commit/c7b0b2250cf572c91047600ea3467dbfed04bf14) • [@TrueForge Maintainer] (2026-12-26)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update lldap/lldap v0.6.3 → v0.6.4 (#6061) • [`937aff7`](https://github.com/trueforge-org/truecharts/commit/937aff7496d8132b4411d5f63a9fbce86ac2a951) • [@TrueCharts Bot] (2026-12-12)

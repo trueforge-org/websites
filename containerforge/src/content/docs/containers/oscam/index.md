@@ -18,7 +18,7 @@ This page contains the container reference for **oscam**, including upstream sou
 
 ## Source
 
-- https://git.streamboard.tv/common/oscam
+- https://git.streamboard.info/common/oscam
 
 ## Available Documentation
 

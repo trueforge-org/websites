@@ -19,7 +19,7 @@ Source: [{{ SOURCE }}]({{ SOURCE }})
 x-forgetool:
   test:
     timeoutSeconds: 120
-  upstream-env-url: https://git.streamboard.tv/common/oscam
+  upstream-env-url: https://git.streamboard.info/common/oscam
 name: oscam
 services:
   oscam:

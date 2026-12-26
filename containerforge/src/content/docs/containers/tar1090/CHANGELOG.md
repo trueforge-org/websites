@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.26 • [Train: ]
 
-- chore(deps): update https://github.com/wiedehopf/tar1090 digest digest to dd49852 (#7151) • [`caa9fc3`](https://github.com/trueforge-org/truecharts/commit/caa9fc329b4eac809b90c8fa09d139629ce8aad2) • [@TrueCharts Bot] (2026-12-26)
 - chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to 224cc29 (#7267) • [`a44a559`](https://github.com/trueforge-org/truecharts/commit/a44a55907d980c81374cdbec930485363303cfb1) • [@TrueCharts Bot] (2026-12-26)
+- chore(deps): update https://github.com/wiedehopf/tar1090 digest digest to dd49852 (#7151) • [`caa9fc3`](https://github.com/trueforge-org/truecharts/commit/caa9fc329b4eac809b90c8fa09d139629ce8aad2) • [@TrueCharts Bot] (2026-12-26)
 
 ## 9.0.0 • [Train: ]
 
