@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.6.1 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update sbondco/watcharr v4.6.0 → v4.6.1 (#6804) • [`2987901`](https://github.com/trueforge-org/truecharts/commit/2987901fbea130a36b60f2c1290c4590ff4f7ff3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 
 ## 4.6.0 • [Train: ]
 

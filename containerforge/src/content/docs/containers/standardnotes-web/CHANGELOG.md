@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.203.7 • [Train: ]
 
-- fix(deps): update standardnotes/app 3.203.3 → 3.203.7 (#7194) • [`478b3ad`](https://github.com/trueforge-org/truecharts/commit/478b3addfa7541a5d6696ede5be66eb295c8aa3d) • [@TrueCharts Bot] (2026-12-26)
 - chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to 224cc29 (#7267) • [`a44a559`](https://github.com/trueforge-org/truecharts/commit/a44a55907d980c81374cdbec930485363303cfb1) • [@TrueCharts Bot] (2026-12-26)
+- fix(deps): update standardnotes/app 3.203.3 → 3.203.7 (#7194) • [`478b3ad`](https://github.com/trueforge-org/truecharts/commit/478b3addfa7541a5d6696ede5be66eb295c8aa3d) • [@TrueCharts Bot] (2026-12-26)
 
 ## 3.203.3 • [Train: ]
 

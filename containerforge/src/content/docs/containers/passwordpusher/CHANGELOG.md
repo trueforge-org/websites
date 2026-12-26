@@ -23,6 +23,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - fix(containers): let Renovate pin Ruby and drop a checksum check (#7077) • [`33d9e5d`](https://github.com/trueforge-org/truecharts/commit/33d9e5dc4d2b7e565a978d5ef7ee6b14e7a8da58) • [@TrueForge Maintainer] (2026-12-25)
 - chore(deps): pin docker.io/library/ruby docker tag digest to a8dbaa1 (#7079) • [`e6bd1c9`](https://github.com/trueforge-org/truecharts/commit/e6bd1c9ef98a71945a6abc4fc64bd5f8521b6561) • [@TrueCharts Bot] (2026-12-25)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
