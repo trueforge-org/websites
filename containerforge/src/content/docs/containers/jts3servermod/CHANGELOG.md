@@ -13,8 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20241226.0.0 • [Train: ]
 
-- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 7c6a27b (#7243) • [`6c441af`](https://github.com/trueforge-org/truecharts/commit/6c441af3b58132b7b7e505392a8319e0de7c2ae1) • [@TrueCharts Bot] (2026-12-26)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 6a1b9f3 (#7154) • [`9ff9acb`](https://github.com/trueforge-org/truecharts/commit/9ff9acb416d95e97ac6a3aba371f77ae89a1d4c9) • [@TrueCharts Bot] (2026-12-26)
+- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 7c6a27b (#7243) • [`6c441af`](https://github.com/trueforge-org/truecharts/commit/6c441af3b58132b7b7e505392a8319e0de7c2ae1) • [@TrueCharts Bot] (2026-12-26)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 33ef3a4 (#6663) • [`3f497e7`](https://github.com/trueforge-org/truecharts/commit/3f497e788a516966cb124a3891cd14606d9cc328) • [@TrueCharts Bot] (2026-12-17)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 5f2642f (#6626) • [`58f5b1e`](https://github.com/trueforge-org/truecharts/commit/58f5b1ecbe7cfb2d0836120f243602d60b29d3e0) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update ghcr.io/galexrt/jts3servermod Docker tag v20240801-124343-370 → v20241226-124610-688 (#6553) • [`d3f7076`](https://github.com/trueforge-org/truecharts/commit/d3f70768bf506335ecf23b0c039c4f865e399fff) • [@TrueCharts Bot] (2026-12-16)

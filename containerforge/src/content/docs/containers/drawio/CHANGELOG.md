@@ -17,9 +17,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 32.8.8 • [Train: ]
 
+- feat(deps): update jgraph/drawio 32.7.4 → 32.8.8 (#7217) • [`3af463a`](https://github.com/trueforge-org/truecharts/commit/3af463ad08cfe949f5301342b94c4ebab2cb06e6) • [@TrueCharts Bot] (2026-12-26)
 - fix(apps): repair the healthchecks and tests of 21 apps on the new base images (#7273) • [`4d8ca09`](https://github.com/trueforge-org/truecharts/commit/4d8ca09a99ea27ad7659b93da420291794281b42) • [@TrueForge Maintainer] (2026-12-26)
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to fb25109 (#7268) • [`f20c545`](https://github.com/trueforge-org/truecharts/commit/f20c5458579382ea4bec1f3c8aa3a43a4e514c54) • [@TrueCharts Bot] (2026-12-26)
-- feat(deps): update jgraph/drawio 32.7.4 → 32.8.8 (#7217) • [`3af463a`](https://github.com/trueforge-org/truecharts/commit/3af463ad08cfe949f5301342b94c4ebab2cb06e6) • [@TrueCharts Bot] (2026-12-26)
 
 ## 32.7.10 • [Train: ]
 
