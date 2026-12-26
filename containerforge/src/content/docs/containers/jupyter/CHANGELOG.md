@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 7.7.0 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update notebook 7.6.6 → 7.7.0 (#6356) • [`300406c`](https://github.com/trueforge-org/truecharts/commit/300406c93ea3af0103b434c4b15bc6058583eb82) • [@TrueCharts Bot] (2026-12-16)
 
 ## 7.6.6 • [Train: ]

@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.30 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update homebridge/homebridge-apt-pkg v2.0.29 → v2.0.30 (#6707) • [`1af810a`](https://github.com/trueforge-org/truecharts/commit/1af810a929feb57ae662497208c58bd35e8d7e12) • [@TrueCharts Bot] (2026-12-18)
 
 ## 2.0.29 • [Train: ]
@@ -27,4 +26,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.8.22 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - feat(homebridge): add homebridge image (#5878) • [`ae19533`](https://github.com/trueforge-org/truecharts/commit/ae195330d8634130f59592fe1d3f2f2b59b6e428) • [@Kjeld Schouten] (2026-12-11)

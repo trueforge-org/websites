@@ -17,7 +17,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 18.28.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update atuinsh/atuin v18.27.0 → v18.28.0 (#6163) • [`ff68792`](https://github.com/trueforge-org/truecharts/commit/ff68792cd15296d71bfb3b8526d47f969c451e00) • [@TrueCharts Bot] (2026-12-12)
 
 ## 18.27.0 • [Train: ]

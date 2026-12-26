@@ -14,6 +14,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.0.0 • [Train: ]
 
 - fix(tests): drop hardcoded versions from ci tests (#7053) • [`5796fa0`](https://github.com/trueforge-org/truecharts/commit/5796fa0144563ffa7b4ea51eb9137df7a7f17f55) • [@TrueForge Maintainer] (2026-12-24)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - BREAKING CHANGE(deps): Update crazy-max/ddns-route53 v2.16.1 → v3.0.0 (#6250) • [`aa0eeaf`](https://github.com/trueforge-org/truecharts/commit/aa0eeaf5f71b64b471ea617966124e7fe0741db3) • [@TrueCharts Bot] (2026-12-16)
 
 ## 2.16.1 • [Train: ]

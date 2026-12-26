@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.6.3 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update jordan-dalby/bytestash v1.6.2 → v1.6.3 (#6865) • [`c1ac8c3`](https://github.com/trueforge-org/truecharts/commit/c1ac8c3180eefd7fd2155df2b22e8b05300fe999) • [@TrueCharts Bot] (2026-12-21)
 
 ## 1.6.2 • [Train: ]

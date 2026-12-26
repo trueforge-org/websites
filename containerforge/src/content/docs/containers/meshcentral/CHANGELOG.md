@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.3.3 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update meshcentral 1.3.2 → 1.3.3 (#6941) • [`68eb4b5`](https://github.com/trueforge-org/truecharts/commit/68eb4b5372704c67396d07807a2724f6542f1f0b) • [@TrueCharts Bot] (2026-12-23)
 
 ## 1.3.2 • [Train: ]

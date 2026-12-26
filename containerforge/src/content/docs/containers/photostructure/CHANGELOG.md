@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.5 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update photostructure 2026.12.3 → 2026.12.5 (#6496) • [`b178d18`](https://github.com/trueforge-org/truecharts/commit/b178d18e7c67d3f6952dd35ea9e1714ba8e76c29) • [@TrueCharts Bot] (2026-12-15)
 
 ## 2026.12.3 • [Train: ]

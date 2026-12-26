@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.12.3 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update ihexxa/quickshare v0.11.4 → v0.12.2 (#6300) • [`a2c393e`](https://github.com/trueforge-org/truecharts/commit/a2c393ec39150fee7d95294ec3290cdf9a5acea1) • [@TrueCharts Bot] (2026-12-14)
 
 ## 0.11.4 • [Train: ]

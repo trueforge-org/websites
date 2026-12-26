@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.36.1 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(tests): drop hardcoded versions from ci tests (#7053) • [`5796fa0`](https://github.com/trueforge-org/truecharts/commit/5796fa0144563ffa7b4ea51eb9137df7a7f17f55) • [@TrueForge Maintainer] (2026-12-24)
 - fix(deps): update plextraktsync 0.36.0 → 0.36.1 (#6971) • [`9f46dc8`](https://github.com/trueforge-org/truecharts/commit/9f46dc81b5d44c0a451bcd7f7d0d2a85aa1f7ff9) • [@TrueCharts Bot] (2026-12-24)
 

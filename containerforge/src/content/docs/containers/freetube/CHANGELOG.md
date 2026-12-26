@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 215975145.0.0 • [Train: ]
 
-- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 53abd49 (#7136) • [`d262393`](https://github.com/trueforge-org/truecharts/commit/d2623935251fc621a7144432d44169ab3cec7bac) • [@TrueCharts Bot] (2026-12-26)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)
 - fix(freetube): drop seeding of the unused openbox autostart path (#6540) • [`54f29f9`](https://github.com/trueforge-org/truecharts/commit/54f29f9b00d214c8ecd8d54bdc19004024f787a7) • [@TrueForge Maintainer] (2026-12-16)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest (#6494) • [`89a0591`](https://github.com/trueforge-org/truecharts/commit/89a0591a829338152307bc5ffc38d68df6e9c526) • [@TrueCharts Bot] (2026-12-16)

@@ -14,16 +14,12 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 4.20.1 • [Train: ]
 
 - fix(deps): update rakshasa/rtorrent v0.16.31 → v0.16.32 (#7082) • [`2b71153`](https://github.com/trueforge-org/truecharts/commit/2b71153baab4d1f56ab4349d7e40febd93c9526c) • [@TrueCharts Bot] (2026-12-25)
-- fix(deps): update rakshasa/rtorrent v0.16.30 → v0.16.31 (#6847) • [`b5bc12a`](https://github.com/trueforge-org/truecharts/commit/b5bc12ac222efe249f216cc37a70f929783511ff) • [@TrueCharts Bot] (2026-12-21)
 - feat(deps): update jesec/flood v4.18.1 → v4.19.0 (#6677) • [`bce3e7c`](https://github.com/trueforge-org/truecharts/commit/bce3e7ce16814d39af5f9c4abf431cbc888c4b2c) • [@TrueCharts Bot] (2026-12-21)
+- fix(deps): update rakshasa/rtorrent v0.16.30 → v0.16.31 (#6847) • [`b5bc12a`](https://github.com/trueforge-org/truecharts/commit/b5bc12ac222efe249f216cc37a70f929783511ff) • [@TrueCharts Bot] (2026-12-21)
 
 ## 4.18.1 • [Train: ]
 
 - fix(deps): update rakshasa/rtorrent v0.16.29 → v0.16.30 (#6697) • [`033ad9e`](https://github.com/trueforge-org/truecharts/commit/033ad9e7089fb1a21bba38024cc1b23dd2a9383c) • [@TrueCharts Bot] (2026-12-21)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update jesec/flood v4.18.0 → v4.18.1 (#6360) • [`6aa954e`](https://github.com/trueforge-org/truecharts/commit/6aa954e8a28d47ffeba3a22f24ee8f2025d20b27) • [@TrueCharts Bot] (2026-12-14)
 
 ## 4.18.0 • [Train: ]

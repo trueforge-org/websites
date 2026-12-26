@@ -21,7 +21,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.18.2 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update jeessy2/ddns-go v6.18.0 → v6.18.2 (#6053) • [`1fb8209`](https://github.com/trueforge-org/truecharts/commit/1fb8209eb169f3db0810ca7cd0545a6f80630aaa) • [@TrueCharts Bot] (2026-12-15)
 
 ## 6.18.0 • [Train: ]

@@ -13,7 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 9.20.0 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update pgadmin4 9.19 → 9.20 (#6212) • [`b148628`](https://github.com/trueforge-org/truecharts/commit/b1486280bd78a1b3cb3f6aabfeaf3c82d2a5573c) • [@TrueCharts Bot] (2026-12-12)
 
 ## 9.19.0 • [Train: ]
