@@ -21,6 +21,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.5.17 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update shibaobun/cannery 1.5.16 → 1.5.17 (#6575) • [`00c19fc`](https://github.com/trueforge-org/truecharts/commit/00c19fcb32c5c41d01857f36e4515c5b97326214) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.5.16 • [Train: ]

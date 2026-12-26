@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.0.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - BREAKING CHANGE(deps): Update bpatrik/pigallery2 3.8.0 → 4.0.0 (#6833) • [`aff35c4`](https://github.com/trueforge-org/truecharts/commit/aff35c46b1fb12825703ca802bb0ec17a54b84fa) • [@TrueCharts Bot] (2026-12-21)
 
 ## 3.8.0 • [Train: ]

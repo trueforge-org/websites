@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.13.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update bookorbit/bookorbit v3.12.0 → v3.13.0 (#6547) • [`56ea028`](https://github.com/trueforge-org/truecharts/commit/56ea0288e13a3ef74ab61e0493e48d2b64b4a155) • [@TrueCharts Bot] (2026-12-16)
 
 ## 3.12.0 • [Train: ]

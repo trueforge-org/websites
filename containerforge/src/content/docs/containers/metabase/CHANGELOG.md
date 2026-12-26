@@ -23,8 +23,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.65.10 • [Train: ]
 
-- fix(deps): update metabase/metabase v0.65.9 → v0.65.10 (#6449) • [`cdbada7`](https://github.com/trueforge-org/truecharts/commit/cdbada7546f7339151b4b09eb8fd9888af33784c) • [@TrueCharts Bot] (2026-12-15)
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to e02c02a (#6007) • [`d5d3a2d`](https://github.com/trueforge-org/truecharts/commit/d5d3a2d74801f85ff85eb7e0524e2570379db51e) • [@TrueCharts Bot] (2026-12-15)
+- fix(deps): update metabase/metabase v0.65.9 → v0.65.10 (#6449) • [`cdbada7`](https://github.com/trueforge-org/truecharts/commit/cdbada7546f7339151b4b09eb8fd9888af33784c) • [@TrueCharts Bot] (2026-12-15)
 
 ## 0.65.9 • [Train: ]
 
