@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 7.0.4 • [Train: ]
 
-- BREAKING CHANGE(deps): Update redmine/redmine 6.1.7 → 7.0.4 (#7257) • [`a125eae`](https://github.com/trueforge-org/truecharts/commit/a125eae37b5e70984ad682c7644e939a1591d90b) • [@TrueCharts Bot] (2026-12-26)
 - test: test redmine, mixpost, omada-controller and postgresql properly (#7282) • [`c315d4c`](https://github.com/trueforge-org/truecharts/commit/c315d4c3f82cf64622737f1b75b0489571e6ea57) • [@TrueForge Maintainer] (2026-12-26)
+- BREAKING CHANGE(deps): Update redmine/redmine 6.1.7 → 7.0.4 (#7257) • [`a125eae`](https://github.com/trueforge-org/truecharts/commit/a125eae37b5e70984ad682c7644e939a1591d90b) • [@TrueCharts Bot] (2026-12-26)
 
 ## 6.1.7 • [Train: ]
 

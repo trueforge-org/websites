@@ -15,9 +15,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - fix(deps): update opentofu/opentofu v1.13.12 → v1.13.13 (#6916) • [`2e28e87`](https://github.com/trueforge-org/truecharts/commit/2e28e8771cdfb1189043178a25d4d26d52180450) • [@TrueCharts Bot] (2026-12-22)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- fix(deps): update opentofu/opentofu v1.13.11 → v1.13.12 (#6610) • [`66534eb`](https://github.com/trueforge-org/truecharts/commit/66534ebc29727c3a2c793fd1116b4e85551f4215) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
-- fix(deps): update opentofu/opentofu v1.13.11 → v1.13.12 (#6610) • [`66534eb`](https://github.com/trueforge-org/truecharts/commit/66534ebc29727c3a2c793fd1116b4e85551f4215) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update semaphoreui/semaphore v2.20.23 → v2.20.25 (#6480) • [`386cf1b`](https://github.com/trueforge-org/truecharts/commit/386cf1b92ba9c9b1e1f73f2d85c509e476f8f096) • [@TrueCharts Bot] (2026-12-16)
 
 ## 2.20.23 • [Train: ]
