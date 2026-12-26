@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.1 • [Train: ]
+
+- fix: update fireshare, meshroom and the xorg-server of kasmvnc (#7283) • [`53214d1`](https://github.com/trueforge-org/truecharts/commit/53214d1e2c8b6ec174f051ad438a5afec9b916c1) • [@TrueForge Maintainer] (2026-12-26)
+
 ## 1.10.2 • [Train: ]
 
 - feat(deps): update fireshare-app/fireshare v1.9.4 → v1.10.2 (#7213) • [`1a78691`](https://github.com/trueforge-org/truecharts/commit/1a78691c8e6c404a75a95d34e1ea383e9b008e85) • [@TrueCharts Bot] (2026-12-26)

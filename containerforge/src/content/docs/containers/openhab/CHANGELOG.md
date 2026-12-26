@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.3.0 • [Train: ]
 
+- chore(java21-dep): update ghcr.io/trueforge-org/java21:21.0.8 docker digest digest to 0c32b81 (#7269) • [`a3816f2`](https://github.com/trueforge-org/truecharts/commit/a3816f2fc7e8db6cb57dd37a7ea5007faccffd19) • [@TrueCharts Bot] (2026-12-26)
 - feat(deps): update openhab/openhab-distro 5.2.5 → 5.3.0 (#6934) • [`42d3128`](https://github.com/trueforge-org/truecharts/commit/42d3128526cbf35efd59504954728bb75fe4ee1b) • [@TrueCharts Bot] (2026-12-22)
 
 ## 5.2.5 • [Train: ]
