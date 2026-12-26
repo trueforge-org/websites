@@ -2,7 +2,7 @@
 title: xmrig
 ---
 
-![Version: 6.25.0](https://img.shields.io/badge/Version-6.25.0-informational?style=flat-square) ![License: GPL--3.0--or--later](https://img.shields.io/badge/License-GPL--3.0--or--later-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: GPL--3.0--or--later](https://img.shields.io/badge/License-GPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **xmrig**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | xmrig |
-| Version | 6.25.0 |
+| Version |  |
 | License | GPL--3.0--or--later |
 
 ## Source

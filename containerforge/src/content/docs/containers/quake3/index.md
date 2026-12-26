@@ -2,7 +2,7 @@
 title: quake3
 ---
 
-![Version: 1.36](https://img.shields.io/badge/Version-1.36-informational?style=flat-square) ![License: GPL--2.0](https://img.shields.io/badge/License-GPL--2.0-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: GPL--2.0](https://img.shields.io/badge/License-GPL--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **quake3**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | quake3 |
-| Version | 1.36 |
+| Version |  |
 | License | GPL--2.0 |
 
 ## Source

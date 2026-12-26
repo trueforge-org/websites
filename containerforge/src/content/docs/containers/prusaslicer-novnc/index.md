@@ -2,7 +2,7 @@
 title: prusaslicer-novnc
 ---
 
-![Version: 2.9.4](https://img.shields.io/badge/Version-2.9.4-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **prusaslicer-novnc**, including 
 | Field | Value |
 | --- | --- |
 | App | prusaslicer-novnc |
-| Version | 2.9.4 |
+| Version |  |
 | License | AGPL--3.0--only |
 
 ## Source

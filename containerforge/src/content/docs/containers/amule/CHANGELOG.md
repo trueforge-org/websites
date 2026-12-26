@@ -14,4 +14,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 3.2.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(amule): add amule image (#6364) • [`c4e8e88`](https://github.com/trueforge-org/truecharts/commit/c4e8e882d95ba973dd0c2af429c1babbfdb3d715) • [@Kjeld Schouten] (2026-12-15)

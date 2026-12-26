@@ -2,7 +2,7 @@
 title: filezilla
 ---
 
-![Version: 3.69.6](https://img.shields.io/badge/Version-3.69.6-informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **filezilla**, including upstream
 | Field | Value |
 | --- | --- |
 | App | filezilla |
-| Version | 3.69.6 |
+| Version |  |
 | License | GPL--2.0--or--later |
 
 ## Source

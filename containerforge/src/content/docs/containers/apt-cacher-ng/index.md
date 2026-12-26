@@ -2,7 +2,7 @@
 title: apt-cacher-ng
 ---
 
-![Version: 3.7.5](https://img.shields.io/badge/Version-3.7.5-informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **apt-cacher-ng**, including upst
 | Field | Value |
 | --- | --- |
 | App | apt-cacher-ng |
-| Version | 3.7.5 |
+| Version |  |
 | License | GPL--2.0--or--later |
 
 ## Source

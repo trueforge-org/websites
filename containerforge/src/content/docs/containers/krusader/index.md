@@ -2,7 +2,7 @@
 title: krusader
 ---
 
-![Version: 2.9.0](https://img.shields.io/badge/Version-2.9.0-informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **krusader**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | krusader |
-| Version | 2.9.0 |
+| Version |  |
 | License | GPL--2.0--or--later |
 
 ## Source

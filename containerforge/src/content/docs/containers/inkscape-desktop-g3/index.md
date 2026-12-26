@@ -2,7 +2,7 @@
 title: inkscape-desktop-g3
 ---
 
-![Version: 1.4.3](https://img.shields.io/badge/Version-1.4.3-informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **inkscape-desktop-g3**, includin
 | Field | Value |
 | --- | --- |
 | App | inkscape-desktop-g3 |
-| Version | 1.4.3 |
+| Version |  |
 | License | GPL--2.0--or--later |
 
 ## Source
