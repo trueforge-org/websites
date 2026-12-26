@@ -13,8 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.4.0 • [Train: ]
 
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 53abd49 (#7136) • [`d262393`](https://github.com/trueforge-org/truecharts/commit/d2623935251fc621a7144432d44169ab3cec7bac) • [@TrueCharts Bot] (2026-12-26)
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 409be92 (#7287) • [`defa084`](https://github.com/trueforge-org/truecharts/commit/defa0844ccee30a296dbb6d59b2d029e403c9337) • [@TrueCharts Bot] (2026-12-26)
 - feat(deps): update openaudible/openaudible 5.3 → 5.4 (#7226) • [`f2018dd`](https://github.com/trueforge-org/truecharts/commit/f2018dd312d763abb1763b250fa16ad479f7fe1f) • [@TrueCharts Bot] (2026-12-26)
-- fix(kasmvnc): test the login in all apps built on it (#7264) • [`f76aca0`](https://github.com/trueforge-org/truecharts/commit/f76aca086cf9c04f8dab2ca7a59d1033a13f1814) • [@TrueForge Maintainer] (2026-12-26)
 
 ## 5.3.0 • [Train: ]
 
