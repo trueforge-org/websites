@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 32.8.8 • [Train: ]
+
+- feat(deps): update jgraph/drawio 32.7.4 → 32.8.8 (#7217) • [`3af463a`](https://github.com/trueforge-org/truecharts/commit/3af463ad08cfe949f5301342b94c4ebab2cb06e6) • [@TrueCharts Bot] (2026-12-26)
+
 ## 32.7.10 • [Train: ]
 
 - fix(deps): update jgraph/drawio 32.7.4 → 32.7.10 (#7177) • [`2e30396`](https://github.com/trueforge-org/truecharts/commit/2e303962911a7d4cdad4c3113924b87319f73d89) • [@TrueCharts Bot] (2026-12-26)

@@ -2,7 +2,7 @@
 title: outline
 ---
 
-![Version: 1.13.0](https://img.shields.io/badge/Version-1.13.0-informational?style=flat-square) ![License: BUSL--1.1](https://img.shields.io/badge/License-BUSL--1.1-informational?style=flat-square)
+![Version: 1.14.1](https://img.shields.io/badge/Version-1.14.1-informational?style=flat-square) ![License: BUSL--1.1](https://img.shields.io/badge/License-BUSL--1.1-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **outline**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | outline |
-| Version | 1.13.0 |
+| Version | 1.14.1 |
 | License | BUSL--1.1 |
 
 ## Source

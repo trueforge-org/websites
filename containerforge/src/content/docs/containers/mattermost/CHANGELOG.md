@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 12.2.1 • [Train: ]
+
+- feat(deps): update mattermost/mattermost v12.1.0 → v12.2.1 (#7221) • [`65f66cd`](https://github.com/trueforge-org/truecharts/commit/65f66cd79ea6f7ebc4c41fc84e12636f53c8135b) • [@TrueCharts Bot] (2026-12-26)
+
 ## 12.1.2 • [Train: ]
 
 - fix(deps): update mattermost/mattermost v12.1.0 → v12.1.2 (#7180) • [`3b345ce`](https://github.com/trueforge-org/truecharts/commit/3b345ce65ecb30e906798d36a73c8a1650b3984b) • [@TrueCharts Bot] (2026-12-26)

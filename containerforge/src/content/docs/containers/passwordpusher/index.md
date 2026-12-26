@@ -2,7 +2,7 @@
 title: passwordpusher
 ---
 
-![Version: 2.17.5](https://img.shields.io/badge/Version-2.17.5-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 2.20.4](https://img.shields.io/badge/Version-2.20.4-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **passwordpusher**, including ups
 | Field | Value |
 | --- | --- |
 | App | passwordpusher |
-| Version | 2.17.5 |
+| Version | 2.20.4 |
 | License | Apache--2.0 |
 
 ## Source

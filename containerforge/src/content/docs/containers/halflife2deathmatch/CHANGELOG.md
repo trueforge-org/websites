@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
+- fix(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd docker tag 20180105 → 20180105.0.0 (#7201) • [`c09264e`](https://github.com/trueforge-org/truecharts/commit/c09264e8b33825269aeaf6cfdb21b0df32bb2f4d) • [@TrueCharts Bot] (2026-12-26)
 - feat(halflife2deathmatch): add halflife2deathmatch image (#5434) • [`0e9c7c3`](https://github.com/trueforge-org/truecharts/commit/0e9c7c3b8b683d43d0ca912a7d07a155ba108632) • [@Kjeld Schouten] (2026-12-08)

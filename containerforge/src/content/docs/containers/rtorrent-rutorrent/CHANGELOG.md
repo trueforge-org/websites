@@ -30,6 +30,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 
+## 4.3.11 • [Train: ]
+
+- feat(deps): update novik/rutorrent 4.2.9 → 4.3.11 (#7225) • [`6602ae9`](https://github.com/trueforge-org/truecharts/commit/6602ae9666d816bf8f1a8ba5876727604700f714) • [@TrueCharts Bot] (2026-12-26)
+
 ## 4.2.11 • [Train: ]
 
 - fix(deps): update novik/rutorrent 4.2.9 → 4.2.11 (#7187) • [`321759f`](https://github.com/trueforge-org/truecharts/commit/321759feb101a22ec1adae2f024e637d67bb2eee) • [@TrueCharts Bot] (2026-12-26)

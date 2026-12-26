@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.4.0 • [Train: ]
 
+- feat(deps): update pnpm 12.30.1 → 12.31.0 (#7229) • [`4cbd104`](https://github.com/trueforge-org/truecharts/commit/4cbd104d653048fc48250830333bca4ec55f4ad2) • [@TrueCharts Bot] (2026-12-26)
 - feat(deps): update connorgallopo/tracearr v3.3.3 → v3.4.0 (#6984) • [`aaf358b`](https://github.com/trueforge-org/truecharts/commit/aaf358b4f27bbf210b7e391f1541a2b493e3b584) • [@TrueCharts Bot] (2026-12-23)
 
 ## 3.3.3 • [Train: ]

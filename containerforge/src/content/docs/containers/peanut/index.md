@@ -2,7 +2,7 @@
 title: peanut
 ---
 
-![Version: v6.1.2](https://img.shields.io/badge/Version-v6.1.2-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: v6.3.0](https://img.shields.io/badge/Version-v6.3.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **peanut**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | peanut |
-| Version | v6.1.2 |
+| Version | v6.3.0 |
 | License | Apache--2.0 |
 
 ## Source

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.8.0 • [Train: ]
+
+- feat(deps): update tracksapp/tracks v2.7.1 → v2.8.0 (#7235) • [`d8c7888`](https://github.com/trueforge-org/truecharts/commit/d8c7888c6df8b43a1969ae8d554ffc3ce1209cd1) • [@TrueCharts Bot] (2026-12-26)
+
 ## 2.7.1 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

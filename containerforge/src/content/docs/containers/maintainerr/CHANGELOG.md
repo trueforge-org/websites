@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.34.0 • [Train: ]
+
+- feat(deps): update maintainerr/maintainerr v3.33.0 → v3.34.0 (#7220) • [`33dd312`](https://github.com/trueforge-org/truecharts/commit/33dd312af59655a7006be32f1dc8970c0d0425ce) • [@TrueCharts Bot] (2026-12-26)
+
 ## 3.33.0 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)

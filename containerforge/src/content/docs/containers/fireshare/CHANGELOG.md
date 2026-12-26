@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.10.2 • [Train: ]
+
+- feat(deps): update fireshare-app/fireshare v1.9.4 → v1.10.2 (#7213) • [`1a78691`](https://github.com/trueforge-org/truecharts/commit/1a78691c8e6c404a75a95d34e1ea383e9b008e85) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.9.8 • [Train: ]
 
 - fix(deps): update fireshare-app/fireshare v1.9.4 → v1.9.8 (#7169) • [`c602191`](https://github.com/trueforge-org/truecharts/commit/c60219109f92dd9f19573f438111a78c8834699b) • [@TrueCharts Bot] (2026-12-26)

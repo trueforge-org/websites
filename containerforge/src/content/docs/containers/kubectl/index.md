@@ -2,7 +2,7 @@
 title: kubectl
 ---
 
-![Version: v1.31.14](https://img.shields.io/badge/Version-v1.31.14-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: v1.38.0](https://img.shields.io/badge/Version-v1.38.0-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **kubectl**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | kubectl |
-| Version | v1.31.14 |
+| Version | v1.38.0 |
 | License | AGPL--3.0--or--later |
 
 ## Source

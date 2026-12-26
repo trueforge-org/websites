@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.1.0 • [Train: ]
+
+- feat(deps): update x1unix/go-playground v3.0.0 → v3.1.0 (#7241) • [`f6e0989`](https://github.com/trueforge-org/truecharts/commit/f6e098995989f9309ee258f8da362dd392e59b8c) • [@TrueCharts Bot] (2026-12-26)
+
 ## 3.0.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

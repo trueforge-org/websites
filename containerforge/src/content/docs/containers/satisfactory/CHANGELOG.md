@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.10.0 • [Train: ]
+
+- feat(deps): update robtme/satisfactory-server v1.9.11 → v1.10.0 (#7232) • [`568e245`](https://github.com/trueforge-org/truecharts/commit/568e2452bbc3caf2a2779ca900634a26d3086e85) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.9.11 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)

@@ -2,7 +2,7 @@
 title: tdarr
 ---
 
-![Version: 3.10.00](https://img.shields.io/badge/Version-3.10.00-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
+![Version: 3.14.00](https://img.shields.io/badge/Version-3.14.00-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tdarr**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | tdarr |
-| Version | 3.10.00 |
+| Version | 3.14.00 |
 | License | UNVERIFIED |
 
 ## Source

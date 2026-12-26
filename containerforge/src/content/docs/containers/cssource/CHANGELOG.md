@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
+- chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 7e2426a (#7155) • [`507022f`](https://github.com/trueforge-org/truecharts/commit/507022fbb5535f6e78ce521da81f933244c5ffb5) • [@TrueCharts Bot] (2026-12-26)
 - chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 3ec6ae9 (#6649) • [`e5aabdb`](https://github.com/trueforge-org/truecharts/commit/e5aabdba68ad5654a829907c99571c43ee0c8c32) • [@TrueCharts Bot] (2026-12-21)
 - chore(steamcmd-dep): pin ghcr.io/trueforge-org/steamcmd docker tag digest to cc4726c (#5983) • [`c53ba01`](https://github.com/trueforge-org/truecharts/commit/c53ba01b22dc168d44eed1dc31c3efd036fab88e) • [@TrueCharts Bot] (2026-12-12)
 - feat(cssource): add cssource image (#5414) • [`3bcd8f6`](https://github.com/trueforge-org/truecharts/commit/3bcd8f629547ba4d085a38defd99c73d8794a990) • [@Kjeld Schouten] (2026-12-08)

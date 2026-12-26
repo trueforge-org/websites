@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.9.1 • [Train: ]
+
+- feat(deps): update calibrain/shelfmark v1.7.0 → v1.9.1 (#7208) • [`e1aaa45`](https://github.com/trueforge-org/truecharts/commit/e1aaa45429acc950a184a8ff243f918de243622d) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.7.2 • [Train: ]
 
 - fix(deps): update calibrain/shelfmark v1.7.0 → v1.7.2 (#7160) • [`39ecd37`](https://github.com/trueforge-org/truecharts/commit/39ecd3735be083d1c9f421e982b32f483e0b8726) • [@TrueCharts Bot] (2026-12-26)

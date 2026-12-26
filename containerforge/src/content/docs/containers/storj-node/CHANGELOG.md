@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.168.0 • [Train: ]
+
+- feat(deps): update storj/storj 1.166.4 → 1.168.0 (#7234) • [`a76040b`](https://github.com/trueforge-org/truecharts/commit/a76040be5f83113a63badb7ec8680905528e8c48) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.166.4 • [Train: ]
 
 - fix(tests): drop hardcoded versions from ci tests (#7053) • [`5796fa0`](https://github.com/trueforge-org/truecharts/commit/5796fa0144563ffa7b4ea51eb9137df7a7f17f55) • [@TrueForge Maintainer] (2026-12-24)
