@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.3.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
+
 ## 4.2.1 • [Train: stable]
 
 - fix(csi-addons-controller): update image quay.io/csiaddons/k8s-controller v0.15.0 → v0.15.1 (#56843) • [`c151ae5`](https://github.com/trueforge-org/truecharts/commit/c151ae5c1de93214951525269b635478622a6878) • [@TrueCharts Bot] (2026-12-17)
@@ -252,8 +256,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.3.0 • [Train: incubator]
 
-- chore(helm): update chart common 28.27.4 → 28.29.0 (#42071) • [`a717259`](https://github.com/trueforge-org/truecharts/commit/a7172590798e9e1148ec5934df16450a69ead94a) • [@TrueCharts Bot] (2025-11-27)
 - fix(everything): bump common • [`65cb46d`](https://github.com/trueforge-org/truecharts/commit/65cb46df35c0a8aa571ad381d2d7a4feab28e09b) • [@Kjeld Schouten] (2025-11-27)
+- chore(helm): update chart common 28.27.4 → 28.29.0 (#42071) • [`a717259`](https://github.com/trueforge-org/truecharts/commit/a7172590798e9e1148ec5934df16450a69ead94a) • [@TrueCharts Bot] (2025-11-27)
 
 ## 0.2.0 • [Train: incubator]
 

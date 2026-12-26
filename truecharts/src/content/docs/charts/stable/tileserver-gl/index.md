@@ -2,7 +2,7 @@
 title: tileserver-gl
 ---
 
-![Version: 3.3.1](https://img.shields.io/badge/Version-3.3.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.8.0](https://img.shields.io/badge/AppVersion-5.8.0-informational?style=flat-square)
+![Version: 3.4.0](https://img.shields.io/badge/Version-3.4.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.8.0](https://img.shields.io/badge/AppVersion-5.8.0-informational?style=flat-square)
 
 TileServer GL is a server for raster and vector map tiles, supporting MBTiles, PBF vector tiles and GL styles.
 

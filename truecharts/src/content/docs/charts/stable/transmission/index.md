@@ -2,7 +2,7 @@
 title: transmission
 ---
 
-![Version: 27.2.3](https://img.shields.io/badge/Version-27.2.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.1.5](https://img.shields.io/badge/AppVersion-4.1.5-informational?style=flat-square)
+![Version: 27.3.0](https://img.shields.io/badge/Version-27.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.1.5](https://img.shields.io/badge/AppVersion-4.1.5-informational?style=flat-square)
 
 fast, easy, and free BitTorrent client.
 

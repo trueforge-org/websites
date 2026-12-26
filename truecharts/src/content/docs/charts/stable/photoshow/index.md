@@ -2,7 +2,7 @@
 title: photoshow
 ---
 
-![Version: 16.2.0](https://img.shields.io/badge/Version-16.2.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 48aabb98](https://img.shields.io/badge/AppVersion-48aabb98-informational?style=flat-square)
+![Version: 16.3.0](https://img.shields.io/badge/Version-16.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 48aabb98](https://img.shields.io/badge/AppVersion-48aabb98-informational?style=flat-square)
 
 A gallery software at its easiest, it doesn't even require a database.
 

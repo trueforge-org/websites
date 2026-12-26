@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.3.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.2.0 • [Train: stable]
 
 - feat(wakapi): update image ghcr.io/muety/wakapi 2.19.1 → 2.20.0 (#57005) • [`7a7ec41`](https://github.com/trueforge-org/truecharts/commit/7a7ec415d1a959bf6806bed0c250e309bd12fa94) • [@TrueCharts Bot] (2026-12-19)

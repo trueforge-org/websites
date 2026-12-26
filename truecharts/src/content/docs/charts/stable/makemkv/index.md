@@ -2,7 +2,7 @@
 title: makemkv
 ---
 
-![Version: 18.4.1](https://img.shields.io/badge/Version-18.4.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 26.12.3](https://img.shields.io/badge/AppVersion-26.12.3-informational?style=flat-square)
+![Version: 18.5.0](https://img.shields.io/badge/Version-18.5.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 26.12.3](https://img.shields.io/badge/AppVersion-26.12.3-informational?style=flat-square)
 
 MakeMKV is your one-click solution to convert video that you own into free and patents-unencumbered format that can be played everywhere.
 

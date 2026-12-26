@@ -2,7 +2,7 @@
 title: omada-controller
 ---
 
-![Version: 21.3.3](https://img.shields.io/badge/Version-21.3.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 6.4.0](https://img.shields.io/badge/AppVersion-6.4.0-informational?style=flat-square)
+![Version: 21.4.0](https://img.shields.io/badge/Version-21.4.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 6.4.0](https://img.shields.io/badge/AppVersion-6.4.0-informational?style=flat-square)
 
 Omada is a SDN tool for TP-Link Omada hardware
 

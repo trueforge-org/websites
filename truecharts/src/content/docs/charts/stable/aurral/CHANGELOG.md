@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.7.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
+
 ## 4.6.0 • [Train: stable]
 
 - feat(aurral): update image ghcr.io/lklynet/aurral 3.4.1 → 3.5.2 (#57152) • [`b17a2d8`](https://github.com/trueforge-org/truecharts/commit/b17a2d8ae0f3ff2aad7ad364a71eb5de6c49f969) • [@TrueCharts Bot] (2026-12-22)

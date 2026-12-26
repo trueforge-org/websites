@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.2.0 • [Train: stable]
+
+- feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.1.0 • [Train: stable]
 
 - Commit daily changes • [`76b0e07`](https://github.com/trueforge-org/truecharts/commit/76b0e07c15e74d1eb9c095783e777d0611c0d355) • [@TrueCharts-Bot] (2026-12-14)

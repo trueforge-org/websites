@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.2.0 • [Train: incubator]
+
+- feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
+
 ## 0.1.1 • [Train: incubator]
 
 - fix(forgejo): update image codeberg.org/forgejo/forgejo 17.0.4 → 17.0.5 (#57214) • [`b770cc5`](https://github.com/trueforge-org/truecharts/commit/b770cc5fa2fb59da3b3b3211d1dab3d0ba619260) • [@TrueCharts Bot] (2026-12-24)

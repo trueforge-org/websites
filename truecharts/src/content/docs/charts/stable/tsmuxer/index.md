@@ -2,7 +2,7 @@
 title: tsmuxer
 ---
 
-![Version: 17.4.1](https://img.shields.io/badge/Version-17.4.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 26.12.2](https://img.shields.io/badge/AppVersion-26.12.2-informational?style=flat-square)
+![Version: 17.5.0](https://img.shields.io/badge/Version-17.5.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 26.12.2](https://img.shields.io/badge/AppVersion-26.12.2-informational?style=flat-square)
 
 tsMuxer is a Transport Stream muxer.
 
