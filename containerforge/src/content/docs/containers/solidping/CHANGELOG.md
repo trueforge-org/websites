@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.78.1 • [Train: ]
+
+- fix(deps): update fclairamb/solidping v0.78.0 → v0.78.1 (#7270) • [`a3165a6`](https://github.com/trueforge-org/truecharts/commit/a3165a618116f9d9c5f56042ef011975bb47c5c3) • [@TrueCharts Bot] (2026-12-26)
+
 ## 0.78.0 • [Train: ]
 
 - feat(deps): update fclairamb/solidping v0.76.0 → v0.77.0 (#6956) • [`20dc419`](https://github.com/trueforge-org/truecharts/commit/20dc4191484b2565c94d8bb58865f3c6a993b78d) • [@TrueCharts Bot] (2026-12-24)

@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 15.10.0 • [Train: ]
 
+- fix(apps): repair the healthchecks and tests of 21 apps on the new base images (#7273) • [`4d8ca09`](https://github.com/trueforge-org/truecharts/commit/4d8ca09a99ea27ad7659b93da420291794281b42) • [@TrueForge Maintainer] (2026-12-26)
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 2cde933 (#6640) • [`cf5cac1`](https://github.com/trueforge-org/truecharts/commit/cf5cac170ea120c124979b820cfa76d482e73fbe) • [@TrueCharts Bot] (2026-12-21)
 - feat(deps): update universalmediaserver/universalmediaserver 15.9.0 → 15.10.0 (#6231) • [`9e33bf8`](https://github.com/trueforge-org/truecharts/commit/9e33bf8ff3490c6bfeaddf122dd88f7a92d294e6) • [@TrueCharts Bot] (2026-12-12)
 
