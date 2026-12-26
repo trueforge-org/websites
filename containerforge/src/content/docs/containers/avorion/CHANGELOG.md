@@ -13,7 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
-- fix(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd docker tag 20180105 → 20180105.0.0 (#7201) • [`c09264e`](https://github.com/trueforge-org/truecharts/commit/c09264e8b33825269aeaf6cfdb21b0df32bb2f4d) • [@TrueCharts Bot] (2026-12-26)
 - chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 7e2426a (#7155) • [`507022f`](https://github.com/trueforge-org/truecharts/commit/507022fbb5535f6e78ce521da81f933244c5ffb5) • [@TrueCharts Bot] (2026-12-26)
+- fix(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd docker tag 20180105 → 20180105.0.0 (#7201) • [`c09264e`](https://github.com/trueforge-org/truecharts/commit/c09264e8b33825269aeaf6cfdb21b0df32bb2f4d) • [@TrueCharts Bot] (2026-12-26)
 - chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 3ec6ae9 (#6649) • [`e5aabdb`](https://github.com/trueforge-org/truecharts/commit/e5aabdba68ad5654a829907c99571c43ee0c8c32) • [@TrueCharts Bot] (2026-12-21)
 - chore(steamcmd-dep): pin ghcr.io/trueforge-org/steamcmd docker tag digest to cc4726c (#5983) • [`c53ba01`](https://github.com/trueforge-org/truecharts/commit/c53ba01b22dc168d44eed1dc31c3efd036fab88e) • [@TrueCharts Bot] (2026-12-12)

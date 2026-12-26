@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.26 • [Train: ]
 
-- chore(deps): update https://github.com/modem7/docker-rickroll digest digest to de86bcc (#7144) • [`2c96193`](https://github.com/trueforge-org/truecharts/commit/2c961933c80c8dab8bc1862bb5817583bbce78b9) • [@TrueCharts Bot] (2026-12-26)
 - chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to 224cc29 (#7267) • [`a44a559`](https://github.com/trueforge-org/truecharts/commit/a44a55907d980c81374cdbec930485363303cfb1) • [@TrueCharts Bot] (2026-12-26)
+- chore(deps): update https://github.com/modem7/docker-rickroll digest digest to de86bcc (#7144) • [`2c96193`](https://github.com/trueforge-org/truecharts/commit/2c961933c80c8dab8bc1862bb5817583bbce78b9) • [@TrueCharts Bot] (2026-12-26)
 
 ## 2026.12.20 • [Train: ]
 
