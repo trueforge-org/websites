@@ -2,7 +2,7 @@
 title: drawio
 ---
 
-![Version: 32.8.8](https://img.shields.io/badge/Version-32.8.8-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 33.0.9](https://img.shields.io/badge/Version-33.0.9-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **drawio**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | drawio |
-| Version | 32.8.8 |
+| Version | 33.0.9 |
 | License | Apache--2.0 |
 
 ## Source

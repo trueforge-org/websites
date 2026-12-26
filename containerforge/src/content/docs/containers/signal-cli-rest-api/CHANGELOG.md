@@ -13,8 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.102.0 • [Train: ]
 
-- fix(deps): update asamk/signal-cli v0.14.8 → v0.14.11 (#7158) • [`4a0b6c3`](https://github.com/trueforge-org/truecharts/commit/4a0b6c3d3b553fc43f64e9d077d239e174eb330a) • [@TrueCharts Bot] (2026-12-26)
+- chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to 1cc98f9 (#7284) • [`9c78f4d`](https://github.com/trueforge-org/truecharts/commit/9c78f4d8e23228a836ee076f462e77d6ab5ecc6a) • [@TrueCharts Bot] (2026-12-26)
 - feat(deps): update bbernhard/signal-cli-rest-api 0.101 → 0.102 (#7205) • [`d5f0cac`](https://github.com/trueforge-org/truecharts/commit/d5f0cac3a734b6c181e460c8c6bc8926778194d0) • [@TrueCharts Bot] (2026-12-26)
+- fix(deps): update asamk/signal-cli v0.14.8 → v0.14.11 (#7158) • [`4a0b6c3`](https://github.com/trueforge-org/truecharts/commit/4a0b6c3d3b553fc43f64e9d077d239e174eb330a) • [@TrueCharts Bot] (2026-12-26)
 
 ## 0.101.0 • [Train: ]
 
