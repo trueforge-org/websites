@@ -41,8 +41,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 7.6.3 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update timothepoznanski/poznote 7.6.2 → 7.6.3 (#6792) • [`aee4e50`](https://github.com/trueforge-org/truecharts/commit/aee4e5058a6ddc4a4e807b1f67961d302ba7d305) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 
 ## 7.6.2 • [Train: ]
 

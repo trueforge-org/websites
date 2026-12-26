@@ -2,7 +2,7 @@
 title: wekan
 ---
 
-![Version: 13.97](https://img.shields.io/badge/Version-13.97-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 13.98](https://img.shields.io/badge/Version-13.98-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **wekan**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | wekan |
-| Version | 13.97 |
+| Version | 13.98 |
 | License | MIT |
 
 ## Source

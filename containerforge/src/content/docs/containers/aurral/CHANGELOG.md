@@ -25,8 +25,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.4.0 • [Train: ]
 
-- fix(deps): update cloudflare/cloudflared docker tag 2026.12.1 → 2026.12.2 (#6651) • [`eb5b858`](https://github.com/trueforge-org/truecharts/commit/eb5b8587af212df747ec3e267772a85e87bc5063) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update cloudflare/cloudflared docker tag 2026.12.0 → 2026.12.1 (#6572) • [`16c862a`](https://github.com/trueforge-org/truecharts/commit/16c862a706907acccd9632dd27864f180c34e951) • [@TrueCharts Bot] (2026-12-17)
+- fix(deps): update cloudflare/cloudflared docker tag 2026.12.1 → 2026.12.2 (#6651) • [`eb5b858`](https://github.com/trueforge-org/truecharts/commit/eb5b8587af212df747ec3e267772a85e87bc5063) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update lklynet/aurral v3.2.0 → v3.4.0 (#6201) • [`ebfb934`](https://github.com/trueforge-org/truecharts/commit/ebfb934482a8028d618ff361d73d28fb32412292) • [@TrueCharts Bot] (2026-12-12)
 
 ## 3.2.0 • [Train: ]
