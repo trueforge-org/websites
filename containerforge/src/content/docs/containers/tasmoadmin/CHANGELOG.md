@@ -14,8 +14,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 5.1.3 • [Train: ]
 
 - fix(deps): update tasmoadmin/tasmoadmin v5.1.2 → v5.1.3 (#7261) • [`e60151c`](https://github.com/trueforge-org/truecharts/commit/e60151c6964489477f09e9b2c7452002241efe88) • [@TrueCharts Bot] (2026-12-26)
-
-## 5.1.2 • [Train: ]
-
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)

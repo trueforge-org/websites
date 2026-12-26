@@ -13,12 +13,11 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.14.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update haveagitgat/tdarr 3.13.00 → 3.14.00 (#6684) • [`8a2ea4e`](https://github.com/trueforge-org/truecharts/commit/8a2ea4ebb1d8970eef07a5f505ba6354881dd7e3) • [@TrueCharts Bot] (2026-12-18)
 
 ## 3.13.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update haveagitgat/tdarr 3.11.00 → 3.12.00 (#6188) • [`fe4db9e`](https://github.com/trueforge-org/truecharts/commit/fe4db9ebcc5a002847bee27a7e156e9caf7a3d42) • [@TrueCharts Bot] (2026-12-15)
 

@@ -13,6 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 20180105.0.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- fix(renovate): repair the version lookups of the remaining apps (#7125) • [`4339e47`](https://github.com/trueforge-org/truecharts/commit/4339e47269ac84fb6e6203692ee375a7dddd1217) • [@TrueForge Maintainer] (2026-12-25)
 - feat(csgo): add csgo image (#5413) • [`d34a3f2`](https://github.com/trueforge-org/truecharts/commit/d34a3f233478647d5e0198113fdb5b8e88d41d0b) • [@Kjeld Schouten] (2026-12-08)

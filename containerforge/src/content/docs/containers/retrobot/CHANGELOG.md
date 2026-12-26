@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.26 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(retrobot): add retrobot image (#5682) • [`37593a0`](https://github.com/trueforge-org/truecharts/commit/37593a069dd877d023d060f381dfd568f12987f7) • [@Kjeld Schouten] (2026-12-08)

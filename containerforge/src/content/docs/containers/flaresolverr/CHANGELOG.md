@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.5.2 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(flaresolverr): add flaresolverr image (#5869) • [`d5e628a`](https://github.com/trueforge-org/truecharts/commit/d5e628a8f3b4afc25142dbcea975fe9ae74daa3f) • [@Kjeld Schouten] (2026-12-08)

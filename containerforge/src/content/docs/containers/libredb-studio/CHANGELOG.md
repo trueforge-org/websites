@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.7.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update libredb/libredb-studio 2.6.0 → 2.7.0 (#7091) • [`7f01e56`](https://github.com/trueforge-org/truecharts/commit/7f01e56223815bdc96ff49c69cfce1c84d080928) • [@TrueCharts Bot] (2026-12-25)
 
 ## 2.6.0 • [Train: ]

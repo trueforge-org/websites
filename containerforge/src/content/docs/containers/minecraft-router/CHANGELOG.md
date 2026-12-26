@@ -47,6 +47,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 1.57.4 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update itzg/mc-router v1.57.2 → v1.57.4 (#6050) • [`8c69931`](https://github.com/trueforge-org/truecharts/commit/8c69931fcbc65ebf1d0d04608ab3f7b2ace6c79c) • [@TrueCharts Bot] (2026-12-12)
 
 ## 1.57.2 • [Train: ]
