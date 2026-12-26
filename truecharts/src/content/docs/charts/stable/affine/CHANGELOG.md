@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.3.1 • [Train: stable]
+
+- fix(affine): update image ghcr.io/toeverything/affine 0.27.4 → 0.27.5 (#57368) • [`24a6db1`](https://github.com/trueforge-org/truecharts/commit/24a6db1cd5de93c7da8735c5e6910bbb771ed996) • [@TrueCharts Bot] (2026-12-26)
+
 ## 4.3.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
