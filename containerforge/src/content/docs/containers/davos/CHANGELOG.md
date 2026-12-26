@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.2.2 • [Train: ]
 
-- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 5f2642f (#6626) • [`58f5b1e`](https://github.com/trueforge-org/truecharts/commit/58f5b1ecbe7cfb2d0836120f243602d60b29d3e0) • [@TrueCharts Bot] (2026-12-17)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 33ef3a4 (#6663) • [`3f497e7`](https://github.com/trueforge-org/truecharts/commit/3f497e788a516966cb124a3891cd14606d9cc328) • [@TrueCharts Bot] (2026-12-17)
+- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 5f2642f (#6626) • [`58f5b1e`](https://github.com/trueforge-org/truecharts/commit/58f5b1ecbe7cfb2d0836120f243602d60b29d3e0) • [@TrueCharts Bot] (2026-12-17)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 4814692 (#6005) • [`143e51d`](https://github.com/trueforge-org/truecharts/commit/143e51d3570f222fe464a4b67c08feb178603b92) • [@TrueCharts Bot] (2026-12-11)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to c3b5d51 (#4976) • [`c25555b`](https://github.com/trueforge-org/truecharts/commit/c25555bf775359834438d0445f8450810b00d13c) • [@TrueCharts Bot] (2026-11-26)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to a245de2 (#4877) • [`1c06d16`](https://github.com/trueforge-org/truecharts/commit/1c06d1654eff01c65e92277ef3591de365bb1d59) • [@TrueCharts Bot] (2026-11-21)
@@ -47,6 +47,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 35c7457 (#2591) • [`d66b152`](https://github.com/trueforge-org/truecharts/commit/d66b1525f274039214ba95e4db366f9c5792a309) • [@TrueCharts Bot] (2026-06-27)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 6d84725 (#2544) • [`6ac32da`](https://github.com/trueforge-org/truecharts/commit/6ac32da2dc6540af483acaddb7e0382159184db9) • [@TrueCharts Bot] (2026-06-23)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to d1be9d1 (#2473) • [`21615ab`](https://github.com/trueforge-org/truecharts/commit/21615ab46e8881167d42a08d8486750e18810608) • [@TrueCharts Bot] (2026-06-08)
-- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to a9eccca (#2284) • [`f97cb6b`](https://github.com/trueforge-org/truecharts/commit/f97cb6ba312ae8ee3b9153c7b55728d0b3f8b397) • [@TrueCharts Bot] (2026-05-07)
 - chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to 9f28e07 (#2281) • [`f37b946`](https://github.com/trueforge-org/truecharts/commit/f37b94634024f7a7109a12bb23688042b0f14b87) • [@TrueCharts Bot] (2026-05-07)
+- chore(java8-dep): update ghcr.io/trueforge-org/java8:8 docker digest digest to a9eccca (#2284) • [`f97cb6b`](https://github.com/trueforge-org/truecharts/commit/f97cb6ba312ae8ee3b9153c7b55728d0b3f8b397) • [@TrueCharts Bot] (2026-05-07)
 - chore(java8-dep): pin ghcr.io/trueforge-org/java8 docker tag digest to 2b81223 (#2260) • [`ff6f82b`](https://github.com/trueforge-org/truecharts/commit/ff6f82bb624faede0a493f27aff0d659de3f2a62) • [@TrueCharts Bot] (2026-05-06)
