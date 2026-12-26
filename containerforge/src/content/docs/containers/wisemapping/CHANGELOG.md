@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.0.12 • [Train: ]
+
+- fix(deps): update wisemapping/wisemapping-frontend 6.0.11 → 6.0.12 (#7315) • [`fa92e9f`](https://github.com/trueforge-org/truecharts/commit/fa92e9f0de0b0398a6d290810ea9854d14ee4913) • [@TrueCharts Bot] (2026-12-27)
+
 ## 6.0.11 • [Train: ]
 
 - fix: repair ten images that failed to release (#7292) • [`c7b0b22`](https://github.com/trueforge-org/truecharts/commit/c7b0b2250cf572c91047600ea3467dbfed04bf14) • [@TrueForge Maintainer] (2026-12-26)
