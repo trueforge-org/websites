@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.14.1 • [Train: ]
+
+- fix(deps): update unpoller/unpoller v5.14.0 → v5.14.1 (#7306) • [`104cca2`](https://github.com/trueforge-org/truecharts/commit/104cca271bb9c37eeb0beaeaab8db4b9f1b17d1b) • [@TrueCharts Bot] (2026-12-26)
+
 ## 5.14.0 • [Train: ]
 
 - feat(deps): update unpoller/unpoller v5.13.7 → v5.14.0 (#7033) • [`ae8af7f`](https://github.com/trueforge-org/truecharts/commit/ae8af7f52d49d59f518c0335f4065f8a4155931c) • [@TrueCharts Bot] (2026-12-24)
@@ -33,10 +37,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.12.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - feat(deps): update unpoller/unpoller v5.10.2 → v5.12.0 (#6232) • [`5542373`](https://github.com/trueforge-org/truecharts/commit/55423730527841c47df47380d28d6701713736d8) • [@TrueCharts Bot] (2026-12-12)
 
 ## 5.10.2 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)

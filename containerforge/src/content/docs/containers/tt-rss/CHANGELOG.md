@@ -15,11 +15,16 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to 067872e (#7302) • [`30852a5`](https://github.com/trueforge-org/truecharts/commit/30852a57be74f63f723617117c7a63f19483b813) • [@TrueCharts Bot] (2026-12-26)
 
+## 7843.0.0 • [Train: ]
+
+- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to 7843ef8 (#7305) • [`cbd6315`](https://github.com/trueforge-org/truecharts/commit/cbd63158871504fc1c134d4862b2cca37b3d2d70) • [@TrueCharts Bot] (2026-12-26)
+
 ## 3628.0.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 2026.12.26 • [Train: ]
 
