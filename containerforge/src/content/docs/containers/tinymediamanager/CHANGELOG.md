@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.3.6 • [Train: ]
+
+- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 409be92 (#7287) • [`defa084`](https://github.com/trueforge-org/truecharts/commit/defa0844ccee30a296dbb6d59b2d029e403c9337) • [@TrueCharts Bot] (2026-12-26)
+
 ## 5.3.5 • [Train: ]
 
 - fix(kasmvnc): test the login in all apps built on it (#7264) • [`f76aca0`](https://github.com/trueforge-org/truecharts/commit/f76aca086cf9c04f8dab2ca7a59d1033a13f1814) • [@TrueForge Maintainer] (2026-12-26)
