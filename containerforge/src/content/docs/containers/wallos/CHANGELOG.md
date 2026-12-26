@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.2.1 • [Train: ]
+
+- fix(deps): update ellite/wallos v6.2.0 → v6.2.1 (#7166) • [`37e5c8c`](https://github.com/trueforge-org/truecharts/commit/37e5c8c0c30f02b7cdc5015bfde81270a241edd5) • [@TrueCharts Bot] (2026-12-26)
+
 ## 6.2.0 • [Train: ]
 
 - feat(deps): update ellite/wallos v6.1.1 → v6.2.0 (#6506) • [`37aad54`](https://github.com/trueforge-org/truecharts/commit/37aad5492db608dadb32245a6303c32be8ea871d) • [@TrueCharts Bot] (2026-12-16)

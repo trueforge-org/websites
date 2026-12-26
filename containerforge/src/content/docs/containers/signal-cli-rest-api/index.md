@@ -2,7 +2,7 @@
 title: signal-cli-rest-api
 ---
 
-![Version: 0.101](https://img.shields.io/badge/Version-0.101-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 0.102](https://img.shields.io/badge/Version-0.102-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **signal-cli-rest-api**, includin
 | Field | Value |
 | --- | --- |
 | App | signal-cli-rest-api |
-| Version | 0.101 |
+| Version | 0.102 |
 | License | MIT |
 
 ## Source

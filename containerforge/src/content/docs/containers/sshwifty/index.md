@@ -2,7 +2,7 @@
 title: sshwifty
 ---
 
-![Version: 0.4.13-beta-release](https://img.shields.io/badge/Version-0.4.13-beta-release-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 0.4.15-beta-release](https://img.shields.io/badge/Version-0.4.15-beta-release-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **sshwifty**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | sshwifty |
-| Version | 0.4.13-beta-release |
+| Version | 0.4.15-beta-release |
 | License | AGPL--3.0--or--later |
 
 ## Source

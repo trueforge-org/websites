@@ -2,7 +2,7 @@
 title: slink
 ---
 
-![Version: 1.14.6](https://img.shields.io/badge/Version-1.14.6-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 1.14.9](https://img.shields.io/badge/Version-1.14.9-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **slink**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | slink |
-| Version | 1.14.6 |
+| Version | 1.14.9 |
 | License | AGPL--3.0--only |
 
 ## Source

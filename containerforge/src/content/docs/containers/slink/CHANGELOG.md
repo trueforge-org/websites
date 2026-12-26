@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.14.9 • [Train: ]
+
+- fix(deps): update andrii-kryvoviaz/slink 1.14.6 → 1.14.9 (#7156) • [`e548ecc`](https://github.com/trueforge-org/truecharts/commit/e548eccaa81affd2e91de908649d06d645c6988e) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.14.6 • [Train: ]
 
 - fix(renovate): repair the version lookups of the remaining apps (#7125) • [`4339e47`](https://github.com/trueforge-org/truecharts/commit/4339e47269ac84fb6e6203692ee375a7dddd1217) • [@TrueForge Maintainer] (2026-12-25)

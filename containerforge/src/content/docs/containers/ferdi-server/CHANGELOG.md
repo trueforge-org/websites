@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.15 • [Train: ]
+
+- fix(deps): update ferdium/ferdium-server 2.0.14 → 2.0.15 (#7168) • [`210638f`](https://github.com/trueforge-org/truecharts/commit/210638feb793d63a4217952e55460d300f984f9d) • [@TrueCharts Bot] (2026-12-26)
+
 ## 2.0.14 • [Train: ]
 
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)

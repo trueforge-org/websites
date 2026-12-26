@@ -2,7 +2,7 @@
 title: mongodb
 ---
 
-![Version: 9.0.4](https://img.shields.io/badge/Version-9.0.4-informational?style=flat-square) ![License: SSPL--1.0](https://img.shields.io/badge/License-SSPL--1.0-informational?style=flat-square)
+![Version: 9.0.9](https://img.shields.io/badge/Version-9.0.9-informational?style=flat-square) ![License: SSPL--1.0](https://img.shields.io/badge/License-SSPL--1.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **mongodb**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | mongodb |
-| Version | 9.0.4 |
+| Version | 9.0.9 |
 | License | SSPL--1.0 |
 
 ## Source

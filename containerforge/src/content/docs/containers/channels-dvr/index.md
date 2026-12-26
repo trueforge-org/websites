@@ -2,7 +2,7 @@
 title: channels-dvr
 ---
 
-![Version: 2026.10.24.0621](https://img.shields.io/badge/Version-2026.10.24.0621-informational?style=flat-square) ![License: LicenseRef--Proprietary](https://img.shields.io/badge/License-LicenseRef--Proprietary-informational?style=flat-square)
+![Version: 2026.12.20.0521](https://img.shields.io/badge/Version-2026.12.20.0521-informational?style=flat-square) ![License: LicenseRef--Proprietary](https://img.shields.io/badge/License-LicenseRef--Proprietary-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **channels-dvr**, including upstr
 | Field | Value |
 | --- | --- |
 | App | channels-dvr |
-| Version | 2026.10.24.0621 |
+| Version | 2026.12.20.0521 |
 | License | LicenseRef--Proprietary |
 
 ## Source

@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.2.1 • [Train: ]
 
-- feat(deps): update pinry/pinry v2.1.16 → v2.2.1 (#6966) • [`7575ad1`](https://github.com/trueforge-org/truecharts/commit/7575ad1d352c224f0b33af93c9888652995deae6) • [@TrueCharts Bot] (2026-12-24)
 - fix(pinry): serve the website and uploads, and generate a secret key (#7054) • [`a69126d`](https://github.com/trueforge-org/truecharts/commit/a69126def1995a4789acdf83ed559cb4765821f8) • [@TrueForge Maintainer] (2026-12-24)
+- feat(deps): update pinry/pinry v2.1.16 → v2.2.1 (#6966) • [`7575ad1`](https://github.com/trueforge-org/truecharts/commit/7575ad1d352c224f0b33af93c9888652995deae6) • [@TrueCharts Bot] (2026-12-24)
 
 ## 2.1.16 • [Train: ]
 

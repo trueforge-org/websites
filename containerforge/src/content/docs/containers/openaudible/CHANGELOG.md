@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.4.0 • [Train: ]
+
+- feat(deps): update openaudible/openaudible 5.3 → 5.4 (#7226) • [`f2018dd`](https://github.com/trueforge-org/truecharts/commit/f2018dd312d763abb1763b250fa16ad479f7fe1f) • [@TrueCharts Bot] (2026-12-26)
+
 ## 5.3.0 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)

@@ -2,7 +2,7 @@
 title: kavita
 ---
 
-![Version: 0.8.8.3](https://img.shields.io/badge/Version-0.8.8.3-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 0.8.9.1](https://img.shields.io/badge/Version-0.8.9.1-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **kavita**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | kavita |
-| Version | 0.8.8.3 |
+| Version | 0.8.9.1 |
 | License | AGPL--3.0--or--later |
 
 ## Source

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.26 • [Train: ]
+
+- chore(deps): update https://github.com/hauxir/imgpush digest digest to c561fda (#7140) • [`ea5a4eb`](https://github.com/trueforge-org/truecharts/commit/ea5a4eb6f9c06fe77bfbc0859802cab21fa1ac1f) • [@TrueCharts Bot] (2026-12-26)
+
 ## 9.0.0 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)

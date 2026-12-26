@@ -2,7 +2,7 @@
 title: standardnotes-web
 ---
 
-![Version: 3.203.3](https://img.shields.io/badge/Version-3.203.3-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 3.203.7](https://img.shields.io/badge/Version-3.203.7-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **standardnotes-web**, including 
 | Field | Value |
 | --- | --- |
 | App | standardnotes-web |
-| Version | 3.203.3 |
+| Version | 3.203.7 |
 | License | AGPL--3.0--only |
 
 ## Source

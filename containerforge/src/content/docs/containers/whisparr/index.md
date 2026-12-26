@@ -2,7 +2,7 @@
 title: whisparr
 ---
 
-![Version: 2.2.0-release.108](https://img.shields.io/badge/Version-2.2.0-release.108-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 2.2.0-release.231](https://img.shields.io/badge/Version-2.2.0-release.231-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **whisparr**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | whisparr |
-| Version | 2.2.0-release.108 |
+| Version | 2.2.0-release.231 |
 | License | AGPL--3.0--or--later |
 
 ## Source

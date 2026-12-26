@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 9.10.3 • [Train: ]
+
+- fix(deps): update gotenberg/gotenberg 9.10.0 → 9.10.3 (#7172) • [`7676e2a`](https://github.com/trueforge-org/truecharts/commit/7676e2ad135edb793469719eb4adb1dba3dcb535) • [@TrueCharts Bot] (2026-12-26)
+
 ## 9.10.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)

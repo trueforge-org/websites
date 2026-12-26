@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.49.9 • [Train: ]
+
+- fix(deps): update n8n-io/n8n 2.49.8 → 2.49.9 (#7184) • [`394e3e7`](https://github.com/trueforge-org/truecharts/commit/394e3e75965bc2e805070c38307e28a13add7d7d) • [@TrueCharts Bot] (2026-12-26)
+
 ## 2.49.8 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)

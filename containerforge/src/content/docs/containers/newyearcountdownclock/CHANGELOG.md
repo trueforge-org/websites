@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 393458057.0.0 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to afb2fb5 (#5991) • [`1474cf2`](https://github.com/trueforge-org/truecharts/commit/1474cf2868dbba1d1888d746db515a5b20825b02) • [@TrueCharts Bot] (2026-12-12)
+
+## 2026.12.26 • [Train: ]
+
+- chore(deps): update https://github.com/modem7/docker-newyearcountdown digest digest to dbea04c (#7143) • [`b5366f7`](https://github.com/trueforge-org/truecharts/commit/b5366f7e5740ce7e5d75fb04f5f82d0818ab7959) • [@TrueCharts Bot] (2026-12-26)

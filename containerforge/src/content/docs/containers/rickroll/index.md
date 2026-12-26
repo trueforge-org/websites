@@ -2,7 +2,7 @@
 title: rickroll
 ---
 
-![Version: db8d928c7a6af1b7cd4b4b12653ef5f1ec161fee](https://img.shields.io/badge/Version-db8d928c7a6af1b7cd4b4b12653ef5f1ec161fee-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: de86bcc0116a77c67ace47cae1ee9506d667b4dd](https://img.shields.io/badge/Version-de86bcc0116a77c67ace47cae1ee9506d667b4dd-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **rickroll**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | rickroll |
-| Version | db8d928c7a6af1b7cd4b4b12653ef5f1ec161fee |
+| Version | de86bcc0116a77c67ace47cae1ee9506d667b4dd |
 | License | MIT |
 
 ## Source

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 26.12.0 • [Train: ]
+
+- feat(deps): update revenz/fileflows docker tag 26.11 → 26.12 (#7231) • [`a9ca8b9`](https://github.com/trueforge-org/truecharts/commit/a9ca8b9b11b1571c8d0d6cb2900612fc54c19785) • [@TrueCharts Bot] (2026-12-26)
+
 ## 26.11.0 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)

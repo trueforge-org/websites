@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.7.2 • [Train: ]
+
+- fix(deps): update calibrain/shelfmark v1.7.0 → v1.7.2 (#7160) • [`39ecd37`](https://github.com/trueforge-org/truecharts/commit/39ecd3735be083d1c9f421e982b32f483e0b8726) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.7.0 • [Train: ]
 
 - feat(deps): update ghcr.io/astral-sh/uv docker tag 0.13.17 → 0.14.0 (#6667) • [`e746a37`](https://github.com/trueforge-org/truecharts/commit/e746a37267ebce3f1296eb5c37cb547c5627834e) • [@TrueCharts Bot] (2026-12-21)

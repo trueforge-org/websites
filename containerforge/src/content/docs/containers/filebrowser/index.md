@@ -2,7 +2,7 @@
 title: filebrowser
 ---
 
-![Version: 2.1.0](https://img.shields.io/badge/Version-2.1.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 2.1.1](https://img.shields.io/badge/Version-2.1.1-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **filebrowser**, including upstre
 | Field | Value |
 | --- | --- |
 | App | filebrowser |
-| Version | 2.1.0 |
+| Version | 2.1.1 |
 | License | Apache--2.0 |
 
 ## Source

@@ -2,7 +2,7 @@
 title: redmine
 ---
 
-![Version: 6.1.6](https://img.shields.io/badge/Version-6.1.6-informational?style=flat-square) ![License: GPL--2.0--only](https://img.shields.io/badge/License-GPL--2.0--only-informational?style=flat-square)
+![Version: 6.1.7](https://img.shields.io/badge/Version-6.1.7-informational?style=flat-square) ![License: GPL--2.0--only](https://img.shields.io/badge/License-GPL--2.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **redmine**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | redmine |
-| Version | 6.1.6 |
+| Version | 6.1.7 |
 | License | GPL--2.0--only |
 
 ## Source

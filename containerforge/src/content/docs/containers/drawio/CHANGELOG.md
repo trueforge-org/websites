@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 32.7.10 • [Train: ]
+
+- fix(deps): update jgraph/drawio 32.7.4 → 32.7.10 (#7177) • [`2e30396`](https://github.com/trueforge-org/truecharts/commit/2e303962911a7d4cdad4c3113924b87319f73d89) • [@TrueCharts Bot] (2026-12-26)
+
 ## 32.7.4 • [Train: ]
 
 - chore(java17-dep): update ghcr.io/trueforge-org/java17:17.0.16 docker digest digest to 2cde933 (#6640) • [`cf5cac1`](https://github.com/trueforge-org/truecharts/commit/cf5cac170ea120c124979b820cfa76d482e73fbe) • [@TrueCharts Bot] (2026-12-21)

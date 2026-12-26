@@ -2,7 +2,7 @@
 title: humhub
 ---
 
-![Version: 1.19.4](https://img.shields.io/badge/Version-1.19.4-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: 1.19.6](https://img.shields.io/badge/Version-1.19.6-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **humhub**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | humhub |
-| Version | 1.19.4 |
+| Version | 1.19.6 |
 | License | AGPL--3.0--or--later |
 
 ## Source

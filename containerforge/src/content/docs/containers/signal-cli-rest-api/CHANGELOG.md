@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.102.0 • [Train: ]
+
+- feat(deps): update bbernhard/signal-cli-rest-api 0.101 → 0.102 (#7205) • [`d5f0cac`](https://github.com/trueforge-org/truecharts/commit/d5f0cac3a734b6c181e460c8c6bc8926778194d0) • [@TrueCharts Bot] (2026-12-26)
+
 ## 0.101.0 • [Train: ]
 
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to b9fa363 (#6641) • [`0abe3ea`](https://github.com/trueforge-org/truecharts/commit/0abe3eada5e65e74515370c23de6ee465674a19f) • [@TrueCharts Bot] (2026-12-21)

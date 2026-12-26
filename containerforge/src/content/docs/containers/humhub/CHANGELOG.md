@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.19.6 • [Train: ]
+
+- fix(deps): update humhub/humhub 1.19.4 → 1.19.6 (#7175) • [`1e6881a`](https://github.com/trueforge-org/truecharts/commit/1e6881a843f9059ab7c8caa3730a8c807f560314) • [@TrueCharts Bot] (2026-12-26)
+
 ## 1.19.4 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)

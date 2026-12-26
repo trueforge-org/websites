@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 11.27.3 • [Train: ]
+
+- fix(deps): update zwave-js/zwave-js-ui 11.27.0 → 11.27.3 (#7200) • [`29ada78`](https://github.com/trueforge-org/truecharts/commit/29ada7883824b0ed22b907adab1c8fc965b89e15) • [@TrueCharts Bot] (2026-12-26)
+
 ## 11.27.0 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)

@@ -2,7 +2,7 @@
 title: ferdi-server
 ---
 
-![Version: 2.0.14](https://img.shields.io/badge/Version-2.0.14-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 2.0.15](https://img.shields.io/badge/Version-2.0.15-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **ferdi-server**, including upstr
 | Field | Value |
 | --- | --- |
 | App | ferdi-server |
-| Version | 2.0.14 |
+| Version | 2.0.15 |
 | License | MIT |
 
 ## Source

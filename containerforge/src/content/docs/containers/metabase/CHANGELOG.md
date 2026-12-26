@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.66.3 • [Train: ]
+
+- fix(deps): update metabase/metabase 0.66.1 → 0.66.3 (#7181) • [`247692f`](https://github.com/trueforge-org/truecharts/commit/247692faf398f0e49719116b49df9bbf8a0dbe16) • [@TrueCharts Bot] (2026-12-26)
+
 ## 0.66.1 • [Train: ]
 
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to b9fa363 (#6641) • [`0abe3ea`](https://github.com/trueforge-org/truecharts/commit/0abe3eada5e65e74515370c23de6ee465674a19f) • [@TrueCharts Bot] (2026-12-21)

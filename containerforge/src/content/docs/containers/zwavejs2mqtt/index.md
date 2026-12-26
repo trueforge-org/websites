@@ -2,7 +2,7 @@
 title: zwavejs2mqtt
 ---
 
-![Version: 11.27.0](https://img.shields.io/badge/Version-11.27.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 11.27.3](https://img.shields.io/badge/Version-11.27.3-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **zwavejs2mqtt**, including upstr
 | Field | Value |
 | --- | --- |
 | App | zwavejs2mqtt |
-| Version | 11.27.0 |
+| Version | 11.27.3 |
 | License | MIT |
 
 ## Source

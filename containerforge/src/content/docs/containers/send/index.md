@@ -2,7 +2,7 @@
 title: send
 ---
 
-![Version: 3.5.1](https://img.shields.io/badge/Version-3.5.1-informational?style=flat-square) ![License: MPL--2.0](https://img.shields.io/badge/License-MPL--2.0-informational?style=flat-square)
+![Version: 3.5.2](https://img.shields.io/badge/Version-3.5.2-informational?style=flat-square) ![License: MPL--2.0](https://img.shields.io/badge/License-MPL--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **send**, including upstream sour
 | Field | Value |
 | --- | --- |
 | App | send |
-| Version | 3.5.1 |
+| Version | 3.5.2 |
 | License | MPL--2.0 |
 
 ## Source

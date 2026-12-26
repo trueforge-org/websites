@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.4.15 • [Train: ]
+
+- fix(deps): update nirui/sshwifty 0.4.13-beta-release → 0.4.15-beta-release (#7185) • [`e8f3be5`](https://github.com/trueforge-org/truecharts/commit/e8f3be536d89c02f8e2f786df5e9a02e21148869) • [@TrueCharts Bot] (2026-12-26)
+
 ## 0.4.13 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
