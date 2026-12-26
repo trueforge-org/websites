@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.15.2 • [Train: ]
 
+- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to 224cc29 (#7267) • [`a44a559`](https://github.com/trueforge-org/truecharts/commit/a44a55907d980c81374cdbec930485363303cfb1) • [@TrueCharts Bot] (2026-12-26)
 - fix(deps): update tagspaces/tagspaces v6.15.1 → v6.15.2 (#6854) • [`3b39db6`](https://github.com/trueforge-org/truecharts/commit/3b39db62bb86a351598e010fe1865303f0d7d2ce) • [@TrueCharts Bot] (2026-12-21)
 
 ## 6.15.1 • [Train: ]

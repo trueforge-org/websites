@@ -13,6 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.0.0 • [Train: ]
 
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - feat(mailpile): add mailpile image (#5542) • [`d89d747`](https://github.com/trueforge-org/truecharts/commit/d89d747fbfa356fd51ba0c2f6d05ebfc14e79780) • [@Kjeld Schouten] (2026-12-11)

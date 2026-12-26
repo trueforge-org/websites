@@ -2,7 +2,7 @@
 title: apache-webdav
 ---
 
-![Version: 2.4.66](https://img.shields.io/badge/Version-2.4.66-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: ](https://img.shields.io/badge/Version--informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **apache-webdav**, including upst
 | Field | Value |
 | --- | --- |
 | App | apache-webdav |
-| Version | 2.4.66 |
+| Version |  |
 | License | Apache--2.0 |
 
 ## Source

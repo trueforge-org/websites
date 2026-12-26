@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.39.0 • [Train: ]
 
+- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to 224cc29 (#7267) • [`a44a559`](https://github.com/trueforge-org/truecharts/commit/a44a55907d980c81374cdbec930485363303cfb1) • [@TrueCharts Bot] (2026-12-26)
 - feat(deps): update fluidd-core/fluidd v1.38.2 → v1.39.0 (#6760) • [`b125e2d`](https://github.com/trueforge-org/truecharts/commit/b125e2d43860ed63d19c43461f4fb8eaddec533a) • [@TrueCharts Bot] (2026-12-19)
 
 ## 1.38.2 • [Train: ]

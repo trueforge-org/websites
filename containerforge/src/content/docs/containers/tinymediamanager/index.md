@@ -2,7 +2,7 @@
 title: tinymediamanager
 ---
 
-![Version: 5.3.5](https://img.shields.io/badge/Version-5.3.5-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 5.3.6](https://img.shields.io/badge/Version-5.3.6-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tinymediamanager**, including u
 | Field | Value |
 | --- | --- |
 | App | tinymediamanager |
-| Version | 5.3.5 |
+| Version | 5.3.6 |
 | License | Apache--2.0 |
 
 ## Source

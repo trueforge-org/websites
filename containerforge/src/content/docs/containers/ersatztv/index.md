@@ -2,7 +2,7 @@
 title: ersatztv
 ---
 
-![Version: 26.3.0](https://img.shields.io/badge/Version-26.3.0-informational?style=flat-square) ![License: Zlib](https://img.shields.io/badge/License-Zlib-informational?style=flat-square)
+![Version: 26.17.0](https://img.shields.io/badge/Version-26.17.0-informational?style=flat-square) ![License: Zlib](https://img.shields.io/badge/License-Zlib-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **ersatztv**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | ersatztv |
-| Version | 26.3.0 |
+| Version | 26.17.0 |
 | License | Zlib |
 
 ## Source

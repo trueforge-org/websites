@@ -13,6 +13,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.26 • [Train: ]
 
+- chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to 224cc29 (#7267) • [`a44a559`](https://github.com/trueforge-org/truecharts/commit/a44a55907d980c81374cdbec930485363303cfb1) • [@TrueCharts Bot] (2026-12-26)
+
+## 2026.12.25 • [Train: ]
+
 - fix(lancache-monolithic): cache game downloads (#7124) • [`785cc37`](https://github.com/trueforge-org/truecharts/commit/785cc37c3d7842a54dc5358b8e1aa52bae52ae2a) • [@TrueForge Maintainer] (2026-12-25)
 
 ## 3.0.0 • [Train: ]

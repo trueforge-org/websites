@@ -13,7 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 26.3.0 • [Train: ]
 
-- chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to 53abd49 (#7136) • [`d262393`](https://github.com/trueforge-org/truecharts/commit/d2623935251fc621a7144432d44169ab3cec7bac) • [@TrueCharts Bot] (2026-12-26)
+- fix(kasmvnc): test the login in all apps built on it (#7264) • [`f76aca0`](https://github.com/trueforge-org/truecharts/commit/f76aca086cf9c04f8dab2ca7a59d1033a13f1814) • [@TrueForge Maintainer] (2026-12-26)
 - chore(deps): update ghcr.io/trueforge-org/kasmvnc:1.5.2 docker digest digest to bd54f54 (#6542) • [`33cc1fc`](https://github.com/trueforge-org/truecharts/commit/33cc1fc4ab24ca06a9a180e4b6bc4e3001e94674) • [@TrueCharts Bot] (2026-12-16)
 - BREAKING CHANGE(deps): Update FreeCAD/FreeCAD 1.1.4 → 26.3 (#6252) • [`bf94ee1`](https://github.com/trueforge-org/truecharts/commit/bf94ee1671006d45ed448a6d93ceadf30322b893) • [@TrueCharts Bot] (2026-12-16)
 
