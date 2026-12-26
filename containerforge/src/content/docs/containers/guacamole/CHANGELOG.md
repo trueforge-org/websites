@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.6.0 • [Train: ]
 
-- BREAKING CHANGE(deps): Update org.apache.tomcat:tomcat 9.0.125 → 11.0.30 (#6134) • [`d2aa9aa`](https://github.com/trueforge-org/truecharts/commit/d2aa9aa1cf9ec3a41a6f171627cd22211f2a9252) • [@TrueCharts Bot] (2026-12-17)
 - chore(java21-dep): update ghcr.io/trueforge-org/java21:21.0.8 docker digest digest to 74ff0a3 (#6648) • [`c812c37`](https://github.com/trueforge-org/truecharts/commit/c812c37a56c3cd57510d780a24646da3a385f459) • [@TrueCharts Bot] (2026-12-17)
-- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
+- BREAKING CHANGE(deps): Update org.apache.tomcat:tomcat 9.0.125 → 11.0.30 (#6134) • [`d2aa9aa`](https://github.com/trueforge-org/truecharts/commit/d2aa9aa1cf9ec3a41a6f171627cd22211f2a9252) • [@TrueCharts Bot] (2026-12-17)
 - fix(deps): update org.apache.tomcat:tomcat 9.0.124 → 9.0.125 (#6074) • [`bbb970b`](https://github.com/trueforge-org/truecharts/commit/bbb970bbbd55705734682fe82f470015ee2f2274) • [@TrueCharts Bot] (2026-12-14)
+- fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - feat(guacamole): add guacamole image (#5526) • [`fd9bfca`](https://github.com/trueforge-org/truecharts/commit/fd9bfca44f475b8d78a2dc13d56b53e2b894652f) • [@Kjeld Schouten] (2026-12-08)
