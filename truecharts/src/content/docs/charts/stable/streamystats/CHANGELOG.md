@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.3.1 • [Train: stable]
+
+- fix(streamystats): update image ghcr.io/fredrikburmester/streamystats-nextjs v2.23.0 → v2.23.1 (#57357) • [`64f203e`](https://github.com/trueforge-org/truecharts/commit/64f203eb0250a6f5fda831579be3fe6cc34e39b7) • [@TrueCharts Bot] (2026-12-26)
+
 ## 3.3.0 • [Train: stable]
 
 - feat(streamystats): update image ghcr.io/fredrikburmester/streamystats-job-server v2.22.3 → v2.23.0 (#56678) • [`58e6b93`](https://github.com/trueforge-org/truecharts/commit/58e6b937c39f7c8c6721f442a9170de714c575d9) • [@TrueCharts Bot] (2026-12-14)
