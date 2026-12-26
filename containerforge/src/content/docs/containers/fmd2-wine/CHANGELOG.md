@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.35 • [Train: ]
+
+- fix(deps): update dazedcat19/fmd2 2.0.34.5 → 2.0.35.0 (#7296) • [`7c49716`](https://github.com/trueforge-org/truecharts/commit/7c497164b135e17ab76c31bccab34c5685cd5b2d) • [@TrueCharts Bot] (2026-12-26)
+
 ## 2.0.34 • [Train: ]
 
 - fix(kasmvnc): test the login in all apps built on it (#7264) • [`f76aca0`](https://github.com/trueforge-org/truecharts/commit/f76aca086cf9c04f8dab2ca7a59d1033a13f1814) • [@TrueForge Maintainer] (2026-12-26)
