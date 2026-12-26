@@ -2,7 +2,7 @@
 title: rss-bridge
 ---
 
-![Version: 17.3.0](https://img.shields.io/badge/Version-17.3.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2025.8.5](https://img.shields.io/badge/AppVersion-2025.8.5-informational?style=flat-square)
+![Version: 18.0.0](https://img.shields.io/badge/Version-18.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.19](https://img.shields.io/badge/AppVersion-2026.12.19-informational?style=flat-square)
 
 RSS-Bridge is a PHP project capable of generating RSS and Atom feeds for websites that don't have one.
 
