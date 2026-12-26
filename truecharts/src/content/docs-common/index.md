@@ -10,6 +10,7 @@ Function library for TrueCharts
 
 - https://ghcr.io/cloudnative-pg/postgis
 - https://ghcr.io/cloudnative-pg/postgresql
+- https://ghcr.io/pgsty/cnpg/vchord
 - https://ghcr.io/tensorchord/cloudnative-pgvecto.rs
 - https://ghcr.io/tensorchord/cloudnative-vectorchord
 - https://github.com/trueforge-org/containers/tree/main/apps/clickhouse
