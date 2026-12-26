@@ -11,7 +11,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
-## 2026.12.25 • [Train: ]
+## 2026.12.26 • [Train: ]
 
 - fix(lancache-monolithic): cache game downloads (#7124) • [`785cc37`](https://github.com/trueforge-org/truecharts/commit/785cc37c3d7842a54dc5358b8e1aa52bae52ae2a) • [@TrueForge Maintainer] (2026-12-25)
 

@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.109.0 • [Train: ]
 
 - feat(deps): update triliumnext/trilium v0.108.1 → v0.109.0 (#7236) • [`4a384a7`](https://github.com/trueforge-org/truecharts/commit/4a384a74aa2f76b4dad4ade39d04b42a4975e7b9) • [@TrueCharts Bot] (2026-12-26)
+
+## 0.108.1 • [Train: ]
+
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)

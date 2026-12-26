@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.109.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update ghostfolio/ghostfolio 3.108.0 → 3.109.0 (#7119) • [`e66af19`](https://github.com/trueforge-org/truecharts/commit/e66af195ae5f980fb5f2ceeafaf13de69cb98643) • [@TrueCharts Bot] (2026-12-25)
 
 ## 3.108.0 • [Train: ]
@@ -31,13 +32,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.105.0 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update ghostfolio/ghostfolio 3.104.0 → 3.105.0 (#6279) • [`eff3d47`](https://github.com/trueforge-org/truecharts/commit/eff3d477118795f913b13201842124f4e0bc92b8) • [@TrueCharts Bot] (2026-12-12)
 
 ## 3.104.0 • [Train: ]
 
 - feat(deps): update ghostfolio/ghostfolio 3.101.0 → 3.104.0 (#6184) • [`48ba0ec`](https://github.com/trueforge-org/truecharts/commit/48ba0ecf982674040e3dc3433f3b3ea3744b79cc) • [@TrueCharts Bot] (2026-12-12)
-
-## 3.101.0 • [Train: ]
-
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
