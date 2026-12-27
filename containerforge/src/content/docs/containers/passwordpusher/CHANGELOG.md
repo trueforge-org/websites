@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.20.5 • [Train: ]
+
+- fix(deps): update pglombardo/passwordpusher 2.20.4 → 2.20.5 (#7364) • [`31099d0`](https://github.com/trueforge-org/truecharts/commit/31099d02c25add244ce9877a6afa3748eef8ec3a) • [@TrueCharts Bot] (2026-12-27)
+
 ## 2.20.4 • [Train: ]
 
 - feat(deps): update docker.io/library/ruby docker tag 4.0.10 → 4.1.0 (#7337) • [`228fc6b`](https://github.com/trueforge-org/truecharts/commit/228fc6bb36cb9d7473cb2f2163a1c7575a1b08d1) • [@TrueCharts Bot] (2026-12-27)
