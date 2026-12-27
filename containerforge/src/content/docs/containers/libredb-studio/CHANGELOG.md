@@ -37,5 +37,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.1.0 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update libredb/libredb-studio 2.0.0 → 2.1.0 (#6468) • [`974325b`](https://github.com/trueforge-org/truecharts/commit/974325b323441b89d8e6077be80bbbd697100d96) • [@TrueCharts Bot] (2026-12-15)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
