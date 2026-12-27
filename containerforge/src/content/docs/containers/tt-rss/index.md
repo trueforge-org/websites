@@ -2,7 +2,7 @@
 title: tt-rss
 ---
 
-![Version: 94dae0bb3907530f025ca047378d8b357d131799](https://img.shields.io/badge/Version-94dae0bb3907530f025ca047378d8b357d131799-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
+![Version: f3cafa704845f24c80631182302cffa4ccd6d906](https://img.shields.io/badge/Version-f3cafa704845f24c80631182302cffa4ccd6d906-informational?style=flat-square) ![License: GPL--3.0](https://img.shields.io/badge/License-GPL--3.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tt-rss**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | tt-rss |
-| Version | 94dae0bb3907530f025ca047378d8b357d131799 |
+| Version | f3cafa704845f24c80631182302cffa4ccd6d906 |
 | License | GPL--3.0 |
 
 ## Source
