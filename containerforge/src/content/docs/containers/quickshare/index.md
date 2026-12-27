@@ -2,7 +2,7 @@
 title: quickshare
 ---
 
-![Version: 0.12.3](https://img.shields.io/badge/Version-0.12.3-informational?style=flat-square) ![License: LGPL--3.0--only](https://img.shields.io/badge/License-LGPL--3.0--only-informational?style=flat-square)
+![Version: 0.12.4](https://img.shields.io/badge/Version-0.12.4-informational?style=flat-square) ![License: LGPL--3.0--only](https://img.shields.io/badge/License-LGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **quickshare**, including upstrea
 | Field | Value |
 | --- | --- |
 | App | quickshare |
-| Version | 0.12.3 |
+| Version | 0.12.4 |
 | License | LGPL--3.0--only |
 
 ## Source
