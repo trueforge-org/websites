@@ -2,7 +2,7 @@
 title: clickhouse
 ---
 
-![Version: 26.12.8.12](https://img.shields.io/badge/Version-26.12.8.12-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 26.12.9.19](https://img.shields.io/badge/Version-26.12.9.19-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **clickhouse**, including upstrea
 | Field | Value |
 | --- | --- |
 | App | clickhouse |
-| Version | 26.12.8.12 |
+| Version | 26.12.9.19 |
 | License | Apache--2.0 |
 
 ## Source
