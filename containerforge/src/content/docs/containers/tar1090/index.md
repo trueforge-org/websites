@@ -2,7 +2,7 @@
 title: tar1090
 ---
 
-![Version: e638782107294680769c81c6a9322f0a7967b95e](https://img.shields.io/badge/Version-e638782107294680769c81c6a9322f0a7967b95e-informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
+![Version: b3aff37b3d766430d992df0697032bb2080f6a25](https://img.shields.io/badge/Version-b3aff37b3d766430d992df0697032bb2080f6a25-informational?style=flat-square) ![License: GPL--2.0--or--later](https://img.shields.io/badge/License-GPL--2.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **tar1090**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | tar1090 |
-| Version | e638782107294680769c81c6a9322f0a7967b95e |
+| Version | b3aff37b3d766430d992df0697032bb2080f6a25 |
 | License | GPL--2.0--or--later |
 
 ## Source
