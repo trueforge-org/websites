@@ -14,8 +14,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.16.4 • [Train: ]
 
 - feat(deps): update pnpm 12.30.1 → 12.31.0 (#7229) • [`4cbd104`](https://github.com/trueforge-org/truecharts/commit/4cbd104d653048fc48250830333bca4ec55f4ad2) • [@TrueCharts Bot] (2026-12-26)
-- feat(deps): update pnpm 12.18.0 → 12.30.1 (#6836) • [`3def522`](https://github.com/trueforge-org/truecharts/commit/3def522c804db0967b39050e289d0e948b26a855) • [@TrueCharts Bot] (2026-12-21)
 - feat(deps): update pnpm 12.29.0 → 12.30.1 (#6698) • [`16bd3e6`](https://github.com/trueforge-org/truecharts/commit/16bd3e6c1287d46a1275f8b706f9f8c3681cbc1e) • [@TrueCharts Bot] (2026-12-21)
+- feat(deps): update pnpm 12.18.0 → 12.30.1 (#6836) • [`3def522`](https://github.com/trueforge-org/truecharts/commit/3def522c804db0967b39050e289d0e948b26a855) • [@TrueCharts Bot] (2026-12-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
