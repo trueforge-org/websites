@@ -2,7 +2,7 @@
 title: universal-media-server
 ---
 
-![Version: 15.10.0](https://img.shields.io/badge/Version-15.10.0-informational?style=flat-square) ![License: GPL--2.0--only](https://img.shields.io/badge/License-GPL--2.0--only-informational?style=flat-square)
+![Version: 15.11.0](https://img.shields.io/badge/Version-15.11.0-informational?style=flat-square) ![License: GPL--2.0--only](https://img.shields.io/badge/License-GPL--2.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **universal-media-server**, inclu
 | Field | Value |
 | --- | --- |
 | App | universal-media-server |
-| Version | 15.10.0 |
+| Version | 15.11.0 |
 | License | GPL--2.0--only |
 
 ## Source
