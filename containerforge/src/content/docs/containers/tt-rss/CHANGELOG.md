@@ -32,6 +32,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.27 • [Train: ]
 
+- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to fcc8596 (#7335) • [`c3a8714`](https://github.com/trueforge-org/truecharts/commit/c3a87140b5d629e39331df28815ada9c94a553d2) • [@TrueCharts Bot] (2026-12-27)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to f3cafa7 (#7328) • [`eb7e525`](https://github.com/trueforge-org/truecharts/commit/eb7e525eaa19c357671651ee9379a4ddf4c94cac) • [@TrueCharts Bot] (2026-12-27)
 
 ## 2026.12.26 • [Train: ]
