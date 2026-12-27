@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.35.0 • [Train: ]
+
+- feat(deps): update maintainerr/maintainerr v3.34.0 → v3.35.0 (#7324) • [`fca350a`](https://github.com/trueforge-org/truecharts/commit/fca350abc3371e799af13d656f8231a6f20e9b63) • [@TrueCharts Bot] (2026-12-27)
+
 ## 3.34.0 • [Train: ]
 
 - feat(deps): update maintainerr/maintainerr v3.33.0 → v3.34.0 (#7220) • [`33dd312`](https://github.com/trueforge-org/truecharts/commit/33dd312af59655a7006be32f1dc8970c0d0425ce) • [@TrueCharts Bot] (2026-12-26)
