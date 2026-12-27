@@ -23,6 +23,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.0 • [Train: ]
 
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - fix(deps): update itzg/mc-image-helper 1.82.0 → 1.82.1 (#6528) • [`c8ac39b`](https://github.com/trueforge-org/truecharts/commit/c8ac39b2d4d82060034f796aa25035f16989252b) • [@TrueCharts Bot] (2026-12-16)
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to e02c02a (#6007) • [`d5d3a2d`](https://github.com/trueforge-org/truecharts/commit/d5d3a2d74801f85ff85eb7e0524e2570379db51e) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update itzg/mc-monitor 1.21.1 → 1.22.0 (#6343) • [`1511132`](https://github.com/trueforge-org/truecharts/commit/151113246877d43023a9524806eef924dda7b73d) • [@TrueCharts Bot] (2026-12-14)
