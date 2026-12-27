@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 9.3.0 • [Train: ]
+
+- feat(deps): update recyclarr/recyclarr v9.2.0 → v9.3.0 (#7327) • [`868bf11`](https://github.com/trueforge-org/truecharts/commit/868bf110e27a141503c1dda8929ad94fa7891cc7) • [@TrueCharts Bot] (2026-12-27)
+
 ## 9.2.0 • [Train: ]
 
 - feat(deps): update recyclarr/recyclarr v9.1.0 → v9.2.0 (#6733) • [`e0bb34d`](https://github.com/trueforge-org/truecharts/commit/e0bb34d475097b20276b7bc362bcb26ac08f7630) • [@TrueCharts Bot] (2026-12-21)
