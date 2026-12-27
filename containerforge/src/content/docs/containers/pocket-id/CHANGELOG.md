@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.5.0 • [Train: ]
+
+- feat(deps): update pocket-id/pocket-id v3.4.0 → v3.5.0 (#7376) • [`991b4d8`](https://github.com/trueforge-org/truecharts/commit/991b4d837342853dfb939229133afea61378245c) • [@TrueCharts Bot] (2026-12-27)
+
 ## 3.4.0 • [Train: ]
 
 - feat(deps): update pocket-id/pocket-id v3.3.0 → v3.4.0 (#7019) • [`87b36f6`](https://github.com/trueforge-org/truecharts/commit/87b36f620beaa3bb76fd0f5cd3b621faa12f1818) • [@TrueCharts Bot] (2026-12-24)
