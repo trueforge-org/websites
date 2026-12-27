@@ -16,6 +16,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 - feat(deps): update ghcr.io/astral-sh/uv docker tag 0.13.17 → 0.14.0 (#6667) • [`e746a37`](https://github.com/trueforge-org/truecharts/commit/e746a37267ebce3f1296eb5c37cb547c5627834e) • [@TrueCharts Bot] (2026-12-21)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.15 → 0.13.16 (#6511) • [`0ad108d`](https://github.com/trueforge-org/truecharts/commit/0ad108d461417ed9561b87bdaac62953f643bce1) • [@TrueCharts Bot] (2026-12-16)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.16 → 0.13.17 (#6574) • [`9841f1d`](https://github.com/trueforge-org/truecharts/commit/9841f1d34b866d08d54ef0e8a56604434f37f687) • [@TrueCharts Bot] (2026-12-16)
-- fix(deps): update ghcr.io/astral-sh/uv docker tag (#6161) • [`4f84f58`](https://github.com/trueforge-org/truecharts/commit/4f84f58c85c7bdb01fb69fac17164895f1f38e17) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.14 → 0.13.15 (#6265) • [`e0f43d8`](https://github.com/trueforge-org/truecharts/commit/e0f43d88b8bc6cf277f642356cb114131bbde6b0) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update ghcr.io/astral-sh/uv docker tag (#6161) • [`4f84f58`](https://github.com/trueforge-org/truecharts/commit/4f84f58c85c7bdb01fb69fac17164895f1f38e17) • [@TrueCharts Bot] (2026-12-12)
 - feat(archiveteam-warrior): add archiveteam-warrior image (#5706) • [`8423644`](https://github.com/trueforge-org/truecharts/commit/84236445e8ba357218c299039db2d701c9b13500) • [@Kjeld Schouten] (2026-12-08)
