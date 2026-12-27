@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.20.4 • [Train: ]
 
+- feat(deps): update docker.io/library/ruby docker tag 4.0.10 → 4.1.0 (#7337) • [`228fc6b`](https://github.com/trueforge-org/truecharts/commit/228fc6bb36cb9d7473cb2f2163a1c7575a1b08d1) • [@TrueCharts Bot] (2026-12-27)
 - feat(deps): update pglombardo/passwordpusher 2.17.4 → 2.20.4 (#7228) • [`9e81724`](https://github.com/trueforge-org/truecharts/commit/9e81724d79c71b294ed59a4be1f7f8c1843f5882) • [@TrueCharts Bot] (2026-12-26)
 
 ## 2.17.5 • [Train: ]
