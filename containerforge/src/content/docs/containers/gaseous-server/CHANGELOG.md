@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.1 • [Train: ]
+
+- fix(deps): update gaseous-project/gaseous-server v2.0.0 → v2.0.1 (#7322) • [`6b55e5d`](https://github.com/trueforge-org/truecharts/commit/6b55e5d341f419faa1bf86a84bb4b72dcac69c07) • [@TrueCharts Bot] (2026-12-27)
+
 ## 2.0.0 • [Train: ]
 
 - BREAKING CHANGE(deps): Update gaseous-project/gaseous-server v1.7.14 → v2.0.0 (#7044) • [`3dffd0b`](https://github.com/trueforge-org/truecharts/commit/3dffd0b8ad916f53d711fab350ecb7d89f0e4f1f) • [@TrueCharts Bot] (2026-12-24)
