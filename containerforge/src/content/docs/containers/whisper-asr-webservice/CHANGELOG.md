@@ -14,8 +14,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2.0.1 • [Train: ]
 
 - feat(deps): update ghcr.io/astral-sh/uv docker tag 0.13.17 → 0.14.0 (#6667) • [`e746a37`](https://github.com/trueforge-org/truecharts/commit/e746a37267ebce3f1296eb5c37cb547c5627834e) • [@TrueCharts Bot] (2026-12-21)
-- fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.16 → 0.13.17 (#6574) • [`9841f1d`](https://github.com/trueforge-org/truecharts/commit/9841f1d34b866d08d54ef0e8a56604434f37f687) • [@TrueCharts Bot] (2026-12-16)
 - BREAKING CHANGE(deps): Update ahmetoner/whisper-asr-webservice v1.11.0 → v2.0.1 (#6119) • [`7cc5cab`](https://github.com/trueforge-org/truecharts/commit/7cc5caba8a67c9b6879f90ca420c304cc3583cc9) • [@TrueCharts Bot] (2026-12-16)
+- fix(deps): update ghcr.io/astral-sh/uv docker tag 0.13.16 → 0.13.17 (#6574) • [`9841f1d`](https://github.com/trueforge-org/truecharts/commit/9841f1d34b866d08d54ef0e8a56604434f37f687) • [@TrueCharts Bot] (2026-12-16)
 
 ## 1.11.0 • [Train: ]
 
