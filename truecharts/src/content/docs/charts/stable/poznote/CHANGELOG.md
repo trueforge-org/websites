@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.9.3 • [Train: stable]
+
+- fix(poznote): update image ghcr.io/timothepoznanski/poznote 7.8.5 → 7.8.6 (#57489) • [`80d0d09`](https://github.com/trueforge-org/truecharts/commit/80d0d098f1296425e6c69edf9bb493a90d3f450f) • [@TrueCharts Bot] (2026-12-28)
+
 ## 4.9.2 • [Train: stable]
 
 - fix(poznote): update image ghcr.io/timothepoznanski/poznote 7.8.4 → 7.8.5 (#57457) • [`02f809e`](https://github.com/trueforge-org/truecharts/commit/02f809ea4bc6136d5a16c5d022137a1faad4911d) • [@TrueCharts Bot] (2026-12-28)
