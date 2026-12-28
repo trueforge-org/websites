@@ -2,7 +2,7 @@
 title: poznote
 ---
 
-![Version: 4.9.3](https://img.shields.io/badge/Version-4.9.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 7.8.6](https://img.shields.io/badge/AppVersion-7.8.6-informational?style=flat-square)
+![Version: 4.9.4](https://img.shields.io/badge/Version-4.9.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 7.8.7](https://img.shields.io/badge/AppVersion-7.8.7-informational?style=flat-square)
 
 Poznote is a self-hosted note-taking and knowledge base application with a web editor, attachments, snapshots, backups and optional OIDC authentication.
 
