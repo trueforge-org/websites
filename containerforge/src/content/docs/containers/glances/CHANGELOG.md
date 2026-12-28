@@ -21,7 +21,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.10 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update glances 4.5.9 → 4.5.10 (#6036) • [`e56b39d`](https://github.com/trueforge-org/truecharts/commit/e56b39d80f431ed74280d7f8096f8e5c4345b33a) • [@TrueCharts Bot] (2026-12-12)
 
 ## 4.5.9 • [Train: ]
