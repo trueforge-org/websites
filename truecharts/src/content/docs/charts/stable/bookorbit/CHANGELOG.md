@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.8.0 • [Train: stable]
+
+- feat(bookorbit): update image ghcr.io/bookorbit/bookorbit 3.13.0 → 3.14.0 (#57462) • [`224bbdd`](https://github.com/trueforge-org/truecharts/commit/224bbdd3f0df6524491334b049ea6f987ad708a6) • [@TrueCharts Bot] (2026-12-28)
+
 ## 4.7.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)

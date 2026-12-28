@@ -2,7 +2,7 @@
 title: tasmobackup
 ---
 
-![Version: 13.1.0](https://img.shields.io/badge/Version-13.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.00.00](https://img.shields.io/badge/AppVersion-2.00.00-informational?style=flat-square)
+![Version: 13.1.1](https://img.shields.io/badge/Version-13.1.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.00.01](https://img.shields.io/badge/AppVersion-2.00.01-informational?style=flat-square)
 
 backup all your tasmota devices in one place.
 

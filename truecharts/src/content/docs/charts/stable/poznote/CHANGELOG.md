@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 4.9.2 • [Train: stable]
+
+- fix(poznote): update image ghcr.io/timothepoznanski/poznote 7.8.4 → 7.8.5 (#57457) • [`02f809e`](https://github.com/trueforge-org/truecharts/commit/02f809ea4bc6136d5a16c5d022137a1faad4911d) • [@TrueCharts Bot] (2026-12-28)
+
 ## 4.9.1 • [Train: stable]
 
 - fix(poznote): update image ghcr.io/timothepoznanski/poznote 7.8.3 → 7.8.4 (#57389) • [`48448c8`](https://github.com/trueforge-org/truecharts/commit/48448c88fd6e6f1864528690eb75a52b992e0276) • [@TrueCharts Bot] (2026-12-27)
@@ -126,8 +130,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.33.0 • [Train: stable]
 
-- feat(poznote): update image ghcr.io/timothepoznanski/poznote 6.152.0 → 6.153.0 (#55618) • [`97371be`](https://github.com/trueforge-org/truecharts/commit/97371be4e58d84a0f82d668c744ec5d630bd75cd) • [@TrueCharts Bot] (2026-11-20)
 - Commit daily changes • [`c496d86`](https://github.com/trueforge-org/truecharts/commit/c496d864aa879f6962ce1c14b9a343c89ef4c4fa) • [@TrueCharts-Bot] (2026-11-20)
+- feat(poznote): update image ghcr.io/timothepoznanski/poznote 6.152.0 → 6.153.0 (#55618) • [`97371be`](https://github.com/trueforge-org/truecharts/commit/97371be4e58d84a0f82d668c744ec5d630bd75cd) • [@TrueCharts Bot] (2026-11-20)
 
 ## 2.32.0 • [Train: stable]
 
