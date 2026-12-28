@@ -13,7 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.4.0 • [Train: ]
 
-- fix(deps): update nodejs/node 18.20.7 → 18.20.8 (#7186) • [`e7ac98b`](https://github.com/trueforge-org/truecharts/commit/e7ac98b0f34ad39cb233f9ccfb5a552b2a44b5a4) • [@TrueCharts Bot] (2026-12-26)
 - fix(notea): stay on Node 18 (#7255) • [`6c0dcd6`](https://github.com/trueforge-org/truecharts/commit/6c0dcd633ede6e54f514c68a61c01971ccd090ba) • [@TrueCharts Bot] (2026-12-26)
+- fix(deps): update nodejs/node 18.20.7 → 18.20.8 (#7186) • [`e7ac98b`](https://github.com/trueforge-org/truecharts/commit/e7ac98b0f34ad39cb233f9ccfb5a552b2a44b5a4) • [@TrueCharts Bot] (2026-12-26)
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
