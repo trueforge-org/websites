@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 7.8.7 • [Train: ]
+
+- fix(deps): update timothepoznanski/poznote 7.8.6 → 7.8.7 (#7432) • [`c94def2`](https://github.com/trueforge-org/truecharts/commit/c94def2564f4d4304a0f16c368ffc7dd326a85a4) • [@TrueCharts Bot] (2026-12-28)
+
 ## 7.8.6 • [Train: ]
 
 - fix(deps): update timothepoznanski/poznote 7.8.5 → 7.8.6 (#7410) • [`548261a`](https://github.com/trueforge-org/truecharts/commit/548261aa2dd85bef7a41856afb4d7d6ef0f978bd) • [@TrueCharts Bot] (2026-12-28)
@@ -53,7 +57,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 7.6.3 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update timothepoznanski/poznote 7.6.2 → 7.6.3 (#6792) • [`aee4e50`](https://github.com/trueforge-org/truecharts/commit/aee4e5058a6ddc4a4e807b1f67961d302ba7d305) • [@TrueCharts Bot] (2026-12-20)
 
 ## 7.6.2 • [Train: ]
@@ -70,5 +73,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 7.5.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to cdd3e9c (#6644) • [`b385983`](https://github.com/trueforge-org/truecharts/commit/b385983da7371523896472b660a9e909d5823139) • [@TrueCharts Bot] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update timothepoznanski/poznote 7.4.0 → 7.5.0 (#6498) • [`262315e`](https://github.com/trueforge-org/truecharts/commit/262315e0d186c3c3886650a255e88706f2dcd5e1) • [@TrueCharts Bot] (2026-12-15)
