@@ -65,3 +65,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 9.0.0 • [Train: ]
 
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to 9ed7e45 (#7377) • [`d78016d`](https://github.com/trueforge-org/truecharts/commit/d78016d1264845ea0caea3e3ceddde654271a22c) • [@TrueCharts Bot] (2026-12-28)
+
+## 2.0.0 • [Train: ]
+
+- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to 2b3ef6d (#7439) • [`77a6cee`](https://github.com/trueforge-org/truecharts/commit/77a6cee886c793ab240b12879c5c484fb3b0d6a8) • [@TrueCharts Bot] (2026-12-28)
