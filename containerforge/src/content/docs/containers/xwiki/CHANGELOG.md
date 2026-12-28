@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 18.10.2 • [Train: ]
+
+- fix(deps): update org.xwiki.platform:xwiki-platform-distribution-war 18.10.1 → 18.10.2 (#7416) • [`23663fc`](https://github.com/trueforge-org/truecharts/commit/23663fcf74e415d1ddc85f6cbbd28126c3e90fb8) • [@TrueCharts Bot] (2026-12-28)
+
 ## 18.10.1 • [Train: ]
 
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to 1cc98f9 (#7284) • [`9c78f4d`](https://github.com/trueforge-org/truecharts/commit/9c78f4d8e23228a836ee076f462e77d6ab5ecc6a) • [@TrueCharts Bot] (2026-12-26)
