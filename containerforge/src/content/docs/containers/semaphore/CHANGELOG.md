@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.20.26 • [Train: ]
 
+- fix(deps): update opentofu/opentofu v1.13.13 → v1.13.14 (#7434) • [`ccdf65c`](https://github.com/trueforge-org/truecharts/commit/ccdf65c607628c82cf61322b6b33a68777514e2b) • [@TrueCharts Bot] (2026-12-28)
 - fix(deps): update opentofu/opentofu v1.13.12 → v1.13.13 (#6916) • [`2e28e87`](https://github.com/trueforge-org/truecharts/commit/2e28e8771cdfb1189043178a25d4d26d52180450) • [@TrueCharts Bot] (2026-12-22)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
