@@ -17,5 +17,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.98.6 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update sonatype/nexus3 docker tag 3.98.3 → 3.98.6 (#6095) • [`7c50d62`](https://github.com/trueforge-org/truecharts/commit/7c50d6296ebb29194d7e5905cf2426f7b2d863f4) • [@TrueCharts Bot] (2026-12-12)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
