@@ -2,7 +2,7 @@
 title: filestash
 ---
 
-![Version: 086af95ca498141a3bfebfdbef694a2bd53b541b](https://img.shields.io/badge/Version-086af95ca498141a3bfebfdbef694a2bd53b541b-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: a383065ec535bc9c63c2943d34730fffd2b6eeb1](https://img.shields.io/badge/Version-a383065ec535bc9c63c2943d34730fffd2b6eeb1-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **filestash**, including upstream
 | Field | Value |
 | --- | --- |
 | App | filestash |
-| Version | 086af95ca498141a3bfebfdbef694a2bd53b541b |
+| Version | a383065ec535bc9c63c2943d34730fffd2b6eeb1 |
 | License | AGPL--3.0--only |
 
 ## Source
