@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.10.0 • [Train: stable]
+
+- feat(libredb-studio): update image ghcr.io/libredb/libredb-studio 2.7.0 → 2.8.0 (#57477) • [`40d12ca`](https://github.com/trueforge-org/truecharts/commit/40d12ca6ac80012822f475836aae5ab2f75ce8da) • [@TrueCharts Bot] (2026-12-28)
+
 ## 5.9.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
