@@ -2,7 +2,7 @@
 title: netdata
 ---
 
-![Version: v2.13.1](https://img.shields.io/badge/Version-v2.13.1-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: v2.13.2](https://img.shields.io/badge/Version-v2.13.2-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **netdata**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | netdata |
-| Version | v2.13.1 |
+| Version | v2.13.2 |
 | License | GPL--3.0--only |
 
 ## Source
