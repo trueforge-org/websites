@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.5.20 • [Train: ]
+
+- fix(deps): update shibaobun/cannery 1.5.19 → 1.5.20 (#7492) • [`5f86d55`](https://github.com/trueforge-org/truecharts/commit/5f86d556bf36c8999c141dd8825033ef484919c1) • [@TrueCharts Bot] (2026-12-29)
+
 ## 1.5.19 • [Train: ]
 
 - fix(deps): update shibaobun/cannery 1.5.18 → 1.5.19 (#6977) • [`6efdd19`](https://github.com/trueforge-org/truecharts/commit/6efdd1908472e9bad9df20f1ca9acded420d0b9f) • [@TrueCharts Bot] (2026-12-23)

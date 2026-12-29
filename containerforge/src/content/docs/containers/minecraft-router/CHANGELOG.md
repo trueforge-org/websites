@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.59.0 • [Train: ]
+
+- feat(deps): update itzg/mc-router v1.58.11 → v1.59.0 (#7494) • [`99502fd`](https://github.com/trueforge-org/truecharts/commit/99502fd239b9705a7e6fdffb7b061a3c1457ce2e) • [@TrueCharts Bot] (2026-12-29)
+
 ## 1.58.11 • [Train: ]
 
 - fix(deps): update itzg/mc-router v1.58.10 → v1.58.11 (#7478) • [`2bb1b10`](https://github.com/trueforge-org/truecharts/commit/2bb1b10eaddb8285d3fc8c2e4fde94748d6341fe) • [@TrueCharts Bot] (2026-12-29)
