@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.25.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update whyour/qinglong v2.24.0 → v2.25.0 (#6773) • [`3756f29`](https://github.com/trueforge-org/truecharts/commit/3756f29331ba12508346cf2f636ab1e809d305da) • [@TrueCharts Bot] (2026-12-21)
 
 ## 2.24.0 • [Train: ]

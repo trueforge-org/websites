@@ -37,4 +37,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 13.20.0 • [Train: ]
 
+- fix(renovate): repair the version lookups of the remaining apps (#7125) • [`4339e47`](https://github.com/trueforge-org/truecharts/commit/4339e47269ac84fb6e6203692ee375a7dddd1217) • [@TrueForge Maintainer] (2026-12-25)
 - feat(wekan): add wekan image (#5608) • [`4f950ce`](https://github.com/trueforge-org/truecharts/commit/4f950ce38b5062abb522d11e0661563d76347ac9) • [@Kjeld Schouten] (2026-12-08)

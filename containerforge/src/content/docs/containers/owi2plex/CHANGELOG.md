@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.1.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(tests): drop hardcoded versions from ci tests (#7053) • [`5796fa0`](https://github.com/trueforge-org/truecharts/commit/5796fa0144563ffa7b4ea51eb9137df7a7f17f55) • [@TrueForge Maintainer] (2026-12-24)
 - fix(deps): update pyyaml 6.0.4 → 6.0.5 (#6444) • [`9e0c235`](https://github.com/trueforge-org/truecharts/commit/9e0c235ad91deab3391738093a4ca6c1cb915042) • [@TrueCharts Bot] (2026-12-16)
 - BREAKING CHANGE(deps): Update click 7.1.2 → 8.5.1 (#6121) • [`9ea0584`](https://github.com/trueforge-org/truecharts/commit/9ea058408f09f61204300f5034d35c6be906bf45) • [@TrueCharts Bot] (2026-12-16)
