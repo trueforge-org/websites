@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.18.6 • [Train: ]
+
+- fix(deps): update jeessy2/ddns-go v6.18.5 → v6.18.6 (#7471) • [`2a3b68e`](https://github.com/trueforge-org/truecharts/commit/2a3b68e3fa77fc51ca9fea767b89acff19ace287) • [@TrueCharts Bot] (2026-12-29)
+
 ## 6.18.5 • [Train: ]
 
 - fix(deps): update jeessy2/ddns-go v6.18.4 → v6.18.5 (#7288) • [`e7728fc`](https://github.com/trueforge-org/truecharts/commit/e7728fcb1221fa7fa3917c761383e10cc6c5def4) • [@TrueCharts Bot] (2026-12-26)
