@@ -2,7 +2,7 @@
 title: bitcoinwalletgui
 ---
 
-![Version: 32.1](https://img.shields.io/badge/Version-32.1-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 32.2](https://img.shields.io/badge/Version-32.2-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **bitcoinwalletgui**, including u
 | Field | Value |
 | --- | --- |
 | App | bitcoinwalletgui |
-| Version | 32.1 |
+| Version | 32.2 |
 | License | MIT |
 
 ## Source
