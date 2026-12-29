@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 9.18.0 • [Train: ]
+
+- feat(deps): update gotenberg/gotenberg 9.17.1 → 9.18.0 (#7445) • [`a9cde66`](https://github.com/trueforge-org/truecharts/commit/a9cde6623193a0182f3662d4f28b87b220b4f617) • [@TrueCharts Bot] (2026-12-29)
+
 ## 9.17.1 • [Train: ]
 
 - fix(deps): update gotenberg/gotenberg 9.17.0 → 9.17.1 (#7329) • [`36025ab`](https://github.com/trueforge-org/truecharts/commit/36025ab716cd7688b670874132865f3dc907aad7) • [@TrueCharts Bot] (2026-12-27)
