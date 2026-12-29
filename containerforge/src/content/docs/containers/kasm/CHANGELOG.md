@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.19.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - some fixes • [`6846d0a`](https://github.com/trueforge-org/truecharts/commit/6846d0a6218a6ffa24a4c03c41e71869e7bca4eb) • [@Kjeld Schouten] (2026-11-30)
 - fix(python-node-dep): update ghcr.io/trueforge-org/python-node docker tag 3.15.1 → 3.15.2 (#4296) • [`3ca9e92`](https://github.com/trueforge-org/truecharts/commit/3ca9e925e4363ee336ec478dc707d50a92302ca4) • [@TrueCharts Bot] (2026-10-26)
@@ -46,9 +47,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.14.6 docker digest digest to 41fabda (#2663) • [`3baedce`](https://github.com/trueforge-org/truecharts/commit/3baedce0b551b2f526c1056c7e1f30f8452066f4) • [@TrueCharts Bot] (2026-07-02)
 - chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.14.6 docker digest digest to 4c5a5c1 (#2592) • [`2bc30b9`](https://github.com/trueforge-org/truecharts/commit/2bc30b932d107d902aee34064322b74bbd8407f1) • [@TrueCharts Bot] (2026-06-27)
 - chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.14.6 docker digest digest to edb2d3f (#2600) • [`968fa88`](https://github.com/trueforge-org/truecharts/commit/968fa88d48c2d13d9075fbec8f72f0d04b56f1a9) • [@TrueCharts Bot] (2026-06-27)
+- feat(deps): update kasmtech/kasm-install-wizard 1.18.1 → 1.19.0 (#2559) • [`5918314`](https://github.com/trueforge-org/truecharts/commit/59183144d7094906de3bfd71c01f299c51cc024b) • [@TrueCharts Bot] (2026-06-26)
 - chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.14.6 docker digest digest to d527a7c (#2577) • [`15626f6`](https://github.com/trueforge-org/truecharts/commit/15626f6b7deb4ad1c0a6b31586a5b87a4176ecaa) • [@TrueCharts Bot] (2026-06-26)
 - fix(python-node-dep): update ghcr.io/trueforge-org/python-node docker tag 3.14.5 → 3.14.6 (#2503) • [`101e222`](https://github.com/trueforge-org/truecharts/commit/101e222b8be8373025ffc981c256c4d86b42df4f) • [@TrueCharts Bot] (2026-06-26)
-- feat(deps): update kasmtech/kasm-install-wizard 1.18.1 → 1.19.0 (#2559) • [`5918314`](https://github.com/trueforge-org/truecharts/commit/59183144d7094906de3bfd71c01f299c51cc024b) • [@TrueCharts Bot] (2026-06-26)
 
 ## 1.18.1 • [Train: ]
 
