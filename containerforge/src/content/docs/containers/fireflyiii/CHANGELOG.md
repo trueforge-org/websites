@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.7.25 • [Train: ]
+
+- fix(deps): update firefly-iii/firefly-iii v6.7.24 → v6.7.25 (#7460) • [`87a64e6`](https://github.com/trueforge-org/truecharts/commit/87a64e6ebcc17a143c610ddd57894d722f50c780) • [@TrueCharts Bot] (2026-12-29)
+
 ## 6.7.24 • [Train: ]
 
 - fix(deps): update firefly-iii/firefly-iii v6.7.23 → v6.7.24 (#7112) • [`28e2632`](https://github.com/trueforge-org/truecharts/commit/28e26324bf8da5a0dcf11785e977327c4d520a34) • [@TrueCharts Bot] (2026-12-25)
@@ -41,5 +45,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.7.17 • [Train: ]
 
-- fix(deps): update firefly-iii/firefly-iii v6.7.15 → v6.7.17 (#6154) • [`56ab2a7`](https://github.com/trueforge-org/truecharts/commit/56ab2a7f6b11f1f772a45411cce1f72b390cf722) • [@TrueCharts Bot] (2026-12-12)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
+- fix(deps): update firefly-iii/firefly-iii v6.7.15 → v6.7.17 (#6154) • [`56ab2a7`](https://github.com/trueforge-org/truecharts/commit/56ab2a7f6b11f1f772a45411cce1f72b390cf722) • [@TrueCharts Bot] (2026-12-12)
