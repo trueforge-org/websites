@@ -13,10 +13,12 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.7.8 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update netbox-community/netbox v4.7.7 → v4.7.8 (#6919) • [`dcfbaae`](https://github.com/trueforge-org/truecharts/commit/dcfbaaed112d3e583475d6e79a015ec5c99ec408) • [@TrueCharts Bot] (2026-12-22)
 
 ## 4.7.7 • [Train: ]
 
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - fix(deps): update netbox-community/netbox v4.7.6 → v4.7.7 (#6070) • [`7ae4adb`](https://github.com/trueforge-org/truecharts/commit/7ae4adbfbf1ee0cca9c081a19121c05de1398aaa) • [@TrueCharts Bot] (2026-12-12)
 
 ## 4.7.6 • [Train: ]
@@ -91,10 +93,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.6.2 • [Train: ]
 
-- fix(deps): update netbox-community/netbox v4.6.0 → v4.6.2 (#2409) • [`effec5f`](https://github.com/trueforge-org/truecharts/commit/effec5f1c575ccb7d85e1d02e6b4903f7691e5a7) • [@TrueCharts Bot] (2026-06-08)
-- chore(python-dep): update ghcr.io/trueforge-org/python:3.14.5 docker digest digest to b87e7b8 (#2463) • [`fb8da62`](https://github.com/trueforge-org/truecharts/commit/fb8da62a83ecce42bed996582167265995863cf8) • [@TrueCharts Bot] (2026-06-08)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.14.4 → 3.14.5 (#2375) • [`65af60a`](https://github.com/trueforge-org/truecharts/commit/65af60a10dbd6733d8e52f8eba9564091bdfe5a2) • [@TrueCharts Bot] (2026-06-08)
 - chore(python-dep): update ghcr.io/trueforge-org/python:3.14.5 docker digest digest to c78b908 (#2477) • [`d9a1692`](https://github.com/trueforge-org/truecharts/commit/d9a16928e991f16f4be9b19359379e172e6cdd5d) • [@TrueCharts Bot] (2026-06-08)
+- fix(deps): update netbox-community/netbox v4.6.0 → v4.6.2 (#2409) • [`effec5f`](https://github.com/trueforge-org/truecharts/commit/effec5f1c575ccb7d85e1d02e6b4903f7691e5a7) • [@TrueCharts Bot] (2026-06-08)
+- chore(python-dep): update ghcr.io/trueforge-org/python:3.14.5 docker digest digest to b87e7b8 (#2463) • [`fb8da62`](https://github.com/trueforge-org/truecharts/commit/fb8da62a83ecce42bed996582167265995863cf8) • [@TrueCharts Bot] (2026-06-08)
 
 ## 4.6.0 • [Train: ]
 
@@ -147,8 +149,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.5.3 • [Train: ]
 
-- feat(deps): update netbox-community/netbox v4.4.10 → v4.5.3 (#1560) • [`013835f`](https://github.com/trueforge-org/truecharts/commit/013835fb1f65e5d38007df5d1c0d6b97a07b37bc) • [@TrueCharts Bot] (2026-02-24)
 - chore(python-dep): pin ghcr.io/trueforge-org/python docker tag digest to ec0d5db (#1532) • [`77a7822`](https://github.com/trueforge-org/truecharts/commit/77a78223e507d59c47a0d941f76739926629ed05) • [@TrueCharts Bot] (2026-02-24)
+- feat(deps): update netbox-community/netbox v4.4.10 → v4.5.3 (#1560) • [`013835f`](https://github.com/trueforge-org/truecharts/commit/013835fb1f65e5d38007df5d1c0d6b97a07b37bc) • [@TrueCharts Bot] (2026-02-24)
 
 ## 4.4.10 • [Train: ]
 

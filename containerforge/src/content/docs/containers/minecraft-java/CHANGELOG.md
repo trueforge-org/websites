@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.2 • [Train: ]
+
+- fix(deps): update itzg/docker-minecraft-server 2026.12.1 → 2026.12.2 (#7482) • [`bcdc80b`](https://github.com/trueforge-org/truecharts/commit/bcdc80bfeb91eb896e7367704d673b6fea75ba8a) • [@TrueCharts Bot] (2026-12-29)
+
 ## 2026.12.1 • [Train: ]
 
 - chore(java25-dep): update ghcr.io/trueforge-org/java25:25.0.1 docker digest digest to 1cc98f9 (#7284) • [`9c78f4d`](https://github.com/trueforge-org/truecharts/commit/9c78f4d8e23228a836ee076f462e77d6ab5ecc6a) • [@TrueCharts Bot] (2026-12-26)
