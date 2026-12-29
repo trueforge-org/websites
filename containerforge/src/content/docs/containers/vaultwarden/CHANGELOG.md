@@ -13,8 +13,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.38.0 • [Train: ]
 
-- chore(deps): update docker.io/library/rust:1.101.0-slim-trixie docker digest digest to 80ef3a3 (#7461) • [`61aedfb`](https://github.com/trueforge-org/truecharts/commit/61aedfb3a87eeda92010c02d7b160f2a7207b599) • [@TrueCharts Bot] (2026-12-29)
 - feat(deps): update docker.io/library/rust docker tag 1.100.1 → 1.101.0 (#7442) • [`bf0ac91`](https://github.com/trueforge-org/truecharts/commit/bf0ac9199c373174c6102e6292198021f6db5515) • [@TrueCharts Bot] (2026-12-29)
+- chore(deps): update docker.io/library/rust:1.101.0-slim-trixie docker digest digest to 80ef3a3 (#7461) • [`61aedfb`](https://github.com/trueforge-org/truecharts/commit/61aedfb3a87eeda92010c02d7b160f2a7207b599) • [@TrueCharts Bot] (2026-12-29)
 - fix(renovate): repair the version lookups of six apps (#7057) • [`3b40c59`](https://github.com/trueforge-org/truecharts/commit/3b40c592c4ae40850b4b267504b073bafb3a19eb) • [@TrueForge Maintainer] (2026-12-24)
 - chore(deps): update docker.io/library/rust:1.100.1-slim-trixie docker digest digest to ad7ede6 (#7009) • [`9fea7e9`](https://github.com/trueforge-org/truecharts/commit/9fea7e95130d8682e070f25cea53d99b682fc473) • [@TrueCharts Bot] (2026-12-24)
 - feat(deps): update dani-garcia/vaultwarden 1.37.5 → 1.38.0 (#6809) • [`2d937cb`](https://github.com/trueforge-org/truecharts/commit/2d937cbe2739736e49365bfad4042d493e63cc36) • [@TrueCharts Bot] (2026-12-20)
