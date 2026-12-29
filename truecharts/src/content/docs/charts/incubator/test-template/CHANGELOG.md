@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 22.4.0 • [Train: incubator]
 
+- chore(ci): update image oci.trueforge.org/containerforge/whoami digest to 5a510c7 (#57394) • [`2fb981c`](https://github.com/trueforge-org/truecharts/commit/2fb981cf522b8ef02906332e89fb111171210add) • [@TrueCharts Bot] (2026-12-29)
 - feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
 
 ## 22.3.0 • [Train: incubator]
@@ -36,8 +37,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 22.0.2 • [Train: incubator]
 
 - chore(ci): update image oci.trueforge.org/containerforge/whoami digest to 9ed5d0d (#55668) • [`f07e0b4`](https://github.com/trueforge-org/truecharts/commit/f07e0b429b9bf37a06d70191c5edf40c71b38225) • [@TrueCharts Bot] (2026-11-23)
-- Commit daily changes • [`c496d86`](https://github.com/trueforge-org/truecharts/commit/c496d864aa879f6962ce1c14b9a343c89ef4c4fa) • [@TrueCharts-Bot] (2026-11-20)
 - fix(helm-deps): update chart common 32.2.0 → 32.2.1 (#55607) • [`d6424df`](https://github.com/trueforge-org/truecharts/commit/d6424df87f2418b92cb40c3fafd88067f704be6b) • [@TrueCharts Bot] (2026-11-20)
+- Commit daily changes • [`c496d86`](https://github.com/trueforge-org/truecharts/commit/c496d864aa879f6962ce1c14b9a343c89ef4c4fa) • [@TrueCharts-Bot] (2026-11-20)
 
 ## 22.0.0 • [Train: incubator]
 
