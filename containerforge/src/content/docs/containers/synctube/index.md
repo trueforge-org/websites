@@ -2,7 +2,7 @@
 title: synctube
 ---
 
-![Version: 8e8df1e3491c1852e84cc36b7efdd799040e4290](https://img.shields.io/badge/Version-8e8df1e3491c1852e84cc36b7efdd799040e4290-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 9aeeae822a601f50719f3886e6224b8e56e5a1c1](https://img.shields.io/badge/Version-9aeeae822a601f50719f3886e6224b8e56e5a1c1-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **synctube**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | synctube |
-| Version | 8e8df1e3491c1852e84cc36b7efdd799040e4290 |
+| Version | 9aeeae822a601f50719f3886e6224b8e56e5a1c1 |
 | License | MIT |
 
 ## Source
