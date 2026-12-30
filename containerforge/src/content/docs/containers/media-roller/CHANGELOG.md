@@ -20,6 +20,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)
 
+## 6554.0.0 • [Train: ]
+
+- chore(deps): update https://github.com/rroller/media-roller digest digest to 6554b8a (#7522) • [`1cf55dd`](https://github.com/trueforge-org/truecharts/commit/1cf55dd47e121587b412d6ce5ddf3ff95e56ba93) • [@TrueCharts Bot] (2026-12-30)
+
 ## 2026.12.30 • [Train: ]
 
 - chore(deps): update https://github.com/rroller/media-roller digest digest to a819a08 (#7517) • [`79e01bc`](https://github.com/trueforge-org/truecharts/commit/79e01bcccf8ad195bd01998888c9a9a0efa5b7b7) • [@TrueCharts Bot] (2026-12-30)
