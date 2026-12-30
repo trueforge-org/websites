@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.41.0 • [Train: ]
+
+- feat(deps): update binwiederhier/ntfy v2.40.0 → v2.41.0 (#7552) • [`da71bdb`](https://github.com/trueforge-org/truecharts/commit/da71bdbe2f59d4efb07b1be307e529f2be108768) • [@TrueCharts Bot] (2026-12-30)
+
 ## 2.40.0 • [Train: ]
 
 - feat(deps): update binwiederhier/ntfy v2.39.0 → v2.40.0 (#7429) • [`551a167`](https://github.com/trueforge-org/truecharts/commit/551a167bb2d83b3f60cc3bc3921fa22f9bbe0ba3) • [@TrueCharts Bot] (2026-12-28)

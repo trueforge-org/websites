@@ -2,7 +2,7 @@
 title: ntfy
 ---
 
-![Version: 2.40.0](https://img.shields.io/badge/Version-2.40.0-informational?style=flat-square) ![License: Apache--2.0 OR GPL--2.0--only](https://img.shields.io/badge/License-Apache--2.0 OR GPL--2.0--only-informational?style=flat-square)
+![Version: 2.41.0](https://img.shields.io/badge/Version-2.41.0-informational?style=flat-square) ![License: Apache--2.0 OR GPL--2.0--only](https://img.shields.io/badge/License-Apache--2.0 OR GPL--2.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **ntfy**, including upstream sour
 | Field | Value |
 | --- | --- |
 | App | ntfy |
-| Version | 2.40.0 |
+| Version | 2.41.0 |
 | License | Apache--2.0 OR GPL--2.0--only |
 
 ## Source
