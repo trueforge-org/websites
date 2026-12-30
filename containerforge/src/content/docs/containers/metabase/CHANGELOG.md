@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.66.4 • [Train: ]
+
+- fix(deps): update metabase/metabase 0.66.3 → 0.66.4 (#7578) • [`61932d4`](https://github.com/trueforge-org/truecharts/commit/61932d49a4ee5bfd37c00225dd63a6f7e1eae3c2) • [@TrueCharts Bot] (2026-12-30)
+
 ## 0.66.3 • [Train: ]
 
 - fix(deps): update metabase/metabase 0.66.1 → 0.66.3 (#7181) • [`247692f`](https://github.com/trueforge-org/truecharts/commit/247692faf398f0e49719116b49df9bbf8a0dbe16) • [@TrueCharts Bot] (2026-12-26)

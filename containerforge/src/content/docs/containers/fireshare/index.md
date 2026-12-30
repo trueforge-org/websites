@@ -2,7 +2,7 @@
 title: fireshare
 ---
 
-![Version: 2.0.2](https://img.shields.io/badge/Version-2.0.2-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: 2.0.3](https://img.shields.io/badge/Version-2.0.3-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **fireshare**, including upstream
 | Field | Value |
 | --- | --- |
 | App | fireshare |
-| Version | 2.0.2 |
+| Version | 2.0.3 |
 | License | GPL--3.0--only |
 
 ## Source
