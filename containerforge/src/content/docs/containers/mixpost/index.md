@@ -2,7 +2,7 @@
 title: mixpost
 ---
 
-![Version: 3.0.2](https://img.shields.io/badge/Version-3.0.2-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 3.1.0](https://img.shields.io/badge/Version-3.1.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **mixpost**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | mixpost |
-| Version | 3.0.2 |
+| Version | 3.1.0 |
 | License | MIT |
 
 ## Source
