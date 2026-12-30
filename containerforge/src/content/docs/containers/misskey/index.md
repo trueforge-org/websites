@@ -2,7 +2,7 @@
 title: misskey
 ---
 
-![Version: 2026.12.0](https://img.shields.io/badge/Version-2026.12.0-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
+![Version: 2026.12.1](https://img.shields.io/badge/Version-2026.12.1-informational?style=flat-square) ![License: AGPL--3.0--only](https://img.shields.io/badge/License-AGPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **misskey**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | misskey |
-| Version | 2026.12.0 |
+| Version | 2026.12.1 |
 | License | AGPL--3.0--only |
 
 ## Source

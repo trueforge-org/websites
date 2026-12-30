@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2026.12.1 • [Train: ]
+
+- fix(deps): update misskey-dev/misskey 2026.12.0 → 2026.12.1 (#7333) • [`a0b780e`](https://github.com/trueforge-org/truecharts/commit/a0b780e31e99080bd3bd3e14dafc9a288f808daa) • [@TrueCharts Bot] (2026-12-30)
+
 ## 2026.12.0 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
