@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.23.5 • [Train: ]
+
+- fix(deps): update fredrikburmester/streamystats v2.23.4 → v2.23.5 (#7563) • [`4344e04`](https://github.com/trueforge-org/truecharts/commit/4344e04559d6e3ce2fa4a20d3d4d82f5a3ca85cc) • [@TrueCharts Bot] (2026-12-30)
+
 ## 2.23.4 • [Train: ]
 
 - fix(deps): update fredrikburmester/streamystats v2.23.3 → v2.23.4 (#7549) • [`092c8de`](https://github.com/trueforge-org/truecharts/commit/092c8dedfbcc73d5b61a9314aa21819b4a998374) • [@TrueCharts Bot] (2026-12-30)
