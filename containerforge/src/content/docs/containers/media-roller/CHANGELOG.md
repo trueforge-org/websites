@@ -35,3 +35,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 9.0.0 • [Train: ]
 
 - chore(deps): update https://github.com/rroller/media-roller digest digest to 9a05cd2 (#7457) • [`2db32b8`](https://github.com/trueforge-org/truecharts/commit/2db32b837a1a9643c6675256c7370d6df8da9430) • [@TrueCharts Bot] (2026-12-29)
+
+## 2.0.0 • [Train: ]
+
+- chore(deps): update https://github.com/rroller/media-roller digest digest to 2d6f956 (#7519) • [`e459d72`](https://github.com/trueforge-org/truecharts/commit/e459d72c42c125807266b72fedd1a7b283a8cf5d) • [@TrueCharts Bot] (2026-12-30)
