@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.8.0 • [Train: incubator]
+
+- feat(litellm): update image ghcr.io/berriai/litellm 1.115.1 → 1.116.0 (#57555) • [`0a1d228`](https://github.com/trueforge-org/truecharts/commit/0a1d22819958ac790b45ac1403a231ef35775612) • [@TrueCharts Bot] (2026-12-30)
+
 ## 0.7.0 • [Train: incubator]
 
 - feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
