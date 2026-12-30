@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.3.3 • [Train: stable]
+
+- fix(sctgdesk): update image docker.io/sctg/sctgdesk-server sctg-v1.1.16-sctg.18 → sctg-v1.1.16-sctg.19 (#57598) • [`484f0cb`](https://github.com/trueforge-org/truecharts/commit/484f0cb9d017494f56fde49946b05490260ca5c7) • [@TrueCharts Bot] (2026-12-30)
+
 ## 1.3.2 • [Train: stable]
 
 - fix(sctgdesk): update image docker.io/sctg/sctgdesk-server sctg-v1.1.16-sctg.17 → sctg-v1.1.16-sctg.18 (#57545) • [`765057a`](https://github.com/trueforge-org/truecharts/commit/765057a3f61b7ef2ed4105a18b67a3732e163cf7) • [@TrueCharts Bot] (2026-12-29)

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.3.2 • [Train: stable]
+
+- fix(cannery): update image docker.io/shibaobun/cannery 1.5.20 → 1.5.21 (#57595) • [`e0defb0`](https://github.com/trueforge-org/truecharts/commit/e0defb083c479ff034fc26e1d1a364bd6572205e) • [@TrueCharts Bot] (2026-12-30)
+
 ## 6.3.1 • [Train: stable]
 
 - fix(cannery): update image docker.io/shibaobun/cannery 1.5.19 → 1.5.20 (#57539) • [`847556e`](https://github.com/trueforge-org/truecharts/commit/847556e02ce3412538d81955ddf577c7e542e2e5) • [@TrueCharts Bot] (2026-12-29)
@@ -504,8 +508,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.6 • [Train: stable]
 
-- chore(helm): update chart common 28.12.6 → 28.12.7 (#37188) • [`0f93b7d`](https://github.com/trueforge-org/truecharts/commit/0f93b7dddf18d6ec567159463c0edea43413d372) • [@TrueCharts Bot] (2025-07-07)
 - chore(helm): update image docker.io/shibaobun/cannery 0.9.14 → 0.9.15 (#37198) • [`01596b3`](https://github.com/trueforge-org/truecharts/commit/01596b34afbc1b576f52deae311374f65e4cc7a0) • [@TrueCharts Bot] (2025-07-07)
+- chore(helm): update chart common 28.12.6 → 28.12.7 (#37188) • [`0f93b7d`](https://github.com/trueforge-org/truecharts/commit/0f93b7dddf18d6ec567159463c0edea43413d372) • [@TrueCharts Bot] (2025-07-07)
 
 ## 2.0.5 • [Train: stable]
 
