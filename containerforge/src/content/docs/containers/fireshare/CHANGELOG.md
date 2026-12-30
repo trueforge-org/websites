@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.2 • [Train: ]
+
+- fix(deps): update fireshare-app/fireshare v2.0.1 → v2.0.2 (#7389) • [`7737af2`](https://github.com/trueforge-org/truecharts/commit/7737af2e50432fc8804807a2732ecaafd8323e9e) • [@TrueCharts Bot] (2026-12-30)
+
 ## 2.0.1 • [Train: ]
 
 - feat(deps): update bluenviron/mediamtx 1.22.1 → 1.23.0 (#7289) • [`4a81dfc`](https://github.com/trueforge-org/truecharts/commit/4a81dfcc8d0e61f9e5200bea3fd4ae8f112164c3) • [@TrueCharts Bot] (2026-12-26)
