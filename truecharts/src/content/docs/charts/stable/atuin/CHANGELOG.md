@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 9.7.0 • [Train: stable]
+
+- feat(atuin): update image ghcr.io/atuinsh/atuin 18.29.0 → 18.30.0 (#57577) • [`8248fc0`](https://github.com/trueforge-org/truecharts/commit/8248fc0e341249ae37c3bf0a95573422a27e08fa) • [@TrueCharts Bot] (2026-12-30)
+
 ## 9.6.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
@@ -378,8 +382,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.17.0 • [Train: stable]
 
-- fix(everything): bump common • [`65cb46d`](https://github.com/trueforge-org/truecharts/commit/65cb46df35c0a8aa571ad381d2d7a4feab28e09b) • [@Kjeld Schouten] (2025-11-27)
 - chore(helm): update chart common 28.27.4 → 28.29.0 (#42071) • [`a717259`](https://github.com/trueforge-org/truecharts/commit/a7172590798e9e1148ec5934df16450a69ead94a) • [@TrueCharts Bot] (2025-11-27)
+- fix(everything): bump common • [`65cb46d`](https://github.com/trueforge-org/truecharts/commit/65cb46df35c0a8aa571ad381d2d7a4feab28e09b) • [@Kjeld Schouten] (2025-11-27)
 
 ## 6.16.0 • [Train: stable]
 
