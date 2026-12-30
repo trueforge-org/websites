@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.5.6 • [Train: ]
+
+- fix(deps): update glauth/glauth 2.5.5 → 2.5.6 (#7310) • [`ce46806`](https://github.com/trueforge-org/truecharts/commit/ce468061612e6740bbec403248c34e6918edd68c) • [@TrueCharts Bot] (2026-12-30)
+
 ## 2.5.5 • [Train: ]
 
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
