@@ -2,7 +2,7 @@
 title: lazylibrarian
 ---
 
-![Version: 7e168b29a761abeb985521afb8c45c8aa324040a](https://img.shields.io/badge/Version-7e168b29a761abeb985521afb8c45c8aa324040a-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: ce9bf4b1582de0b637258d196231621695b741a2](https://img.shields.io/badge/Version-ce9bf4b1582de0b637258d196231621695b741a2-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **lazylibrarian**, including upst
 | Field | Value |
 | --- | --- |
 | App | lazylibrarian |
-| Version | 7e168b29a761abeb985521afb8c45c8aa324040a |
+| Version | ce9bf4b1582de0b637258d196231621695b741a2 |
 | License | AGPL--3.0--or--later |
 
 ## Source
