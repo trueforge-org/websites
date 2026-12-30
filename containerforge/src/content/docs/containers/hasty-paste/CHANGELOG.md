@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.5.2 • [Train: ]
+
+- fix(deps): update enchant97/hasty-paste v2.5.1 → v2.5.2 (#7572) • [`790030a`](https://github.com/trueforge-org/truecharts/commit/790030a064cc8eb0ec25a1caef9ce5f12bf87b0d) • [@TrueCharts Bot] (2026-12-30)
+
 ## 2.5.1 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
