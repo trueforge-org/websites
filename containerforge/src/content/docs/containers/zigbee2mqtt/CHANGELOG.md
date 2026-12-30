@@ -13,4 +13,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.14.4 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(zigbee2mqtt): add zigbee2mqtt image (#5937) • [`375dc7d`](https://github.com/trueforge-org/truecharts/commit/375dc7da1f916b441bb0bb6b13f40faf3135240a) • [@Kjeld Schouten] (2026-12-08)

@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.17.1 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update homarr-labs/homarr v2.17.0 → v2.17.1 (#6776) • [`e21aaf9`](https://github.com/trueforge-org/truecharts/commit/e21aaf970dc4c0b9c40b6f3840f8b2cc26ce39ef) • [@TrueCharts Bot] (2026-12-19)
 
 ## 2.17.0 • [Train: ]

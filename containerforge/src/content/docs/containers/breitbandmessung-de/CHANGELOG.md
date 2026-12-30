@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 4.0.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update playwright 1.66.0 → 1.66.1 (#6669) • [`2f6d8ae`](https://github.com/trueforge-org/truecharts/commit/2f6d8ae410d84a611cab6cfce658510d40f84bef) • [@TrueCharts Bot] (2026-12-18)
 - some fixups • [`e38ddfa`](https://github.com/trueforge-org/truecharts/commit/e38ddfaadc7761630b6979116024c28da14cef5e) • [@Kjeld Schouten] (2026-12-15)
 - feat(deps): update playwright 1.65.2 → 1.66.0 (#6215) • [`8c24680`](https://github.com/trueforge-org/truecharts/commit/8c246805b9e96a80ceca1e826796490beb41c150) • [@TrueCharts Bot] (2026-12-12)

@@ -13,6 +13,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.68.0 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - feat(deps): update @strapi/strapi 5.67.0 → 5.68.0 (#6964) • [`c838183`](https://github.com/trueforge-org/truecharts/commit/c8381835e8cc7e0df9c7940a2b70f0dbf26d7c13) • [@TrueCharts Bot] (2026-12-23)
 
 ## 5.67.0 • [Train: ]

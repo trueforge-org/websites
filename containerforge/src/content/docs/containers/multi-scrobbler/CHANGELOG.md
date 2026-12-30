@@ -14,3 +14,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.21.7 • [Train: ]
 
 - fix(deps): update foxxmd/multi-scrobbler 0.21.2 → 0.21.7 (#7170) • [`649fc88`](https://github.com/trueforge-org/truecharts/commit/649fc881f57cdb982b7dcf7d5eace9a25d6e6de2) • [@TrueCharts Bot] (2026-12-26)
+
+## 0.21.2 • [Train: ]
+
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
