@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 14.0.13 • [Train: ]
+
+- fix(deps): update docker.io/seafileltd/seafile-mc docker tag 14.0.12 → 14.0.13 (#7403) • [`e3074ce`](https://github.com/trueforge-org/truecharts/commit/e3074ce0e68833722fdcc5862bd395ac5f7f2dc0) • [@TrueCharts Bot] (2026-12-30)
+
 ## 14.0.12 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)

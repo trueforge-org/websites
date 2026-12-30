@@ -2,7 +2,7 @@
 title: nexus-oss
 ---
 
-![Version: 3.99.2](https://img.shields.io/badge/Version-3.99.2-informational?style=flat-square) ![License: EPL--1.0](https://img.shields.io/badge/License-EPL--1.0-informational?style=flat-square)
+![Version: 3.99.3](https://img.shields.io/badge/Version-3.99.3-informational?style=flat-square) ![License: EPL--1.0](https://img.shields.io/badge/License-EPL--1.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **nexus-oss**, including upstream
 | Field | Value |
 | --- | --- |
 | App | nexus-oss |
-| Version | 3.99.2 |
+| Version | 3.99.3 |
 | License | EPL--1.0 |
 
 ## Source

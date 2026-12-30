@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.37.1 • [Train: ]
+
+- feat(deps): update icloud-photos-downloader/icloud_photos_downloader v1.36.2 → v1.37.0 (#7349) • [`5cb416a`](https://github.com/trueforge-org/truecharts/commit/5cb416a3a8bc463e7a2a44d8a24adb9a23c87cee) • [@TrueCharts Bot] (2026-12-30)
+
 ## 1.36.2 • [Train: ]
 
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)

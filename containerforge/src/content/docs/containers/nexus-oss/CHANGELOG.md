@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.99.3 • [Train: ]
+
+- fix(deps): update sonatype/nexus3 docker tag 3.99.2 → 3.99.3 (#7413) • [`c5170f5`](https://github.com/trueforge-org/truecharts/commit/c5170f51c4ea3c0704fc8bda50d2ce62cd693db5) • [@TrueCharts Bot] (2026-12-30)
+
 ## 3.99.2 • [Train: ]
 
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
