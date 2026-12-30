@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 1.101.1 • [Train: ]
+
+- fix(deps): update oliver006/redis_exporter v1.101.0 → v1.101.1 (#7526) • [`02b99e3`](https://github.com/trueforge-org/truecharts/commit/02b99e3c3ec5f42b2bead326e813c1c44b9b8bc4) • [@TrueCharts Bot] (2026-12-30)
+
 ## 1.101.0 • [Train: ]
 
 - feat(deps): update oliver006/redis_exporter v1.100.0 → v1.101.0 (#7514) • [`ed4dedf`](https://github.com/trueforge-org/truecharts/commit/ed4dedf9068c5637f9f73bb548864ec299406a3e) • [@TrueCharts Bot] (2026-12-30)
