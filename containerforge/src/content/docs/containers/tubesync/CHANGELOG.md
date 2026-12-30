@@ -18,7 +18,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 0.20.1 • [Train: ]
 
 - fix(apps): repair the healthchecks and tests of 21 apps on the new base images (#7273) • [`4d8ca09`](https://github.com/trueforge-org/truecharts/commit/4d8ca09a99ea27ad7659b93da420291794281b42) • [@TrueForge Maintainer] (2026-12-26)
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update meeb/tubesync v0.20.0 → v0.20.1 (#7067) • [`677452f`](https://github.com/trueforge-org/truecharts/commit/677452fe583d63ac80f3a77ead5f5a92efc30a5d) • [@TrueCharts Bot] (2026-12-24)
 
 ## 0.20.0 • [Train: ]
