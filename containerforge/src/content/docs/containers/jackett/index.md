@@ -2,7 +2,7 @@
 title: jackett
 ---
 
-![Version: v0.25.350](https://img.shields.io/badge/Version-v0.25.350-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
+![Version: v0.25.360](https://img.shields.io/badge/Version-v0.25.360-informational?style=flat-square) ![License: AGPL--3.0--or--later](https://img.shields.io/badge/License-AGPL--3.0--or--later-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **jackett**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | jackett |
-| Version | v0.25.350 |
+| Version | v0.25.360 |
 | License | AGPL--3.0--or--later |
 
 ## Source
