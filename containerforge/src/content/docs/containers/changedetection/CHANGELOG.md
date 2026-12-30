@@ -13,7 +13,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.71.5 • [Train: ]
 
-- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(deps): update dgtlmoon/changedetection.io 0.71.4 → 0.71.5 (#6917) • [`e857388`](https://github.com/trueforge-org/truecharts/commit/e8573883c4e77c4dabdd55a4ec5a0c725fa9d5f0) • [@TrueCharts Bot] (2026-12-22)
 
 ## 0.71.4 • [Train: ]
@@ -23,7 +22,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 0.71.3 • [Train: ]
 
-- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - feat(deps): update playwright 1.65.3 → 1.66.0 (#6216) • [`6cbf099`](https://github.com/trueforge-org/truecharts/commit/6cbf099f0ec262bffc48d8c20b7a9833a61517fc) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update dgtlmoon/changedetection.io 0.71.1 → 0.71.3 (#6023) • [`cf620eb`](https://github.com/trueforge-org/truecharts/commit/cf620eba873b515f81e5b478ff12515bef569891) • [@TrueCharts Bot] (2026-12-12)
 
@@ -63,8 +61,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.15.1 docker digest digest to 47da732 (#4251) • [`d1ad470`](https://github.com/trueforge-org/truecharts/commit/d1ad4704cf777c2dcc842876b97015cb8d45f300) • [@TrueCharts Bot] (2026-10-24)
 - fix(python-node-dep): update ghcr.io/trueforge-org/python-node docker tag 3.15.0 → 3.15.1 (#4209) • [`4c60915`](https://github.com/trueforge-org/truecharts/commit/4c6091507c80eb7ee7bfcd705e72aed98500669a) • [@TrueCharts Bot] (2026-10-22)
 - chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.15.0 docker digest digest to 04a8d12 (#4189) • [`c046b1b`](https://github.com/trueforge-org/truecharts/commit/c046b1bd95a28a3afa57ab27022cdd627963c986) • [@TrueCharts Bot] (2026-10-21)
-- chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.15.0 docker digest digest to cfc6750 (#4106) • [`7dd326b`](https://github.com/trueforge-org/truecharts/commit/7dd326bdeaba89a53135d00ff2616a11fc2e9d0c) • [@TrueCharts Bot] (2026-10-17)
 - chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.15.0 docker digest digest to df6afe7 (#4120) • [`190c176`](https://github.com/trueforge-org/truecharts/commit/190c176d37fdf21494cb4b2869b3daa791c7b172) • [@TrueCharts Bot] (2026-10-17)
+- chore(python-node-dep): update ghcr.io/trueforge-org/python-node:3.15.0 docker digest digest to cfc6750 (#4106) • [`7dd326b`](https://github.com/trueforge-org/truecharts/commit/7dd326bdeaba89a53135d00ff2616a11fc2e9d0c) • [@TrueCharts Bot] (2026-10-17)
 - feat(python-node-dep): update ghcr.io/trueforge-org/python-node docker tag 3.14.8 → 3.15.0 (#4071) • [`be8f643`](https://github.com/trueforge-org/truecharts/commit/be8f6433a5a492e385e705622d0da999dba5330d) • [@TrueCharts Bot] (2026-10-15)
 - fix(deps): update dgtlmoon/changedetection.io 0.60.8 → 0.60.9 (#4016) • [`a5f11de`](https://github.com/trueforge-org/truecharts/commit/a5f11de708476d4e9dbfc094addab3d6e42606f1) • [@TrueCharts Bot] (2026-10-12)
 
