@@ -25,8 +25,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.27 • [Train: ]
 
-- chore(deps): update https://github.com/wiedehopf/tar1090 digest digest to b3aff37 (#7332) • [`1b7f6b5`](https://github.com/trueforge-org/truecharts/commit/1b7f6b5ac442f1fdc6d965f70f38855cbac780f2) • [@TrueCharts Bot] (2026-12-27)
 - chore(deps): update https://github.com/wiedehopf/tar1090 digest digest to dfe4a8d (#7343) • [`012b64e`](https://github.com/trueforge-org/truecharts/commit/012b64e7ccf27cb241ede816dabc25ea90e7d5d7) • [@TrueCharts Bot] (2026-12-27)
+- chore(deps): update https://github.com/wiedehopf/tar1090 digest digest to b3aff37 (#7332) • [`1b7f6b5`](https://github.com/trueforge-org/truecharts/commit/1b7f6b5ac442f1fdc6d965f70f38855cbac780f2) • [@TrueCharts Bot] (2026-12-27)
 
 ## 2026.12.26 • [Train: ]
 

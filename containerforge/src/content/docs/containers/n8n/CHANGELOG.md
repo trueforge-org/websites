@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.7.9 • [Train: ]
+
+- fix(deps): update n8n-io/n8n 3.7.8 → 3.7.9 (#7608) • [`7b61b26`](https://github.com/trueforge-org/truecharts/commit/7b61b2655a7fccbac6a7b0969355d355aea3a877) • [@TrueCharts Bot] (2026-12-31)
+
 ## 3.7.8 • [Train: ]
 
 - fix(deps): update n8n-io/n8n 3.7.7 → 3.7.8 (#7550) • [`7303934`](https://github.com/trueforge-org/truecharts/commit/7303934280419219cfa6612bc0b7b1a016271123) • [@TrueCharts Bot] (2026-12-30)

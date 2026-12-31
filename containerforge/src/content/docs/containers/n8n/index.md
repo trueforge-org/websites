@@ -2,7 +2,7 @@
 title: n8n
 ---
 
-![Version: 3.7.8](https://img.shields.io/badge/Version-3.7.8-informational?style=flat-square) ![License: Sustainable Use License 1.0](https://img.shields.io/badge/License-Sustainable Use License 1.0-informational?style=flat-square)
+![Version: 3.7.9](https://img.shields.io/badge/Version-3.7.9-informational?style=flat-square) ![License: Sustainable Use License 1.0](https://img.shields.io/badge/License-Sustainable Use License 1.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **n8n**, including upstream sourc
 | Field | Value |
 | --- | --- |
 | App | n8n |
-| Version | 3.7.8 |
+| Version | 3.7.9 |
 | License | Sustainable Use License 1.0 |
 
 ## Source
