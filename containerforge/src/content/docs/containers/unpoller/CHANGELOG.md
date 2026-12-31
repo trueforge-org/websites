@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 5.16.1 • [Train: ]
+
+- fix(deps): update unpoller/unpoller v5.16.0 → v5.16.1 (#7645) • [`44dfb96`](https://github.com/trueforge-org/truecharts/commit/44dfb966fefc3be8f37229e5f615ed538aefbbca) • [@TrueCharts Bot] (2026-12-31)
+
 ## 5.16.0 • [Train: ]
 
 - feat(deps): update unpoller/unpoller v5.15.2 → v5.16.0 (#7631) • [`ebc306a`](https://github.com/trueforge-org/truecharts/commit/ebc306aa9d5472d5c511657ba4195a26827c794f) • [@TrueCharts Bot] (2026-12-31)
@@ -57,10 +61,12 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 5.12.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 1fde61b (#6642) • [`f15bd29`](https://github.com/trueforge-org/truecharts/commit/f15bd294e3e8e33546170fd2e73f6ad4aa9a6ef8) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update unpoller/unpoller v5.10.2 → v5.12.0 (#6232) • [`5542373`](https://github.com/trueforge-org/truecharts/commit/55423730527841c47df47380d28d6701713736d8) • [@TrueCharts Bot] (2026-12-12)
 
 ## 5.10.2 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - more fixes • [`764deb5`](https://github.com/trueforge-org/truecharts/commit/764deb5d91f676325c46fdaee6a34c5e38cf3322) • [@Kjeld Schouten] (2026-12-03)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)

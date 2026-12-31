@@ -14,8 +14,3 @@ If you need more than 2 scrolls to find your current version, please consider up
 ## 2026.1.0 • [Train: ]
 
 - fix: update fireshare, meshroom and the xorg-server of kasmvnc (#7283) • [`53214d1`](https://github.com/trueforge-org/truecharts/commit/53214d1e2c8b6ec174f051ad438a5afec9b916c1) • [@TrueForge Maintainer] (2026-12-26)
-
-## 2025.1.0 • [Train: ]
-
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
