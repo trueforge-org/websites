@@ -2,7 +2,7 @@
 title: media-roller
 ---
 
-![Version: b30e772604cbd2cef23ecde6c20c7d9628c281be](https://img.shields.io/badge/Version-b30e772604cbd2cef23ecde6c20c7d9628c281be-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
+![Version: 314610235c30ce2d501a670c017db15874f976d2](https://img.shields.io/badge/Version-314610235c30ce2d501a670c017db15874f976d2-informational?style=flat-square) ![License: UNVERIFIED](https://img.shields.io/badge/License-UNVERIFIED-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **media-roller**, including upstr
 | Field | Value |
 | --- | --- |
 | App | media-roller |
-| Version | b30e772604cbd2cef23ecde6c20c7d9628c281be |
+| Version | 314610235c30ce2d501a670c017db15874f976d2 |
 | License | UNVERIFIED |
 
 ## Source
