@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.18.1 • [Train: ]
+
+- fix(deps): update shaarli/shaarli v0.18.0 → v0.18.1 (#7629) • [`22fec06`](https://github.com/trueforge-org/truecharts/commit/22fec066adb40306422266f0a9a5b940089b474b) • [@TrueCharts Bot] (2026-12-31)
+
 ## 0.18.0 • [Train: ]
 
 - feat(deps): update shaarli/shaarli v0.17.0 → v0.18.0 (#7484) • [`46a4d6f`](https://github.com/trueforge-org/truecharts/commit/46a4d6fe148125119f181d60ebc21d60fbb485ad) • [@TrueCharts Bot] (2026-12-29)

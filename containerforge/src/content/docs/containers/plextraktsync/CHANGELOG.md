@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 0.36.2 • [Train: ]
+
+- fix(deps): update plextraktsync 0.36.1 → 0.36.2 (#7627) • [`1289ebf`](https://github.com/trueforge-org/truecharts/commit/1289ebf233283d1bf58f31403cf30ce941a83d62) • [@TrueCharts Bot] (2026-12-31)
+
 ## 0.36.1 • [Train: ]
 
 - fix(tests): drop hardcoded versions from ci tests (#7053) • [`5796fa0`](https://github.com/trueforge-org/truecharts/commit/5796fa0144563ffa7b4ea51eb9137df7a7f17f55) • [@TrueForge Maintainer] (2026-12-24)
