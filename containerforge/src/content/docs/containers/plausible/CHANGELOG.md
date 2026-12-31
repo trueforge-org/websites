@@ -13,9 +13,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.2.2 • [Train: ]
 
-- feat(deps): update hexpm/elixir docker tag 1.19.4 → 1.20.1 (#7216) • [`481bbc8`](https://github.com/trueforge-org/truecharts/commit/481bbc876711a213a57aaea3c1a88ae3fb0d74ad) • [@TrueCharts Bot] (2026-12-26)
-- fix(deps): update hexpm/elixir docker tag 1.19.4 → 1.19.5 (#7174) • [`eceeb50`](https://github.com/trueforge-org/truecharts/commit/eceeb50484f6cdf3bebfeb058b4c55b3d47a3252) • [@TrueCharts Bot] (2026-12-26)
 - fix(apps): repair the failing updates and rebuilds of 13 apps (#7266) • [`2f75eca`](https://github.com/trueforge-org/truecharts/commit/2f75eca6833091d4300eaaa8c6616e58ec1c2929) • [@TrueForge Maintainer] (2026-12-26)
+- fix(deps): update hexpm/elixir docker tag 1.19.4 → 1.19.5 (#7174) • [`eceeb50`](https://github.com/trueforge-org/truecharts/commit/eceeb50484f6cdf3bebfeb058b4c55b3d47a3252) • [@TrueCharts Bot] (2026-12-26)
+- feat(deps): update hexpm/elixir docker tag 1.19.4 → 1.20.1 (#7216) • [`481bbc8`](https://github.com/trueforge-org/truecharts/commit/481bbc876711a213a57aaea3c1a88ae3fb0d74ad) • [@TrueCharts Bot] (2026-12-26)
 - chore(deps): update node.js digest to 83b11e2 (#6743) • [`91530db`](https://github.com/trueforge-org/truecharts/commit/91530db703033ffee24e9892c29dfa5f1dd8d4d1) • [@TrueCharts Bot] (2026-12-19)
 - chore(deps): update node.js digest to 91800df (#6746) • [`d308745`](https://github.com/trueforge-org/truecharts/commit/d308745d939509fb1e5a15adf09742cb0005f84a) • [@TrueCharts Bot] (2026-12-19)
 - fix(deps): update node.js 26.15.0 → 26.15.1 (#6665) • [`29e3717`](https://github.com/trueforge-org/truecharts/commit/29e37171e53f50cc2deb78565753de83e0dfe00a) • [@TrueCharts Bot] (2026-12-18)
