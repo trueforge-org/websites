@@ -2,7 +2,7 @@
 title: unpoller
 ---
 
-![Version: 19.7.1](https://img.shields.io/badge/Version-19.7.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.15.1](https://img.shields.io/badge/AppVersion-5.15.1-informational?style=flat-square)
+![Version: 19.7.2](https://img.shields.io/badge/Version-19.7.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 5.15.2](https://img.shields.io/badge/AppVersion-5.15.2-informational?style=flat-square)
 
 Collect your UniFi controller data and report it to an InfluxDB instance, or export it for Prometheus collection.
 
