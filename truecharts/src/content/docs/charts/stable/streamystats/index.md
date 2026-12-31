@@ -2,7 +2,7 @@
 title: streamystats
 ---
 
-![Version: 3.4.4](https://img.shields.io/badge/Version-3.4.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.23.8](https://img.shields.io/badge/AppVersion-2.23.8-informational?style=flat-square)
+![Version: 3.4.5](https://img.shields.io/badge/Version-3.4.5-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.23.9](https://img.shields.io/badge/AppVersion-2.23.9-informational?style=flat-square)
 
 Streamystats aggregates and visualizes watch history from Jellyfin, Emby and Plex.
 
