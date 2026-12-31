@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 18.30.1 • [Train: ]
+
+- fix(deps): update atuinsh/atuin v18.30.0 → v18.30.1 (#7598) • [`5ab5392`](https://github.com/trueforge-org/truecharts/commit/5ab5392dedc4accdcf9d37fe7ee7c28a35a2abbc) • [@TrueCharts Bot] (2026-12-31)
+
 ## 18.30.0 • [Train: ]
 
 - feat(deps): update atuinsh/atuin v18.29.0 → v18.30.0 (#7543) • [`41308ac`](https://github.com/trueforge-org/truecharts/commit/41308acf07ccd287c952cff9f002a0dfd1347fc8) • [@TrueCharts Bot] (2026-12-30)
