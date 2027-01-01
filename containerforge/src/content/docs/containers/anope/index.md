@@ -2,7 +2,7 @@
 title: anope
 ---
 
-![Version: 2.0.21](https://img.shields.io/badge/Version-2.0.21-informational?style=flat-square) ![License: GPL--2.0--only](https://img.shields.io/badge/License-GPL--2.0--only-informational?style=flat-square)
+![Version: 2.0.22](https://img.shields.io/badge/Version-2.0.22-informational?style=flat-square) ![License: GPL--2.0--only](https://img.shields.io/badge/License-GPL--2.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **anope**, including upstream sou
 | Field | Value |
 | --- | --- |
 | App | anope |
-| Version | 2.0.21 |
+| Version | 2.0.22 |
 | License | GPL--2.0--only |
 
 ## Source
