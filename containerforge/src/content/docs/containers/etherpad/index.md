@@ -2,7 +2,7 @@
 title: etherpad
 ---
 
-![Version: 3.5.0](https://img.shields.io/badge/Version-3.5.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
+![Version: 3.6.0](https://img.shields.io/badge/Version-3.6.0-informational?style=flat-square) ![License: Apache--2.0](https://img.shields.io/badge/License-Apache--2.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **etherpad**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | etherpad |
-| Version | 3.5.0 |
+| Version | 3.6.0 |
 | License | Apache--2.0 |
 
 ## Source

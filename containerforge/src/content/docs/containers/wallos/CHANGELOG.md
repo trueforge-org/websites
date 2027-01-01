@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.3.3 • [Train: ]
+
+- fix(deps): update ellite/wallos v6.3.1 → v6.3.3 (#7675) • [`3cc1a97`](https://github.com/trueforge-org/truecharts/commit/3cc1a97f0f7ab6a9b1011c54508d2869b495e667) • [@TrueCharts Bot] (2027-01-01)
+
 ## 6.3.1 • [Train: ]
 
 - fix(deps): update ellite/wallos v6.3.0 → v6.3.1 (#7674) • [`ebe56a0`](https://github.com/trueforge-org/truecharts/commit/ebe56a07cdfe7f6db5b1c2955a5650724e3cad4f) • [@TrueCharts Bot] (2027-01-01)
@@ -25,6 +29,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.2.0 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
 - feat(deps): update ellite/wallos v6.1.1 → v6.2.0 (#6506) • [`37aad54`](https://github.com/trueforge-org/truecharts/commit/37aad5492db608dadb32245a6303c32be8ea871d) • [@TrueCharts Bot] (2026-12-16)
 
 ## 6.1.1 • [Train: ]
