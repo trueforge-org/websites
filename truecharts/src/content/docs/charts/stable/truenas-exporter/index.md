@@ -8,9 +8,9 @@ A metrics exporter for TrueNAS
 
 ## Chart Sources
 
+- https://ghcr.io/prometheus/graphite-exporter
 - https://github.com/Supporterino/truenas-graphite-to-prometheus/tree/main
 - https://github.com/trueforge-org/truecharts/tree/master/charts/stable/truenas-exporter
-- https://hub.docker.com/r/prom/graphite-exporter
 
 ## Available Documentation
 
