@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 3.5.1 • [Train: stable]
+
+- fix(shelfmark): update image ghcr.io/calibrain/shelfmark v1.9.1 → v1.9.2 (#57669) • [`a234b73`](https://github.com/trueforge-org/truecharts/commit/a234b73893a76527e2ef74c2f56cf0bcd957d23d) • [@TrueCharts Bot] (2027-01-01)
+
 ## 3.5.0 • [Train: stable]
 
 - feat(helm-deps): update chart common 32.15.0 → 32.21.0 (#57360) • [`9ae1992`](https://github.com/trueforge-org/truecharts/commit/9ae199223a3b52b81519f481f96002c7d114d7c8) • [@TrueCharts Bot] (2026-12-26)
