@@ -40,25 +40,25 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.29 • [Train: ]
 
+- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to cf11e6e (#7386) • [`a982c7b`](https://github.com/trueforge-org/truecharts/commit/a982c7b5a6126972c40db116ac1b183cc3c82e7e) • [@TrueCharts Bot] (2026-12-28)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to b48aa0a (#7436) • [`34ef14e`](https://github.com/trueforge-org/truecharts/commit/34ef14e45baa330b7708e34209ff43df5cbb5bef) • [@TrueCharts Bot] (2026-12-28)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to df4b527 (#7394) • [`3f2e0e1`](https://github.com/trueforge-org/truecharts/commit/3f2e0e1dafcaa0d96ad92ab1bc04284f30cb3cad) • [@TrueCharts Bot] (2026-12-28)
-- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to cf11e6e (#7386) • [`a982c7b`](https://github.com/trueforge-org/truecharts/commit/a982c7b5a6126972c40db116ac1b183cc3c82e7e) • [@TrueCharts Bot] (2026-12-28)
+- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to fcc8596 (#7335) • [`c3a8714`](https://github.com/trueforge-org/truecharts/commit/c3a87140b5d629e39331df28815ada9c94a553d2) • [@TrueCharts Bot] (2026-12-27)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to f3cafa7 (#7328) • [`eb7e525`](https://github.com/trueforge-org/truecharts/commit/eb7e525eaa19c357671651ee9379a4ddf4c94cac) • [@TrueCharts Bot] (2026-12-27)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to a39a266 (#7352) • [`4470541`](https://github.com/trueforge-org/truecharts/commit/447054101f1ad8b5d38ad6ff2adb0f6e8d46b3a0) • [@TrueCharts Bot] (2026-12-27)
-- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to fcc8596 (#7335) • [`c3a8714`](https://github.com/trueforge-org/truecharts/commit/c3a87140b5d629e39331df28815ada9c94a553d2) • [@TrueCharts Bot] (2026-12-27)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to eb020ee (#7149) • [`89522bf`](https://github.com/trueforge-org/truecharts/commit/89522bfd3237d7917a327976ef57ec347a33ecad) • [@TrueCharts Bot] (2026-12-26)
 
 ## 2026.12.28 • [Train: ]
 
+- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to b48aa0a (#7436) • [`34ef14e`](https://github.com/trueforge-org/truecharts/commit/34ef14e45baa330b7708e34209ff43df5cbb5bef) • [@TrueCharts Bot] (2026-12-28)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to df4b527 (#7394) • [`3f2e0e1`](https://github.com/trueforge-org/truecharts/commit/3f2e0e1dafcaa0d96ad92ab1bc04284f30cb3cad) • [@TrueCharts Bot] (2026-12-28)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to cf11e6e (#7386) • [`a982c7b`](https://github.com/trueforge-org/truecharts/commit/a982c7b5a6126972c40db116ac1b183cc3c82e7e) • [@TrueCharts Bot] (2026-12-28)
-- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to b48aa0a (#7436) • [`34ef14e`](https://github.com/trueforge-org/truecharts/commit/34ef14e45baa330b7708e34209ff43df5cbb5bef) • [@TrueCharts Bot] (2026-12-28)
 
 ## 2026.12.27 • [Train: ]
 
-- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to f3cafa7 (#7328) • [`eb7e525`](https://github.com/trueforge-org/truecharts/commit/eb7e525eaa19c357671651ee9379a4ddf4c94cac) • [@TrueCharts Bot] (2026-12-27)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to a39a266 (#7352) • [`4470541`](https://github.com/trueforge-org/truecharts/commit/447054101f1ad8b5d38ad6ff2adb0f6e8d46b3a0) • [@TrueCharts Bot] (2026-12-27)
 - chore(deps): update https://github.com/tt-rss/tt-rss digest digest to fcc8596 (#7335) • [`c3a8714`](https://github.com/trueforge-org/truecharts/commit/c3a87140b5d629e39331df28815ada9c94a553d2) • [@TrueCharts Bot] (2026-12-27)
+- chore(deps): update https://github.com/tt-rss/tt-rss digest digest to f3cafa7 (#7328) • [`eb7e525`](https://github.com/trueforge-org/truecharts/commit/eb7e525eaa19c357671651ee9379a4ddf4c94cac) • [@TrueCharts Bot] (2026-12-27)
 
 ## 2026.12.26 • [Train: ]
 
