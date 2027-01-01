@@ -17,7 +17,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 968415.0.0 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to c203eb4 (#6633) • [`50732d9`](https://github.com/trueforge-org/truecharts/commit/50732d96e99329f09a954372783661dccb875252) • [@TrueCharts Bot] (2026-12-17)
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
+- fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
 - fix(all): remove hardcoded sha validation from Dockerfiles (#6242) • [`0d0a8a2`](https://github.com/trueforge-org/truecharts/commit/0d0a8a2aa4f6f4493f9057bc9a082ac4f7f048ed) • [@Kjeld Schouten] (2026-12-14)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(all): build Go/Node/bun/dotnet on ubuntu base instead of external images (#6144) • [`2d62ab1`](https://github.com/trueforge-org/truecharts/commit/2d62ab1d73e202cf3ee7ebab68d7267b3f37c91a) • [@Kjeld Schouten] (2026-12-11)
@@ -35,7 +37,6 @@ If you need more than 2 scrolls to find your current version, please consider up
 - chore(deps): update https://github.com/rroller/media-roller digest digest to c55e84b (#7528) • [`4143616`](https://github.com/trueforge-org/truecharts/commit/414361675bca0edba756136ef295babf2e38320a) • [@TrueCharts Bot] (2026-12-30)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to a819a08 (#7517) • [`79e01bc`](https://github.com/trueforge-org/truecharts/commit/79e01bcccf8ad195bd01998888c9a9a0efa5b7b7) • [@TrueCharts Bot] (2026-12-30)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to ac3580d (#7546) • [`b138cae`](https://github.com/trueforge-org/truecharts/commit/b138cae9fafbe09457be0906dcc2f13e1a72b60b) • [@TrueCharts Bot] (2026-12-30)
-- chore(deps): update https://github.com/rroller/media-roller digest digest to aabaedc (#7454) • [`1366236`](https://github.com/trueforge-org/truecharts/commit/13662367250db0423072baf85e721020758abf0a) • [@TrueCharts Bot] (2026-12-29)
 
 ## 2026.12.29 • [Train: ]
 
