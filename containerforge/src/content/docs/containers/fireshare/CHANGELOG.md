@@ -25,8 +25,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.0.1 • [Train: ]
 
-- fix: update fireshare, meshroom and the xorg-server of kasmvnc (#7283) • [`53214d1`](https://github.com/trueforge-org/truecharts/commit/53214d1e2c8b6ec174f051ad438a5afec9b916c1) • [@TrueForge Maintainer] (2026-12-26)
 - feat(deps): update bluenviron/mediamtx 1.22.1 → 1.23.0 (#7289) • [`4a81dfc`](https://github.com/trueforge-org/truecharts/commit/4a81dfcc8d0e61f9e5200bea3fd4ae8f112164c3) • [@TrueCharts Bot] (2026-12-26)
+- fix: update fireshare, meshroom and the xorg-server of kasmvnc (#7283) • [`53214d1`](https://github.com/trueforge-org/truecharts/commit/53214d1e2c8b6ec174f051ad438a5afec9b916c1) • [@TrueForge Maintainer] (2026-12-26)
 
 ## 1.10.2 • [Train: ]
 
@@ -38,4 +38,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.9.4 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
