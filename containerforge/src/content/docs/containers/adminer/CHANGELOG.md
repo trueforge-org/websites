@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 6.3.5 • [Train: ]
+
+- fix(deps): update vrana/adminer v6.3.4 → v6.3.5 (#7682) • [`25627e9`](https://github.com/trueforge-org/truecharts/commit/25627e9f77d6c74f4672468c8ce8181f89006aca) • [@TrueCharts Bot] (2027-01-01)
+
 ## 6.3.4 • [Train: ]
 
 - fix(deps): update vrana/adminer v6.3.3 → v6.3.4 (#7107) • [`ac4459b`](https://github.com/trueforge-org/truecharts/commit/ac4459b30fe0ec40cf972fbcfd8e9dd10446cbd8) • [@TrueCharts Bot] (2026-12-25)
