@@ -2,7 +2,7 @@
 title: renovate
 ---
 
-![Version: 10.6.6](https://img.shields.io/badge/Version-10.6.6-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 45.60.9](https://img.shields.io/badge/AppVersion-45.60.9-informational?style=flat-square)
+![Version: 10.7.0](https://img.shields.io/badge/Version-10.7.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 45.61.0](https://img.shields.io/badge/AppVersion-45.61.0-informational?style=flat-square)
 
 renovate self-hosted
 
