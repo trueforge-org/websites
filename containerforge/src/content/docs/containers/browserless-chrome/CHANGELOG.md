@@ -11,10 +11,14 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.69.0 • [Train: ]
+
+- feat(deps): update browserless/browserless v2.68.0 → v2.69.0 (#7689) • [`b7ce003`](https://github.com/trueforge-org/truecharts/commit/b7ce003092870fadfca11f9a92e38029e5d2a313) • [@TrueCharts Bot] (2027-01-01)
+
 ## 2.68.0 • [Train: ]
 
-- feat(deps): update browserless/browserless v2.67.0 → v2.68.0 (#7105) • [`4441425`](https://github.com/trueforge-org/truecharts/commit/444142527500708068d8498e3a489a4885460ab1) • [@TrueCharts Bot] (2026-12-25)
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
+- feat(deps): update browserless/browserless v2.67.0 → v2.68.0 (#7105) • [`4441425`](https://github.com/trueforge-org/truecharts/commit/444142527500708068d8498e3a489a4885460ab1) • [@TrueCharts Bot] (2026-12-25)
 
 ## 2.67.0 • [Train: ]
 
