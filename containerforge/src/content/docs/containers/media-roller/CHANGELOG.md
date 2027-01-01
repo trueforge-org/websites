@@ -30,9 +30,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2027.1.1 • [Train: ]
 
-- chore(deps): update https://github.com/rroller/media-roller digest digest to d62f2db (#7657) • [`8a69124`](https://github.com/trueforge-org/truecharts/commit/8a69124e0968eeb305734d8bec004ffa71ed972f) • [@TrueCharts Bot] (2027-01-01)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to cfbb744 (#7666) • [`aca3471`](https://github.com/trueforge-org/truecharts/commit/aca34719ee7edeab7a56812143ba03f72c6e6880) • [@TrueCharts Bot] (2027-01-01)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to a1491a6 (#7656) • [`f05faa2`](https://github.com/trueforge-org/truecharts/commit/f05faa23e9809b6cf4b89cbf48d2f2799ad934fa) • [@TrueCharts Bot] (2027-01-01)
+- chore(deps): update https://github.com/rroller/media-roller digest digest to d62f2db (#7657) • [`8a69124`](https://github.com/trueforge-org/truecharts/commit/8a69124e0968eeb305734d8bec004ffa71ed972f) • [@TrueCharts Bot] (2027-01-01)
 
 ## 2026.12.31 • [Train: ]
 
@@ -40,9 +40,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.30 • [Train: ]
 
-- chore(deps): update https://github.com/rroller/media-roller digest digest to ac3580d (#7546) • [`b138cae`](https://github.com/trueforge-org/truecharts/commit/b138cae9fafbe09457be0906dcc2f13e1a72b60b) • [@TrueCharts Bot] (2026-12-30)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to c55e84b (#7528) • [`4143616`](https://github.com/trueforge-org/truecharts/commit/414361675bca0edba756136ef295babf2e38320a) • [@TrueCharts Bot] (2026-12-30)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to a819a08 (#7517) • [`79e01bc`](https://github.com/trueforge-org/truecharts/commit/79e01bcccf8ad195bd01998888c9a9a0efa5b7b7) • [@TrueCharts Bot] (2026-12-30)
+- chore(deps): update https://github.com/rroller/media-roller digest digest to ac3580d (#7546) • [`b138cae`](https://github.com/trueforge-org/truecharts/commit/b138cae9fafbe09457be0906dcc2f13e1a72b60b) • [@TrueCharts Bot] (2026-12-30)
 
 ## 2026.12.29 • [Train: ]
 
