@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.1.0 • [Train: ]
+
+- feat(deps): update fireshare-app/fireshare v2.0.4 → v2.1.0 (#7249) • [`086da1e`](https://github.com/trueforge-org/truecharts/commit/086da1e462fa2434e30c28714ece85b614c16ed2) • [@TrueCharts Bot] (2027-01-01)
+
 ## 2.0.4 • [Train: ]
 
 - fix(deps): update fireshare-app/fireshare v2.0.3 → v2.0.4 (#7596) • [`c317a67`](https://github.com/trueforge-org/truecharts/commit/c317a6737a8d0fc51e2c30be49e34571c3b4088e) • [@TrueCharts Bot] (2026-12-31)
@@ -38,4 +42,5 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 1.9.4 • [Train: ]
 
+- feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
 - fix(python-dep): update ghcr.io/trueforge-org/python docker tag 3.15.2 → 3.15.3 (#6162) • [`34a0305`](https://github.com/trueforge-org/truecharts/commit/34a0305cccd4897876d019dd8bbb6c56f2e23b6d) • [@TrueCharts Bot] (2026-12-15)
