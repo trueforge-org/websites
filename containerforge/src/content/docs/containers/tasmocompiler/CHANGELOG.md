@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 14.2.1 • [Train: ]
+
+- fix(deps): update benzino77/tasmocompiler v14.2.0 → v14.2.1 (#7688) • [`2d374dd`](https://github.com/trueforge-org/truecharts/commit/2d374ddd9780a5897149d25a401ff26b81ebe86d) • [@TrueCharts Bot] (2027-01-01)
+
 ## 14.2.0 • [Train: ]
 
 - feat(deps): update benzino77/tasmocompiler v14.1.0 → v14.2.0 (#7344) • [`b508288`](https://github.com/trueforge-org/truecharts/commit/b5082880343024ae598a1f8a56001017b99c9ce8) • [@TrueCharts Bot] (2026-12-27)
