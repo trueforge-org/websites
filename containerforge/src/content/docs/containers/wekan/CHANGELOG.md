@@ -39,6 +39,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - feat(deps): update wekan/wekan 13.20 → 13.93 (#7237) • [`90343ee`](https://github.com/trueforge-org/truecharts/commit/90343ee75a9de859cbe31366567ca4880c7f1624) • [@TrueCharts Bot] (2026-12-26)
 
+## 13.93.0 • [Train: ]
+
+- fix(apps): repair the failing updates and rebuilds of 13 apps (#7266) • [`2f75eca`](https://github.com/trueforge-org/truecharts/commit/2f75eca6833091d4300eaaa8c6616e58ec1c2929) • [@TrueForge Maintainer] (2026-12-26)
+
 ## 13.20.0 • [Train: ]
 
 - fix(renovate): repair the version lookups of the remaining apps (#7125) • [`4339e47`](https://github.com/trueforge-org/truecharts/commit/4339e47269ac84fb6e6203692ee375a7dddd1217) • [@TrueForge Maintainer] (2026-12-25)
