@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 27.1.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update actualbudget/actual v26.12.0 → v27.1.0 (#7716) • [`68defdc`](https://github.com/trueforge-org/truecharts/commit/68defdc47a7a20a3f3e801e15f3e1cd1e9dc49db) • [@TrueCharts Bot] (2027-01-02)
+
 ## 26.12.0 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)

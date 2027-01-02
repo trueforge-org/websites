@@ -2,7 +2,7 @@
 title: actualserver
 ---
 
-![Version: 26.12.0](https://img.shields.io/badge/Version-26.12.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 27.1.0](https://img.shields.io/badge/Version-27.1.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **actualserver**, including upstr
 | Field | Value |
 | --- | --- |
 | App | actualserver |
-| Version | 26.12.0 |
+| Version | 27.1.0 |
 | License | MIT |
 
 ## Source
