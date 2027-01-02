@@ -2,7 +2,7 @@
 title: jackett
 ---
 
-![Version: 29.3.6](https://img.shields.io/badge/Version-29.3.6-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.25.407](https://img.shields.io/badge/AppVersion-0.25.407-informational?style=flat-square)
+![Version: 29.3.7](https://img.shields.io/badge/Version-29.3.7-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.25.436](https://img.shields.io/badge/AppVersion-0.25.436-informational?style=flat-square)
 
 API Support for your favorite torrent trackers.
 
