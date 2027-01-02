@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 26.12.15 • [Train: ]
+
+- fix(deps): update clickhouse/clickhouse 26.12.14.7 → 26.12.15.4 (#7710) • [`0b88d94`](https://github.com/trueforge-org/truecharts/commit/0b88d9427bc5bd871264a01680ab424422bb66fb) • [@TrueCharts Bot] (2027-01-02)
+
 ## 26.12.14 • [Train: ]
 
 - fix(deps): update clickhouse/clickhouse 26.12.13.5 → 26.12.14.7 (#7669) • [`4a412c8`](https://github.com/trueforge-org/truecharts/commit/4a412c8f30b55ff9b0fc24384c369aa173f79a39) • [@TrueCharts Bot] (2027-01-01)
@@ -49,8 +53,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 - feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to ece8b52 (#4993) • [`1e65a66`](https://github.com/trueforge-org/truecharts/commit/1e65a66b8dbdf4a86ff4ea92c8040e3ea18ad5ee) • [@TrueCharts Bot] (2026-12-02)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to f01a429 (#4975) • [`9f5521d`](https://github.com/trueforge-org/truecharts/commit/9f5521d99bfd5e41f83d7c866b065da1325cb3aa) • [@TrueCharts Bot] (2026-11-26)
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 19cb2ce (#4872) • [`b777097`](https://github.com/trueforge-org/truecharts/commit/b77709774204ee14085400cfa242644ecdf7f5ce) • [@TrueCharts Bot] (2026-11-21)
 - fix: verify all apps against the Phase A tests and fix breakage (#4870) • [`12b6e60`](https://github.com/trueforge-org/truecharts/commit/12b6e603188cf3af30cddf785edb37de700fa2a1) • [@Kjeld Schouten] (2026-11-21)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 19cb2ce (#4872) • [`b777097`](https://github.com/trueforge-org/truecharts/commit/b77709774204ee14085400cfa242644ecdf7f5ce) • [@TrueCharts Bot] (2026-11-21)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 1e4ce94 (#4800) • [`30ead75`](https://github.com/trueforge-org/truecharts/commit/30ead75fba1412e058482c450a780208475efea3) • [@TrueCharts Bot] (2026-11-18)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 5b73e70 (#4782) • [`ab4f13b`](https://github.com/trueforge-org/truecharts/commit/ab4f13b62466f4bce1153d74c5eed143244fb9e1) • [@TrueCharts Bot] (2026-11-17)
 - chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 6694765 (#4733) • [`b03961d`](https://github.com/trueforge-org/truecharts/commit/b03961d5f27ee624523b635f1229f31261c6e0dc) • [@TrueCharts Bot] (2026-11-16)
