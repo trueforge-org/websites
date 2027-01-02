@@ -25,6 +25,7 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 6.7.22 • [Train: ]
 
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.4 docker digest digest to 5147795 (#6650) • [`2998df0`](https://github.com/trueforge-org/truecharts/commit/2998df0c23fab70a1c2a64c90899b868bb234dd3) • [@TrueCharts Bot] (2026-12-20)
 - fix(deps): update firefly-iii/firefly-iii v6.7.21 → v6.7.22 (#6735) • [`8c81666`](https://github.com/trueforge-org/truecharts/commit/8c81666735218134b83e2968ef7d145fbc98e56e) • [@TrueCharts Bot] (2026-12-19)
 
 ## 6.7.21 • [Train: ]

@@ -11,6 +11,11 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2027.1.2 • [Train: ]
+
+- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
+- feat(troddit): add troddit image (#5601) • [`1a470e1`](https://github.com/trueforge-org/truecharts/commit/1a470e1296cde9b3898b3b9ac3e52277934bbe6f) • [@Kjeld Schouten] (2026-12-11)
+
 ## 2026.12.29 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
