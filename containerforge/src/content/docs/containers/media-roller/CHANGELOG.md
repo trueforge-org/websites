@@ -38,9 +38,9 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2026.12.30 • [Train: ]
 
-- chore(deps): update https://github.com/rroller/media-roller digest digest to c55e84b (#7528) • [`4143616`](https://github.com/trueforge-org/truecharts/commit/414361675bca0edba756136ef295babf2e38320a) • [@TrueCharts Bot] (2026-12-30)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to a819a08 (#7517) • [`79e01bc`](https://github.com/trueforge-org/truecharts/commit/79e01bcccf8ad195bd01998888c9a9a0efa5b7b7) • [@TrueCharts Bot] (2026-12-30)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to ac3580d (#7546) • [`b138cae`](https://github.com/trueforge-org/truecharts/commit/b138cae9fafbe09457be0906dcc2f13e1a72b60b) • [@TrueCharts Bot] (2026-12-30)
+- chore(deps): update https://github.com/rroller/media-roller digest digest to c55e84b (#7528) • [`4143616`](https://github.com/trueforge-org/truecharts/commit/414361675bca0edba756136ef295babf2e38320a) • [@TrueCharts Bot] (2026-12-30)
 - chore(deps): update https://github.com/rroller/media-roller digest digest to aabaedc (#7454) • [`1366236`](https://github.com/trueforge-org/truecharts/commit/13662367250db0423072baf85e721020758abf0a) • [@TrueCharts Bot] (2026-12-29)
 
 ## 2026.12.29 • [Train: ]
