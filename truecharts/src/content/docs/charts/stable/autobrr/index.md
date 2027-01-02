@@ -2,7 +2,7 @@
 title: autobrr
 ---
 
-![Version: 14.6.0](https://img.shields.io/badge/Version-14.6.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.94.0](https://img.shields.io/badge/AppVersion-1.94.0-informational?style=flat-square)
+![Version: 14.7.0](https://img.shields.io/badge/Version-14.7.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.95.0](https://img.shields.io/badge/AppVersion-1.95.0-informational?style=flat-square)
 
 The modern download automation tool for torrents.
 

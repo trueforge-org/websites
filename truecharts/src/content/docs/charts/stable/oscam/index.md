@@ -2,7 +2,7 @@
 title: oscam
 ---
 
-![Version: 19.5.2](https://img.shields.io/badge/Version-19.5.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 12104.0.0](https://img.shields.io/badge/AppVersion-12104.0.0-informational?style=flat-square)
+![Version: 19.5.3](https://img.shields.io/badge/Version-19.5.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 12109.0.0](https://img.shields.io/badge/AppVersion-12109.0.0-informational?style=flat-square)
 
 Open Source Conditional Access Module software
 
