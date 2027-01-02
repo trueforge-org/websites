@@ -15,5 +15,4 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 - chore(steamcmd-dep): update ghcr.io/trueforge-org/steamcmd:20180105 docker digest digest to 7e2426a (#7155) • [`507022f`](https://github.com/trueforge-org/truecharts/commit/507022fbb5535f6e78ce521da81f933244c5ffb5) • [@TrueCharts Bot] (2026-12-26)
 - fix(renovate): repair the version lookups of six apps (#7057) • [`3b40c59`](https://github.com/trueforge-org/truecharts/commit/3b40c592c4ae40850b4b267504b073bafb3a19eb) • [@TrueForge Maintainer] (2026-12-24)
-- feat(tests): add compose-based container tests next to the legacy ones • [`ac0aa6a`](https://github.com/trueforge-org/truecharts/commit/ac0aa6a9b7aac287c74085f2492da7e9c51dcb42) • [@Kjeld Schouten] (2026-12-17)
 - feat(lastoasis): add lastoasis image (#5440) • [`602c849`](https://github.com/trueforge-org/truecharts/commit/602c849adb48ac961767ce64921259abe80e5b79) • [@Kjeld Schouten] (2026-12-08)
