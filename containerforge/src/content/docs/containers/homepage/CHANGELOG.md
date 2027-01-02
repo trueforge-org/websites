@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.11.1 • [Train: ]
+
+- fix(deps): update gethomepage/homepage v2.11.0 → v2.11.1 (#7696) • [`056b2e6`](https://github.com/trueforge-org/truecharts/commit/056b2e6f76224c9a4f9069df616e92a5df5a7ce3) • [@TrueCharts Bot] (2027-01-02)
+
 ## 2.11.0 • [Train: ]
 
 - feat(deps): update gethomepage/homepage v2.10.0 → v2.11.0 (#6913) • [`9af3a0b`](https://github.com/trueforge-org/truecharts/commit/9af3a0b77dbe86b0a22eafe0b6b4dc1161091201) • [@TrueCharts Bot] (2026-12-22)
@@ -22,8 +26,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 2.9.1 • [Train: ]
 
-- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 - fix(deps): update gethomepage/homepage v2.9.0 → v2.9.1 (#6160) • [`2cc453f`](https://github.com/trueforge-org/truecharts/commit/2cc453f00aad2f577f5eadee07b4f25931c143ef) • [@TrueCharts Bot] (2026-12-12)
+- chore(ubuntu-dep): update ghcr.io/trueforge-org/ubuntu:26.04 docker digest digest to 66565a9 (#6150) • [`5e2f14b`](https://github.com/trueforge-org/truecharts/commit/5e2f14bcf66d14308faf5d724f37b5fb0c50bc18) • [@TrueCharts Bot] (2026-12-12)
 
 ## 2.9.0 • [Train: ]
 
