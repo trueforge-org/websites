@@ -2841,8 +2841,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 43.141.1 • [Train: ]
 
-- refactor(settings): audit env/ports/volumes across all apps (#2090) • [`6249d10`](https://github.com/trueforge-org/truecharts/commit/6249d10f99fc4515d01a965daf511ca00eb2b3ba) • [@Copilot] (2026-04-24)
 - feat(deps): update renovate/renovate docker tag 43.140.0 → 43.141.1 (#2089) • [`ef38722`](https://github.com/trueforge-org/truecharts/commit/ef38722b6f0a255d25943dde34ae7f67edb82726) • [@TrueCharts Bot] (2026-04-24)
+- refactor(settings): audit env/ports/volumes across all apps (#2090) • [`6249d10`](https://github.com/trueforge-org/truecharts/commit/6249d10f99fc4515d01a965daf511ca00eb2b3ba) • [@Copilot] (2026-04-24)
 
 ## 43.140.0 • [Train: ]
 
@@ -2989,8 +2989,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 43.25.10 • [Train: ]
 
-- Ensure all app images include `container-test.yaml` at `/container-test.yaml` (#1409) • [`b73ea3e`](https://github.com/trueforge-org/truecharts/commit/b73ea3e55512041b09597b4ab20afc48e0e39945) • [@Copilot] (2026-02-19)
 - fix(deps): update renovate/renovate docker tag 43.25.8 → 43.25.10 (#1413) • [`1459bf3`](https://github.com/trueforge-org/truecharts/commit/1459bf3ab4cf1b2c7ba3d3f8b372d0033eb38237) • [@TrueCharts Bot] (2026-02-19)
+- Ensure all app images include `container-test.yaml` at `/container-test.yaml` (#1409) • [`b73ea3e`](https://github.com/trueforge-org/truecharts/commit/b73ea3e55512041b09597b4ab20afc48e0e39945) • [@Copilot] (2026-02-19)
 
 ## 43.25.8 • [Train: ]
 
@@ -3068,10 +3068,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 43.15.1 • [Train: ]
 
-- test: mount host-backed /config in container tests (#1178) • [`ed57e3c`](https://github.com/trueforge-org/truecharts/commit/ed57e3c5601790a3254ea43e5fe388b357946893) • [@Copilot] (2026-02-15)
 - fix(deps): update renovate/renovate docker tag 43.15.0 → 43.15.1 (#1176) • [`2b8b26c`](https://github.com/trueforge-org/truecharts/commit/2b8b26cce956131125c3cc7926d1c4ddc2a003e4) • [@TrueCharts Bot] (2026-02-15)
 - setup initial work on container-test.yaml files • [`7cabf85`](https://github.com/trueforge-org/truecharts/commit/7cabf85c2d9de84a2525cf303d3a5aef62b21309) • [@Kjeld Schouten] (2026-02-15)
 - test: standardize all container tests on shared image helper pattern (#1184) • [`a0ed683`](https://github.com/trueforge-org/truecharts/commit/a0ed68388c83990e063b6ec632f181272f1cdf27) • [@Copilot] (2026-02-15)
+- test: mount host-backed /config in container tests (#1178) • [`ed57e3c`](https://github.com/trueforge-org/truecharts/commit/ed57e3c5601790a3254ea43e5fe388b357946893) • [@Copilot] (2026-02-15)
 
 ## 43.15.0 • [Train: ]
 
@@ -3183,8 +3183,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 43.3.0 • [Train: ]
 
-- feat(deps): update renovate/renovate docker tag 43.2.8 → 43.3.0 (#1042) • [`ce47ab1`](https://github.com/trueforge-org/truecharts/commit/ce47ab199014af3a35aa6d4d18f808d03dfc0a1b) • [@TrueCharts Bot] (2026-02-04)
 - fix(renovate): Update Forgetool version (#1043) • [`930e5ab`](https://github.com/trueforge-org/truecharts/commit/930e5ab5bec52bc0915908956d1006f0a25963c5) • [@Alfred Göppel] (2026-02-04)
+- feat(deps): update renovate/renovate docker tag 43.2.8 → 43.3.0 (#1042) • [`ce47ab1`](https://github.com/trueforge-org/truecharts/commit/ce47ab199014af3a35aa6d4d18f808d03dfc0a1b) • [@TrueCharts Bot] (2026-02-04)
 
 ## 43.2.8 • [Train: ]
 
