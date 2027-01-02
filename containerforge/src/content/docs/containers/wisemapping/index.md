@@ -2,7 +2,7 @@
 title: wisemapping
 ---
 
-![Version: 6.0.12](https://img.shields.io/badge/Version-6.0.12-informational?style=flat-square) ![License: LicenseRef--WiseMapping--WPL--1.0](https://img.shields.io/badge/License-LicenseRef--WiseMapping--WPL--1.0-informational?style=flat-square)
+![Version: 7.0.0](https://img.shields.io/badge/Version-7.0.0-informational?style=flat-square) ![License: LicenseRef--WiseMapping--WPL--1.0](https://img.shields.io/badge/License-LicenseRef--WiseMapping--WPL--1.0-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **wisemapping**, including upstre
 | Field | Value |
 | --- | --- |
 | App | wisemapping |
-| Version | 6.0.12 |
+| Version | 7.0.0 |
 | License | LicenseRef--WiseMapping--WPL--1.0 |
 
 ## Source

@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2027.1.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update Wizarrrr/wizarr v2026.12.2 → v2027.1.0 (#7726) • [`8644f36`](https://github.com/trueforge-org/truecharts/commit/8644f368363b8cc303d69b274ae21cfdedf42284) • [@TrueCharts Bot] (2027-01-02)
+
 ## 2026.12.2 • [Train: ]
 
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)

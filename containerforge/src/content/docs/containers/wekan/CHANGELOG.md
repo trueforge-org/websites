@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 14.34.0 • [Train: ]
+
+- BREAKING CHANGE(deps): Update wekan/wekan 13.99 → 14.34 (#7724) • [`2f035cf`](https://github.com/trueforge-org/truecharts/commit/2f035cf47eb0a219b00d54ccbbb053988534a332) • [@TrueCharts Bot] (2027-01-02)
+
 ## 13.99.0 • [Train: ]
 
 - feat(deps): update wekan/wekan 13.98 → 13.99 (#7308) • [`640e103`](https://github.com/trueforge-org/truecharts/commit/640e10346fe8222d548073882f320cfb71584164) • [@TrueCharts Bot] (2026-12-26)

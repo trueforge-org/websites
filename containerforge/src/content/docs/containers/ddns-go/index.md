@@ -2,7 +2,7 @@
 title: ddns-go
 ---
 
-![Version: 6.18.6](https://img.shields.io/badge/Version-6.18.6-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 7.0.10](https://img.shields.io/badge/Version-7.0.10-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **ddns-go**, including upstream s
 | Field | Value |
 | --- | --- |
 | App | ddns-go |
-| Version | 6.18.6 |
+| Version | 7.0.10 |
 | License | MIT |
 
 ## Source

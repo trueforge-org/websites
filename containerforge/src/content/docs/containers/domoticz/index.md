@@ -2,7 +2,7 @@
 title: domoticz
 ---
 
-![Version: 2026.4](https://img.shields.io/badge/Version-2026.4-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
+![Version: 2027.1](https://img.shields.io/badge/Version-2027.1-informational?style=flat-square) ![License: GPL--3.0--only](https://img.shields.io/badge/License-GPL--3.0--only-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **domoticz**, including upstream 
 | Field | Value |
 | --- | --- |
 | App | domoticz |
-| Version | 2026.4 |
+| Version | 2027.1 |
 | License | GPL--3.0--only |
 
 ## Source

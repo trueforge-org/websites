@@ -11,6 +11,10 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 :::
 
+## 2.0.1 • [Train: ]
+
+- BREAKING CHANGE(deps): Update danmed/TasmoBackupV1 1.09.00 → 2.00.01 (#7717) • [`16c740d`](https://github.com/trueforge-org/truecharts/commit/16c740df595a0bcb37ce56f3cf972b3f80f38f7e) • [@TrueCharts Bot] (2027-01-02)
+
 ## 1.9.0 • [Train: ]
 
 - chore(deps): update ghcr.io/trueforge-org/nginx:1.28.3 docker digest digest to 224cc29 (#7267) • [`a44a559`](https://github.com/trueforge-org/truecharts/commit/a44a55907d980c81374cdbec930485363303cfb1) • [@TrueCharts Bot] (2026-12-26)

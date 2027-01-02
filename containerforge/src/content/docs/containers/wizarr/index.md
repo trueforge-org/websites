@@ -2,7 +2,7 @@
 title: wizarr
 ---
 
-![Version: 2026.12.2](https://img.shields.io/badge/Version-2026.12.2-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
+![Version: 2027.1.0](https://img.shields.io/badge/Version-2027.1.0-informational?style=flat-square) ![License: MIT](https://img.shields.io/badge/License-MIT-informational?style=flat-square)
 
 ## Overview
 
@@ -13,7 +13,7 @@ This page contains the container reference for **wizarr**, including upstream so
 | Field | Value |
 | --- | --- |
 | App | wizarr |
-| Version | 2026.12.2 |
+| Version | 2027.1.0 |
 | License | MIT |
 
 ## Source
