@@ -33,13 +33,13 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.4.3 • [Train: stable]
 
-- fix(streamystats): update image ghcr.io/fredrikburmester/streamystats-nextjs v2.23.3 → v2.23.6 (#57600) • [`4d2f648`](https://github.com/trueforge-org/truecharts/commit/4d2f648f825b39b1a5c851f4466210d5893ee7f4) • [@TrueCharts Bot] (2026-12-30)
 - fix(streamystats): update image ghcr.io/fredrikburmester/streamystats-job-server v2.23.3 → v2.23.6 (#57599) • [`092fdb1`](https://github.com/trueforge-org/truecharts/commit/092fdb1443aedb289e176f8d739599295d51e8b4) • [@TrueCharts Bot] (2026-12-30)
+- fix(streamystats): update image ghcr.io/fredrikburmester/streamystats-nextjs v2.23.3 → v2.23.6 (#57600) • [`4d2f648`](https://github.com/trueforge-org/truecharts/commit/4d2f648f825b39b1a5c851f4466210d5893ee7f4) • [@TrueCharts Bot] (2026-12-30)
 
 ## 3.4.2 • [Train: stable]
 
-- fix(streamystats): update image ghcr.io/fredrikburmester/streamystats-job-server v2.23.2 → v2.23.3 (#57575) • [`932ef07`](https://github.com/trueforge-org/truecharts/commit/932ef0772c8f1ed11b2ea3f6208bcb8ca326d1e5) • [@TrueCharts Bot] (2026-12-30)
 - fix(streamystats): update image ghcr.io/fredrikburmester/streamystats-nextjs v2.23.2 → v2.23.3 (#57576) • [`0e16914`](https://github.com/trueforge-org/truecharts/commit/0e169148bade1a952a3685c7db096c90e9bf99d7) • [@TrueCharts Bot] (2026-12-30)
+- fix(streamystats): update image ghcr.io/fredrikburmester/streamystats-job-server v2.23.2 → v2.23.3 (#57575) • [`932ef07`](https://github.com/trueforge-org/truecharts/commit/932ef0772c8f1ed11b2ea3f6208bcb8ca326d1e5) • [@TrueCharts Bot] (2026-12-30)
 
 ## 3.4.1 • [Train: stable]
 
