@@ -21,8 +21,8 @@ If you need more than 2 scrolls to find your current version, please consider up
 
 ## 3.4.0 • [Train: ]
 
-- feat(deps): update ether/etherpad v3.3.31 → v3.4.0 (#7120) • [`98f2d35`](https://github.com/trueforge-org/truecharts/commit/98f2d35aadd1d87601aa78d5aefd7b87a8fa583b) • [@TrueCharts Bot] (2026-12-25)
 - feat(python-dep): update python (#6807) • [`67aa426`](https://github.com/trueforge-org/truecharts/commit/67aa4263ad2111a6425d2bbbad14629bc8b8211d) • [@TrueCharts Bot] (2026-12-25)
+- feat(deps): update ether/etherpad v3.3.31 → v3.4.0 (#7120) • [`98f2d35`](https://github.com/trueforge-org/truecharts/commit/98f2d35aadd1d87601aa78d5aefd7b87a8fa583b) • [@TrueCharts Bot] (2026-12-25)
 
 ## 3.3.31 • [Train: ]
 
